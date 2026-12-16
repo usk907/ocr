@@ -1,0 +1,42 @@
+# Dataset content, labels, temporary splits and generated images
+data*/
+datasets/
+splits/
+*.csv
+*.tsv
+*.jsonl
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.tif
+*.tiff
+
+# Checkpoints, trained models and runtime caches
+runs/
+*.pt
+*.pth
+*.pdparams
+*.onnx
+*.safetensors
+*.ckpt
+*.pkl
+*.pickle
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv*/
+venv/
+
+# Secrets and local machine settings
+.env
+.env.*
+!.env.example
+*credentials*
+*secret*
+*token*
+*.pem
+*.key
+id_rsa*
+id_ed25519*
+
