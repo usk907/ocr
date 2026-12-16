@@ -1,0 +1,35 @@
+{
+  "review_date": "2026-12-16",
+  "models": [
+    {
+      "name": "RapidOCR PP-OCRv6 small detector and recognizer",
+      "artifacts": ["PP-OCRv6_det_small.onnx", "PP-OCRv6_rec_small.onnx"],
+      "license": "Apache-2.0",
+      "source": "https://github.com/RapidAI/RapidOCR/blob/main/python/MODEL_LICENSES.md",
+      "training_use": "Recognized as Apache-2.0 by RapidOCR's model license notice. ONNX exports are inference artifacts and are not directly trainable; fine-tuning needs a compatible upstream training checkpoint and config.",
+      "local_artifact_available": true
+    },
+    {
+      "name": "VisionState wheels-v3",
+      "artifacts": ["wheels-v3.onnx"],
+      "license": "Apache-2.0",
+      "source": "https://huggingface.co/oleost/VisionState/blob/main/README.md",
+      "training_use": "Wheel-position classifier, not a sequence OCR recognizer. ONNX file is inference-only; use its documented source training recipe and weights only after verifying the exact checkpoint provenance.",
+      "local_artifact_available": true
+    },
+    {
+      "name": "OpenOCR experimental weights in this repository",
+      "license": "Unresolved for redistribution/fine-tuning in this project's deployment context",
+      "training_use": "Blocked from this workflow until the exact weight and dataset terms are reviewed.",
+      "local_artifact_available": true,
+      "approved": false
+    },
+    {
+      "name": "experiments/specialized_ocr/final_crnn.pth",
+      "license": "Not established by available local metadata",
+      "training_use": "Do not load or fine-tune without a matching license/provenance record.",
+      "local_artifact_available": true,
+      "approved": false
+    }
+  ]
+}

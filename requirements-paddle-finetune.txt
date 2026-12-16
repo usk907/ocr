@@ -1,0 +1,4 @@
+# Optional only for fine-tuning a verified PaddleOCR-compatible PP-OCR checkpoint.
+# Install PaddlePaddle matching the host CUDA version and clone a pinned PaddleOCR
+# release separately; this file intentionally avoids selecting a CUDA wheel.
+pyyaml>=6.0
