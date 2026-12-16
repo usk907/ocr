@@ -4,8 +4,8 @@ This smoke run uses 60 synthetic images and trains for one epoch. Full training,
 
 ## Prepare source and access
 
-1. Review and stage the allowlisted files using [GITHUB_PRIVATE_REPO.md](GITHUB_PRIVATE_REPO.md). Manually create an empty private repository in the approved GitHub organization. No remote exists yet and no push has been made.
-2. After approval, add the remote and push the reviewed local branch yourself. The repository root must contain `requirements-training.txt`, `configs/`, `docs/`, `notebooks/`, `scripts/`, and `src/odocr/`.
+1. Review the source-only allowlist in [GITHUB_PRIVATE_REPO.md](GITHUB_PRIVATE_REPO.md). The provided destination `usk907/ocr` is private; use only if your account and organization approve this location.
+2. Ensure the repository root contains `requirements-training.txt`, `configs/`, `docs/`, `notebooks/`, `scripts/`, and `src/odocr/`. For other repos, upload only the reviewed package files after approval.
 3. Open `notebooks/OdoOCR_GPU_Training.ipynb` from that private GitHub repository in Google Colab, or upload just that notebook manually.
 4. In Colab, select **Runtime → Change runtime type → T4 GPU** (or another available NVIDIA GPU).
 5. In **Secrets** (key icon), create `ODOOCR_GITHUB_TOKEN` using a fine-grained token scoped to this repository with **Contents: Read-only**. Enable notebook access for the secret. Do not paste the token into a cell.

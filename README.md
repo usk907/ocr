@@ -26,7 +26,7 @@ All code, checkpoints, data manifests and exports stay below `experiments/OdoOCR
 - **Local RTX 3050 4 GB:** use a CUDA-enabled PyTorch wheel compatible with the installed NVIDIA driver, `batch_size: 4`, `grad_accum_steps: 8`, `max_width: 256`, `num_workers: 0`, and `amp: "auto"`. The supplied defaults are small but may need further reduction for large crops.
 - **CPU fallback:** the same code runs without CUDA, with mixed precision disabled.
 
-The notebook obtains package files from a dedicated private GitHub repository using a read-only token in Colab Secrets. The local repository is staged with an explicit allowlist; it has no remote configured and has not been pushed.
+The notebook obtains package files from a dedicated private GitHub repository using a read-only token in Colab Secrets. The local Git repository stages an explicit source-only allowlist and contains no configured Git remote credentials. It never pushes automatically.
 
 Install into a dedicated environment; do not install these training packages into the production environment. PyTorch installation is host-specific and intentionally not pinned by the requirements files.
 

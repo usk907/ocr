@@ -1,6 +1,6 @@
 # Private GitHub repository preparation
 
-The local OdoOCR package is prepared for a dedicated private GitHub repository. This work does not create a remote repository, push code, or authenticate to GitHub. Those steps remain manual and require your approval.
+The local OdoOCR package is prepared as a source-only Git repository. A remote push is never automatic; it requires an explicit user request. The supplied destination `https://github.com/usk907/ocr` was confirmed private before the explicitly requested upload in this session. For a different destination, follow the alternate setup below.
 
 ## Local repository allowlist
 
@@ -17,16 +17,16 @@ Before pushing, inspect `git status` and `git diff --cached --name-only`. Confir
 
 ## Create the remote only after approval
 
-1. In the approved GitHub organization, create an empty **private** repository dedicated to OdoOCR training. Do not initialize it with a README or license file.
+1. For a new destination, create an empty **private** repository dedicated to OdoOCR training. Do not initialize it with a README or license file. For the supplied destination, confirm it remains private and restricted to approved collaborators.
 2. Set `OWNER/REPOSITORY` in the notebook's private-repository cell.
-3. After the contents approval, configure the remote and push manually:
+3. When you explicitly authorize publication, configure the remote and push the reviewed contents:
 
 ```powershell
 git remote add origin https://github.com/OWNER/REPOSITORY.git
 git push -u origin main
 ```
 
-No push was performed as part of this preparation.
+Never push data, checkpoints, model weights, credentials or unrelated project code. The current remote publication contains only the allowlisted OdoOCR files shown by `git ls-files` in the local package.
 
 ## Colab read-only access
 
