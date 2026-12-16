@@ -1,0 +1,6 @@
+# Training-only dependencies. Install into an isolated Colab/local environment.
+# Install the PyTorch build matching the host CUDA runtime separately first.
+numpy>=1.26
+Pillow>=10.0
+onnx>=1.16
+onnxruntime>=1.18
