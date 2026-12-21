@@ -1,0 +1,96 @@
+{
+  "ocrCount": 5,
+  "estimatedCount": 3,
+  "alternatives": [
+    {
+      "count": 3,
+      "score": 0.7592,
+      "boundaries": [
+        0,
+        67,
+        160,
+        240
+      ],
+      "foregroundRatio": 0.375,
+      "pitch": 80.0,
+      "polarity": "dark_on_light"
+    },
+    {
+      "count": 6,
+      "score": 0.6788,
+      "boundaries": [
+        0,
+        41,
+        87,
+        128,
+        160,
+        193,
+        240
+      ],
+      "foregroundRatio": 0.375,
+      "pitch": 40.0,
+      "polarity": "dark_on_light"
+    },
+    {
+      "count": 4,
+      "score": 0.6586,
+      "boundaries": [
+        0,
+        67,
+        110,
+        193,
+        240
+      ],
+      "foregroundRatio": 0.375,
+      "pitch": 60.0,
+      "polarity": "dark_on_light"
+    }
+  ],
+  "uncertain": false,
+  "reasons": [],
+  "completeness": true,
+  "firstClipped": false,
+  "lastClipped": false,
+  "foregroundPolarity": "dark_on_light",
+  "characterPitch": 80.0,
+  "hypotheses": [
+    {
+      "digitCount": 5,
+      "complete": true,
+      "coverage": 1.0,
+      "boundaries": [
+        0,
+        52,
+        94,
+        147,
+        198,
+        240
+      ]
+    },
+    {
+      "digitCount": 3,
+      "complete": true,
+      "coverage": 1.0,
+      "boundaries": [
+        0,
+        76,
+        171,
+        240
+      ]
+    },
+    {
+      "digitCount": 6,
+      "complete": true,
+      "coverage": 1.0,
+      "boundaries": [
+        0,
+        34,
+        76,
+        119,
+        160,
+        203,
+        240
+      ]
+    }
+  ]
+}

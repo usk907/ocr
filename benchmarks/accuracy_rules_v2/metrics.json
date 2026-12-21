@@ -1,0 +1,26 @@
+{
+  "existing_verified_hash_matched": {
+    "images": 14,
+    "correct": 0,
+    "numerical_accuracy": 0.0,
+    "blank_rate": 0.42857142857142855,
+    "automatic_acceptance_coverage": 0.0,
+    "false_high_confidence_accepts": 0,
+    "incorrect_rejection_rate": null,
+    "cer": 0.6925170068027211,
+    "digit_count_accuracy": 0.8571428571428571,
+    "decimal_accuracy": 0.375
+  },
+  "provisional": {
+    "images": 54,
+    "correct": 14,
+    "numerical_accuracy": 0.25925925925925924,
+    "blank_rate": 0.1111111111111111,
+    "automatic_acceptance_coverage": 0.018518518518518517,
+    "false_high_confidence_accepts": 0,
+    "incorrect_rejection_rate": null,
+    "cer": null,
+    "digit_count_accuracy": null,
+    "decimal_accuracy": null
+  }
+}

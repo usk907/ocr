@@ -1,0 +1,13 @@
+C:\Users\kusha\ocr\.venv\Lib\site-packages\fastapi\testclient.py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.
+  from starlette.testclient import TestClient as TestClient  # noqa
+..................................................................[INFO] 2026-12-15 16:26:43,767 [RapidOCR] base.py:23: Using engine_name: onnxruntime
+[INFO] 2026-12-15 16:26:43,935 [RapidOCR] download_file.py:60: File exists and is valid: C:\Users\kusha\ocr\.venv\Lib\site-packages\rapidocr\models\PP-OCRv6_det_small.onnx
+[INFO] 2026-12-15 16:26:43,936 [RapidOCR] main.py:63: Using C:\Users\kusha\ocr\.venv\Lib\site-packages\rapidocr\models\PP-OCRv6_det_small.onnx
+[INFO] 2026-12-15 16:26:44,511 [RapidOCR] base.py:23: Using engine_name: onnxruntime
+[INFO] 2026-12-15 16:26:44,555 [RapidOCR] download_file.py:60: File exists and is valid: C:\Users\kusha\ocr\.venv\Lib\site-packages\rapidocr\models\PP-OCRv6_rec_small.onnx
+[INFO] 2026-12-15 16:26:44,555 [RapidOCR] main.py:63: Using C:\Users\kusha\ocr\.venv\Lib\site-packages\rapidocr\models\PP-OCRv6_rec_small.onnx
+...............................
+----------------------------------------------------------------------
+Ran 97 tests in 3.174s
+
+OK

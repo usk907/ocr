@@ -1,0 +1,421 @@
+{
+  "version": 1,
+  "annotations": {
+    "2be5ff403fafa3c7e4f2e2342624fcf1a8d074c414c0c490ec123dce692bee8a": {
+      "image": "C:\\Users\\kusha\\ocr\\benchmarks\\annotator_pilot_10\\images\\od1.jpg",
+      "sha256": "2be5ff403fafa3c7e4f2e2342624fcf1a8d074c414c0c490ec123dce692bee8a",
+      "width": 765,
+      "height": 1020,
+      "meter_type": "mechanical",
+      "lighting": "unclear",
+      "approved": false,
+      "source": "ai_pp_ocrv6",
+      "ocr_version": "PP-OCRv6",
+      "elapsed_ms": 804.1,
+      "bbox_xyxy": [
+        218,
+        408,
+        626,
+        515
+      ],
+      "quad_xy": [
+        [
+          218.33,
+          420.2
+        ],
+        [
+          623.89,
+          408.49
+        ],
+        [
+          626.11,
+          502.51
+        ],
+        [
+          219.26,
+          514.85
+        ]
+      ],
+      "rotation_degrees": 0,
+      "proposed_rotation_degrees": 0,
+      "status": "pending",
+      "confidence": 0.785,
+      "ocr_confidence": 0.846,
+      "ocr_text_clue": "161214",
+      "includes_fractional_wheel": true,
+      "expanded_left": false,
+      "expanded_right": false,
+      "failure_reason": ""
+    },
+    "0b8b54742239e6424a901d97f356831168b3f3f70e0875ea248e7e1ea206f95f": {
+      "image": "C:\\Users\\kusha\\ocr\\benchmarks\\annotator_pilot_10\\images\\od44.jpg",
+      "sha256": "0b8b54742239e6424a901d97f356831168b3f3f70e0875ea248e7e1ea206f95f",
+      "width": 768,
+      "height": 1020,
+      "meter_type": "mechanical",
+      "lighting": "unclear",
+      "approved": false,
+      "source": "ai_pp_ocrv6",
+      "ocr_version": "PP-OCRv6",
+      "elapsed_ms": 684.3,
+      "bbox_xyxy": [
+        216,
+        331,
+        279,
+        463
+      ],
+      "quad_xy": [
+        [
+          216.49,
+          456.12
+        ],
+        [
+          235.24,
+          330.94
+        ],
+        [
+          279.26,
+          336.8
+        ],
+        [
+          259.78,
+          462.71
+        ]
+      ],
+      "rotation_degrees": 270,
+      "proposed_rotation_degrees": 270,
+      "status": "pending",
+      "confidence": 0.862,
+      "ocr_confidence": 0.985,
+      "ocr_text_clue": "290365",
+      "includes_fractional_wheel": true,
+      "expanded_left": false,
+      "expanded_right": false,
+      "failure_reason": ""
+    },
+    "923e2146e3df3e3f95bac45d3e17a8ad7fd7fd1d6fa750f9cab6a88dd62f89f2": {
+      "image": "C:\\Users\\kusha\\ocr\\benchmarks\\annotator_pilot_10\\images\\od65.jpg",
+      "sha256": "923e2146e3df3e3f95bac45d3e17a8ad7fd7fd1d6fa750f9cab6a88dd62f89f2",
+      "width": 1000,
+      "height": 750,
+      "meter_type": "unknown",
+      "lighting": "day",
+      "approved": false,
+      "source": "ai_pp_ocrv6",
+      "ocr_version": "PP-OCRv6",
+      "elapsed_ms": 1271.0,
+      "bbox_xyxy": [
+        469,
+        242,
+        563,
+        562
+      ],
+      "quad_xy": [
+        [
+          468.6,
+          560.86
+        ],
+        [
+          470.68,
+          241.98
+        ],
+        [
+          563.4,
+          243.14
+        ],
+        [
+          560.32,
+          562.02
+        ]
+      ],
+      "rotation_degrees": 270,
+      "proposed_rotation_degrees": 270,
+      "status": "pending",
+      "confidence": 0.836,
+      "ocr_confidence": 0.993,
+      "ocr_text_clue": "77062",
+      "includes_fractional_wheel": false,
+      "expanded_left": false,
+      "expanded_right": false,
+      "failure_reason": ""
+    },
+    "c134599bfb49894bf3d55936689087b25fa5e56fb8c108bf65968e6986c9df76": {
+      "image": "C:\\Users\\kusha\\ocr\\benchmarks\\annotator_pilot_10\\images\\ODO V 48.jpg",
+      "sha256": "c134599bfb49894bf3d55936689087b25fa5e56fb8c108bf65968e6986c9df76",
+      "width": 612,
+      "height": 816,
+      "meter_type": "unknown",
+      "lighting": "day",
+      "approved": false,
+      "source": "ai_pp_ocrv6",
+      "ocr_version": "PP-OCRv6",
+      "elapsed_ms": 1995.7,
+      "bbox_xyxy": null,
+      "quad_xy": null,
+      "rotation_degrees": 0,
+      "proposed_rotation_degrees": 0,
+      "status": "needs_manual_box",
+      "confidence": 0.0,
+      "ocr_confidence": 0.0,
+      "ocr_text_clue": "",
+      "includes_fractional_wheel": false,
+      "expanded_left": false,
+      "expanded_right": false,
+      "failure_reason": "possible_clock_only"
+    },
+    "3f5d76d218a1c6d137704ec59df68575e501d0fd286b575c37d69c87aaff7dca": {
+      "image": "C:\\Users\\kusha\\ocr\\benchmarks\\annotator_pilot_10\\images\\ODO VIK 032.jpg",
+      "sha256": "3f5d76d218a1c6d137704ec59df68575e501d0fd286b575c37d69c87aaff7dca",
+      "width": 1020,
+      "height": 765,
+      "meter_type": "mechanical",
+      "lighting": "day",
+      "approved": false,
+      "source": "ai_pp_ocrv6",
+      "ocr_version": "PP-OCRv6",
+      "elapsed_ms": 1562.0,
+      "bbox_xyxy": [
+        466,
+        358,
+        592,
+        446
+      ],
+      "quad_xy": [
+        [
+          573.11,
+          446.36
+        ],
+        [
+          466.08,
+          397.08
+        ],
+        [
+          484.64,
+          357.64
+        ],
+        [
+          591.67,
+          406.92
+        ]
+      ],
+      "rotation_degrees": 180,
+      "proposed_rotation_degrees": 180,
+      "status": "pending",
+      "confidence": 0.868,
+      "ocr_confidence": 0.996,
+      "ocr_text_clue": "477492",
+      "includes_fractional_wheel": true,
+      "expanded_left": false,
+      "expanded_right": false,
+      "failure_reason": ""
+    },
+    "1a0741bbb683e93f472e21b221aadebc967d5b5a25e3da5fc3278c0b97266dca": {
+      "image": "C:\\Users\\kusha\\ocr\\benchmarks\\annotator_pilot_10\\images\\ODO VIK 040.jpg",
+      "sha256": "1a0741bbb683e93f472e21b221aadebc967d5b5a25e3da5fc3278c0b97266dca",
+      "width": 612,
+      "height": 816,
+      "meter_type": "mechanical",
+      "lighting": "day",
+      "approved": false,
+      "source": "ai_pp_ocrv6",
+      "ocr_version": "PP-OCRv6",
+      "elapsed_ms": 1502.6,
+      "bbox_xyxy": [
+        261,
+        309,
+        405,
+        457
+      ],
+      "quad_xy": [
+        [
+          261.25,
+          413.66
+        ],
+        [
+          358.76,
+          309.46
+        ],
+        [
+          405.45,
+          352.38
+        ],
+        [
+          308.74,
+          456.58
+        ]
+      ],
+      "rotation_degrees": 0,
+      "proposed_rotation_degrees": 0,
+      "status": "pending",
+      "confidence": 0.839,
+      "ocr_confidence": 0.926,
+      "ocr_text_clue": "11773",
+      "includes_fractional_wheel": false,
+      "expanded_left": false,
+      "expanded_right": false,
+      "failure_reason": ""
+    },
+    "625e33c0510b8e48b66dd92964cf163a2eb5dc90af2d78f9815b8d30338e1c95": {
+      "image": "C:\\Users\\kusha\\ocr\\benchmarks\\annotator_pilot_10\\images\\odo_0002.jpg",
+      "sha256": "625e33c0510b8e48b66dd92964cf163a2eb5dc90af2d78f9815b8d30338e1c95",
+      "width": 1024,
+      "height": 768,
+      "meter_type": "unknown",
+      "lighting": "day",
+      "approved": false,
+      "source": "ai_pp_ocrv6",
+      "ocr_version": "PP-OCRv6",
+      "elapsed_ms": 1442.1,
+      "bbox_xyxy": [
+        491,
+        225,
+        617,
+        545
+      ],
+      "quad_xy": [
+        [
+          541.45,
+          544.87
+        ],
+        [
+          491.15,
+          237.89
+        ],
+        [
+          566.55,
+          225.13
+        ],
+        [
+          616.85,
+          532.11
+        ]
+      ],
+      "rotation_degrees": 270,
+      "proposed_rotation_degrees": 270,
+      "status": "pending",
+      "confidence": 0.767,
+      "ocr_confidence": 0.958,
+      "ocr_text_clue": "180637",
+      "includes_fractional_wheel": false,
+      "expanded_left": false,
+      "expanded_right": false,
+      "failure_reason": ""
+    },
+    "07b209f0393bb09962ab9ddbbc5dd6cefc6da769907e826c8f6439fa547b6c08": {
+      "image": "C:\\Users\\kusha\\ocr\\benchmarks\\annotator_pilot_10\\images\\odo_0034.jpg",
+      "sha256": "07b209f0393bb09962ab9ddbbc5dd6cefc6da769907e826c8f6439fa547b6c08",
+      "width": 1000,
+      "height": 750,
+      "meter_type": "mechanical",
+      "lighting": "day",
+      "approved": false,
+      "source": "ai_pp_ocrv6",
+      "ocr_version": "PP-OCRv6",
+      "elapsed_ms": 1253.3,
+      "bbox_xyxy": [
+        341,
+        290,
+        386,
+        460
+      ],
+      "quad_xy": [
+        [
+          341.01,
+          459.12
+        ],
+        [
+          343.07,
+          289.72
+        ],
+        [
+          385.99,
+          290.88
+        ],
+        [
+          383.93,
+          460.28
+        ]
+      ],
+      "rotation_degrees": 270,
+      "proposed_rotation_degrees": 270,
+      "status": "pending",
+      "confidence": 0.852,
+      "ocr_confidence": 0.968,
+      "ocr_text_clue": "285908",
+      "includes_fractional_wheel": false,
+      "expanded_left": false,
+      "expanded_right": false,
+      "failure_reason": ""
+    },
+    "85deaa5872955fa473dde8d821ccb37a710bbbd2810312a5aa43fdbe655b5d6a": {
+      "image": "C:\\Users\\kusha\\ocr\\benchmarks\\annotator_pilot_10\\images\\odo_0050.jpg",
+      "sha256": "85deaa5872955fa473dde8d821ccb37a710bbbd2810312a5aa43fdbe655b5d6a",
+      "width": 768,
+      "height": 1020,
+      "meter_type": "unknown",
+      "lighting": "day",
+      "approved": false,
+      "source": "ai_pp_ocrv6",
+      "ocr_version": "PP-OCRv6",
+      "elapsed_ms": 2427.4,
+      "bbox_xyxy": null,
+      "quad_xy": null,
+      "rotation_degrees": 0,
+      "proposed_rotation_degrees": 0,
+      "status": "needs_manual_box",
+      "confidence": 0.0,
+      "ocr_confidence": 0.0,
+      "ocr_text_clue": "",
+      "includes_fractional_wheel": false,
+      "expanded_left": false,
+      "expanded_right": false,
+      "failure_reason": "only_short_fragments"
+    },
+    "1eead5c9969642470540bfda8b2ec87e183cb69aff11dccbc0e16a3f5cb6ab02": {
+      "image": "C:\\Users\\kusha\\ocr\\benchmarks\\annotator_pilot_10\\images\\odo_0415.jpg",
+      "sha256": "1eead5c9969642470540bfda8b2ec87e183cb69aff11dccbc0e16a3f5cb6ab02",
+      "width": 1024,
+      "height": 768,
+      "meter_type": "mechanical",
+      "lighting": "day",
+      "approved": false,
+      "source": "ai_pp_ocrv6",
+      "ocr_version": "PP-OCRv6",
+      "elapsed_ms": 947.7,
+      "bbox_xyxy": [
+        199,
+        90,
+        359,
+        615
+      ],
+      "quad_xy": [
+        [
+          208.6,
+          615.24
+        ],
+        [
+          198.6,
+          93.24
+        ],
+        [
+          349.4,
+          89.76
+        ],
+        [
+          359.4,
+          611.76
+        ]
+      ],
+      "rotation_degrees": 270,
+      "proposed_rotation_degrees": 270,
+      "status": "pending",
+      "confidence": 0.891,
+      "ocr_confidence": 0.948,
+      "ocr_text_clue": "277224",
+      "includes_fractional_wheel": false,
+      "expanded_left": false,
+      "expanded_right": false,
+      "failure_reason": ""
+    }
+  }
+}

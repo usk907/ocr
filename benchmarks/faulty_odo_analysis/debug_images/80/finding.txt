@@ -1,0 +1,6 @@
+ODO VIK 047.jpg  P0  Pass selection
+Three orientations retained total. Deskew dropped interior 1 and won.
+Selected 5_deskew-25.0   Candidate 1340   Returned 1340
+Odometer data extracted successfully.
+main.py 143-166 _pass_rank and run_best_pass 182-262
+Orientation and confidence can outweigh repeated full readings. Compare same-region coverage and agreement before accepting a shorter or conflicting string.

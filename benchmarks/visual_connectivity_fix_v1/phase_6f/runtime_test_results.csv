@@ -1,0 +1,9 @@
+image,semantic_equal_modes,baseline_equal,seconds_off,seconds_on,reading,pass,redo
+od51.jpg,True,True,2.035,1.912,null,rotated_180_region,True
+od13.jpg,True,True,0.947,1.158,"{""value"": 24914, ""confidence"": 0.83, ""level"": ""medium"", ""ocrConfidence"": 0.983, ""requiresReview"": true}",original_region,False
+od70.jpg,True,True,1.742,1.982,"{""value"": 55261.8, ""confidence"": 0.854, ""level"": ""medium"", ""ocrConfidence"": 0.922, ""decimalPlacementConfidence"": 0.854, ""decimalStatus"": ""decimal"", ""requiresReview"": true}",original_region,False
+ODO V 37.jpg,True,True,1.226,1.426,"{""value"": 114187, ""confidence"": 0.83, ""level"": ""medium"", ""ocrConfidence"": 0.965, ""requiresReview"": true}",original_region,False
+ODO V 47.jpg,True,True,2.533,2.577,"{""value"": 58505, ""confidence"": 0.79, ""level"": ""medium"", ""ocrConfidence"": 1.0, ""requiresReview"": true}",rotated_90_ccw_km_anchor,False
+od39.jpg,True,True,1.075,1.233,"{""value"": 104648, ""confidence"": 0.83, ""level"": ""medium"", ""ocrConfidence"": 0.999, ""requiresReview"": true}",rotated_180,False
+od37.jpg,True,True,2.208,2.232,"{""value"": 41291.3, ""confidence"": 0.87, ""level"": ""medium"", ""ocrConfidence"": 0.92, ""decimalPlacementConfidence"": 0.97, ""decimalStatus"": ""decimal"", ""requiresReview"": true}",rotated_90_cw_polarity,False
+odo_0415.jpg,True,True,0.744,0.979,"{""value"": 27722.4, ""confidence"": 0.937, ""level"": ""high"", ""ocrConfidence"": 0.937, ""decimalPlacementConfidence"": 0.94, ""decimalStatus"": ""decimal"", ""requiresReview"": false}",rotated_90_cw,False

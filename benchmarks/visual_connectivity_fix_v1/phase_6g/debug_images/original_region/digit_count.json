@@ -1,0 +1,98 @@
+{
+  "ocrCount": 6,
+  "estimatedCount": null,
+  "alternatives": [
+    {
+      "count": 3,
+      "score": 0.9303,
+      "boundaries": [
+        0,
+        104,
+        211,
+        355
+      ],
+      "foregroundRatio": 0.3034,
+      "pitch": 118.33,
+      "polarity": "dark_on_light"
+    },
+    {
+      "count": 4,
+      "score": 0.91,
+      "boundaries": [
+        0,
+        104,
+        159,
+        247,
+        355
+      ],
+      "foregroundRatio": 0.3034,
+      "pitch": 88.75,
+      "polarity": "dark_on_light"
+    },
+    {
+      "count": 7,
+      "score": 0.9065,
+      "boundaries": [
+        0,
+        56,
+        104,
+        159,
+        204,
+        245,
+        311,
+        355
+      ],
+      "foregroundRatio": 0.3034,
+      "pitch": 50.71,
+      "polarity": "dark_on_light"
+    }
+  ],
+  "uncertain": true,
+  "reasons": [
+    "count_scores_close"
+  ],
+  "completeness": true,
+  "firstClipped": false,
+  "lastClipped": false,
+  "foregroundPolarity": "dark_on_light",
+  "characterPitch": 118.33,
+  "hypotheses": [
+    {
+      "digitCount": 6,
+      "complete": true,
+      "coverage": 1.0,
+      "boundaries": [
+        0,
+        60,
+        110,
+        179,
+        243,
+        291,
+        355
+      ]
+    },
+    {
+      "digitCount": 3,
+      "complete": true,
+      "coverage": 1.0,
+      "boundaries": [
+        0,
+        106,
+        220,
+        355
+      ]
+    },
+    {
+      "digitCount": 4,
+      "complete": true,
+      "coverage": 1.0,
+      "boundaries": [
+        0,
+        78,
+        179,
+        253,
+        355
+      ]
+    }
+  ]
+}

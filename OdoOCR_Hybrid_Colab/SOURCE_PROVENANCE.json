@@ -1,0 +1,266 @@
+[
+  {
+    "source": "analog_deskew.py",
+    "sha256": "101fba86c58798162d5b8da6e16d6a2a42be3a8d151f2997df35971b8303e8e5",
+    "extraction": "byte-for-byte"
+  },
+  {
+    "source": "parsers/odometer.py",
+    "sha256": "ba7f90369721ef705999d29f39d9190cf16556f182b073cc8eb59523a84828f0",
+    "extraction": "byte-for-byte"
+  },
+  {
+    "source": "analysis/adaptive_reconstruction.py",
+    "sha256": "564b02ec879cb1d285ab2b1efb2b8405696a0552f89bc6cf02fe0c200029a045",
+    "extraction": "byte-for-byte"
+  },
+  {
+    "source": "analysis/cropped_odometer.py",
+    "sha256": "70be0b920a898dec5d09267e151b5e03bac2d2535a09e7f5a4971ce6b31c0c91",
+    "extraction": "byte-for-byte"
+  },
+  {
+    "source": "analysis/dashboard.py",
+    "sha256": "7b0734e34d9e80c25fe05f66cba250937ca6205efc1ec093feb8e1a3441efe25",
+    "extraction": "byte-for-byte"
+  },
+  {
+    "source": "analysis/decimal_verification.py",
+    "sha256": "071c67c58b450e5fc5ddb65dd00d20ea46a216cd6d6e0c96d56860539ef1f387",
+    "extraction": "byte-for-byte"
+  },
+  {
+    "source": "analysis/decimal_wheel.py",
+    "sha256": "c4141cd2a7c0a6f1002b414182a22936f5612435b58160c538d377099f4a84d0",
+    "extraction": "byte-for-byte"
+  },
+  {
+    "source": "analysis/detector.py",
+    "sha256": "5f77b9ecade2ac0692172cb3663d5bc9f357e2183ab28616d443676e1a3eb653",
+    "extraction": "byte-for-byte"
+  },
+  {
+    "source": "analysis/diagnostics.py",
+    "sha256": "74d7d47c097d17630c072d9208a3c5680845f9485e442ed091764f6375eddf3c",
+    "extraction": "byte-for-byte"
+  },
+  {
+    "source": "analysis/digit_count.py",
+    "sha256": "a929c6264a1a18dd6b7225ab0f8dce98b9eccb365dde5b88665761e8ad5d9e3d",
+    "extraction": "byte-for-byte"
+  },
+  {
+    "source": "analysis/digit_segmentation.py",
+    "sha256": "e8accd13395b312834f5d3b438d760d247440ffb60e1ebb8a9d279fb505ea2f6",
+    "extraction": "byte-for-byte"
+  },
+  {
+    "source": "analysis/digit_templates.py",
+    "sha256": "cad006854064ad3243252f3a54da60228be97d8d832f7b4b6801cfa22db634c2",
+    "extraction": "byte-for-byte"
+  },
+  {
+    "source": "analysis/display_reconstruction.py",
+    "sha256": "6b57559dbcf24765e775daedbe3e4144f3ad15856eb54c94aa21f097ca554f80",
+    "extraction": "byte-for-byte"
+  },
+  {
+    "source": "analysis/engine.py",
+    "sha256": "20b0e996b0397daed3e456acf9a3d27d5afdb8fb210a342a4f47838403ecd97b",
+    "extraction": "byte-for-byte"
+  },
+  {
+    "source": "analysis/odometer_localization.py",
+    "sha256": "f6ef1b4326cd409455dbe4ae1a20cd2140a1aeb673c5ff9e1a41362d6d295a73",
+    "extraction": "byte-for-byte"
+  },
+  {
+    "source": "analysis/pipeline.py",
+    "sha256": "5f795ba8699e1fa73ca37925a666d108391b9d6d7bb0443cea83d434d4b3ded2",
+    "extraction": "byte-for-byte"
+  },
+  {
+    "source": "analysis/reliability.py",
+    "sha256": "89a8224d168ff37b24896952223268a384e2b0ac04d8548cff59686005a60237",
+    "extraction": "byte-for-byte"
+  },
+  {
+    "source": "analysis/supporting_wheels.py",
+    "sha256": "c4adf87a051044672b200c1981e47e388c5ca6227579dfa6c1718c2a31b369cc",
+    "extraction": "byte-for-byte"
+  },
+  {
+    "source": "analysis/targeted_recovery.py",
+    "sha256": "03cf506a8f25f2a6f6895328113c31e1444314813d2398e37ea2abf50bb72418",
+    "extraction": "byte-for-byte"
+  },
+  {
+    "source": "analysis/validation.py",
+    "sha256": "de2c25b3e899eafd50c90bccd9cab33ddfed4740579bc48caac536fd8c999072",
+    "extraction": "byte-for-byte"
+  },
+  {
+    "source": "analysis/visual_pipeline.py",
+    "sha256": "e96eaa29bacd2769bc1e9ef8de8bfc69e44ffc601ee1cdc602832ab4bdc73011",
+    "extraction": "byte-for-byte"
+  },
+  {
+    "source": "analysis/visual_verification.py",
+    "sha256": "a61dde10431614daec46dea2223a112afeea4f72fb0316d7df0df4373da702da",
+    "extraction": "byte-for-byte"
+  },
+  {
+    "source": "analysis/__init__.py",
+    "sha256": "c1e4d1db89d29fc40a818bbfd19865e9f32e191de493c58f4d440e4e1d46d9a6",
+    "extraction": "byte-for-byte"
+  },
+  {
+    "source": "analysis/additional_recovery/candidate_verification.py",
+    "sha256": "2fc183f29f9ddde84dc63c97a73f2ffeccd5ac20df39f88d84056191d3d60c09",
+    "extraction": "byte-for-byte"
+  },
+  {
+    "source": "analysis/additional_recovery/context_filter.py",
+    "sha256": "d4413c009fa3e9acb220849f9c332ff6613cf6be3e5c1e59a456ad06524b9126",
+    "extraction": "byte-for-byte"
+  },
+  {
+    "source": "analysis/additional_recovery/digital_recovery.py",
+    "sha256": "3def06051c76a98d4016ec81b26c006ac339f567ab7f8a906a8ae1a8f19b08b7",
+    "extraction": "byte-for-byte"
+  },
+  {
+    "source": "analysis/additional_recovery/dispatcher.py",
+    "sha256": "02d499af5442fee6cdd89dc2ac221a46d8510e82d79fa3c4a47f38954709d7a3",
+    "extraction": "byte-for-byte"
+  },
+  {
+    "source": "analysis/additional_recovery/display_localization.py",
+    "sha256": "47774cbd8b86fbb8a1708eddfeaf436a2f127cd82d3e0c5a600359852759d4ad",
+    "extraction": "byte-for-byte"
+  },
+  {
+    "source": "analysis/additional_recovery/display_type.py",
+    "sha256": "dc982afd564544aaf1aae30c5102dd80377c9297fb853ed4cd432e8fe1201db5",
+    "extraction": "byte-for-byte"
+  },
+  {
+    "source": "analysis/additional_recovery/mechanical_recovery.py",
+    "sha256": "9251f9dd17d3a3aada67e6282cd592235ea14da297a5f6ee7e7ea0c480987595",
+    "extraction": "byte-for-byte"
+  },
+  {
+    "source": "analysis/additional_recovery/recovery_eligibility.py",
+    "sha256": "81064753797b7ba4a5c587e06c7e2c9287b97ad4a7652ffe6de7460e8f102191",
+    "extraction": "byte-for-byte"
+  },
+  {
+    "source": "analysis/additional_recovery/__init__.py",
+    "sha256": "f97a07f78aff15b28a3ab0073713636c5f3eeebb53dbeebb9406f4d65dd68fa4",
+    "extraction": "byte-for-byte"
+  },
+  {
+    "source": "main.py",
+    "start": 33,
+    "end": 33,
+    "symbol": "_DAY_GAMMA_LUT",
+    "sha256": "235ef44e3f5fab7c28f0b36320f0bc111f2368a831ca00dca62bacb4a94dcf71",
+    "extraction": "exact source segment; imports supplied separately"
+  },
+  {
+    "source": "main.py",
+    "start": 34,
+    "end": 34,
+    "symbol": "_NIGHT_GAMMA_LUT",
+    "sha256": "0be00caa7922b0c8565d80f346919b869d0f56c6f1a5b87e83ddee805647056d",
+    "extraction": "exact source segment; imports supplied separately"
+  },
+  {
+    "source": "main.py",
+    "start": 58,
+    "end": 75,
+    "symbol": "decode_and_resize",
+    "sha256": "b2bebb15002e05ccc8356c65a22ada371d02f89e239541775d54b469e6fb7b17",
+    "extraction": "exact source segment; imports supplied separately"
+  },
+  {
+    "source": "main.py",
+    "start": 78,
+    "end": 80,
+    "symbol": "detect_lighting",
+    "sha256": "0ac8b8971d0010d8fe487c61702874ab41959a92d9b056220e5e8cf550a61a9a",
+    "extraction": "exact source segment; imports supplied separately"
+  },
+  {
+    "source": "main.py",
+    "start": 83,
+    "end": 90,
+    "symbol": "enhance_contrast_and_sharp",
+    "sha256": "bffce12dc5d06de70974b7faa054c92fa4d32f02ac94bab72eade26ef7de02b2",
+    "extraction": "exact source segment; imports supplied separately"
+  },
+  {
+    "source": "main.py",
+    "start": 93,
+    "end": 98,
+    "symbol": "enhance_adaptive",
+    "sha256": "03922c8ee45f7acf67528964559df1340f409ad0ff8554a6cf9a3e01a9a3b372",
+    "extraction": "exact source segment; imports supplied separately"
+  },
+  {
+    "source": "main.py",
+    "start": 101,
+    "end": 109,
+    "symbol": "make_center_dial_zoom",
+    "sha256": "b6d7ee27ce64ccf2cc871f8ad0b1925b2e472bc8a35e9dd7d3febfc4e4f6a432",
+    "extraction": "exact source segment; imports supplied separately"
+  },
+  {
+    "source": "main.py",
+    "start": 139,
+    "end": 139,
+    "symbol": "_TARGET_FIELDS",
+    "sha256": "e1f4304e7f1778cd2710e477309e4a7f218267f8c4ac84617d5235a70e6cee6c",
+    "extraction": "exact source segment; imports supplied separately"
+  },
+  {
+    "source": "main.py",
+    "start": 140,
+    "end": 140,
+    "symbol": "_FIELD_ALIASES",
+    "sha256": "c30a9f6abca109dc6950edf089c210a66d3e5f0c3138225353ed0aeba9075c48",
+    "extraction": "exact source segment; imports supplied separately"
+  },
+  {
+    "source": "main.py",
+    "start": 143,
+    "end": 148,
+    "symbol": "_normalize_extracted_fields",
+    "sha256": "4e32345729ec696c75c246863f7b32b1faaef8819df8f910f00d56bf3da217eb",
+    "extraction": "exact source segment; imports supplied separately"
+  },
+  {
+    "source": "main.py",
+    "start": 151,
+    "end": 155,
+    "symbol": "_is_high_confidence_field",
+    "sha256": "3b1e406b7446c923a5f185200104c0afc4d2d5356bf405402cb7f8b266f9aae8",
+    "extraction": "exact source segment; imports supplied separately"
+  },
+  {
+    "source": "main.py",
+    "start": 158,
+    "end": 159,
+    "symbol": "_has_field_conflict",
+    "sha256": "68187a0b1d29d0ca3f429cf3dde64bf30d29f96751bedb7d796a4c1fec7d5e49",
+    "extraction": "exact source segment; imports supplied separately"
+  },
+  {
+    "source": "main.py",
+    "start": 162,
+    "end": 266,
+    "symbol": "_build_extraction_status",
+    "sha256": "5d7a152a719d40b1b67e504eb1fa8f52657246e808824ecd517f936903761124",
+    "extraction": "exact source segment; imports supplied separately"
+  }
+]

@@ -1,0 +1,6 @@
+ODO VIK 040.jpg  P0  Incomplete OCR
+Leading 1 dropped from ODO beside clock.
+Selected 1_cw   Candidate 1773   Returned 1773
+Odometer data extracted successfully.
+main.py 111-124 run_ocr and 158-166 _is_confident_match
+A partial string can score highly. Check both display edges and retry a padded native-resolution crop before early exit.

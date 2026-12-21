@@ -1,0 +1,6 @@
+od39.jpg  P0  Clock or trip interference
+Nearest ODO match is clock text 806 below the label. Exact distance detected.
+Selected 1_cw   Candidate 806   Returned 806
+Odometer data extracted successfully.
+parsers/odometer.py 298-308 and 349-366 parse_odometer
+Nearest-label and digit-length rules admit time fragments. Associate TOTAL and ODO by row, retain separators and distinguish trip-only screens.

@@ -1,0 +1,18 @@
+category,existing_path,visual_path,limitations
+Mechanical decimal,parser decimal wheel; shadow only original upright candidate,conditional,no independent decimal verification
+Mechanical integer,parser drum evidence,conditional,weakly distinguished from tenths
+Digital decimal,RapidOCR parser,conditional,decimal point not independently localized
+Digital integer,RapidOCR parser,conditional,candidate-shape matching templates only
+Dashboard plus trip,parse_odometer trip association,conditional,label proximity heuristics
+Clear upright,full original pass,conditional,may early break
+Cropped image,read_cropped_odometer fallback,not shadow-connected,visual hook bypassed for returned crop
+Tilted/perspective,deskew and rectify recovery,not shadow-connected,coordinates/provenance lost
+Rotated,orientation trial,bypassed except orientation 0,visual hook refuses rotated winner
+Partial,region/cropped recovery,bypassed,candidate may have no reading
+Blurred,adaptive preprocessing,conditional,no blur-specific quality rejection
+Low light,gamma/CLAHE enhancement,conditional,only if trigger
+Glare,day enhancement,conditional,no explicit glare localization
+Low resolution,resize max width 960,conditional,small source may degrade
+Dirty/obstructed,OCR only,conditional,no occlusion model
+Transitioning wheel,decimal wheel analysis,conditional,transition ambiguity confidence
+Invalid no odo,redo response,not applicable,visual hook lacks valid reading

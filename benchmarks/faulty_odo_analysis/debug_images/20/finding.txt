@@ -1,0 +1,6 @@
+od50.jpg  P3  Digit recognition
+Needle and blur obscure end cells. Low score triggered redo.
+Selected 7_deskew25.0   Candidate 80786   Returned None
+Odometer reading confidence is too low. Please retake the photo clearly with better lighting and no glare.
+main.py 111-124 run_ocr
+Character substitutions persist despite token confidence. Compare aligned glyphs across local contrast variants and review disagreements.

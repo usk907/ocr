@@ -1,0 +1,303 @@
+{
+ "id": 28,
+ "image": "dataset\\faulty_odo\\od78.jpg",
+ "sha256": "bb1d1dcb50f02a5dad2351460a42913b658f9ac48ac75cceeda80d9cda4577c1",
+ "width": 612,
+ "height": 816,
+ "passes": [
+  {
+   "angle": null,
+   "detections": [
+    {
+     "text": "40",
+     "confidence": 1.0,
+     "box": [
+      [
+       240.0,
+       391.0
+      ],
+      [
+       262.0,
+       391.0
+      ],
+      [
+       262.0,
+       407.0
+      ],
+      [
+       240.0,
+       407.0
+      ]
+     ]
+    },
+    {
+     "text": "59977",
+     "confidence": 0.996,
+     "box": [
+      [
+       274.0,
+       387.0
+      ],
+      [
+       359.0,
+       402.0
+      ],
+      [
+       354.0,
+       428.0
+      ],
+      [
+       270.0,
+       412.0
+      ]
+     ]
+    },
+    {
+     "text": "100",
+     "confidence": 0.998,
+     "box": [
+      [
+       365.0,
+       396.0
+      ],
+      [
+       395.0,
+       399.0
+      ],
+      [
+       393.0,
+       418.0
+      ],
+      [
+       364.0,
+       415.0
+      ]
+     ]
+    },
+    {
+     "text": "km/h",
+     "confidence": 0.993,
+     "box": [
+      [
+       282.0,
+       507.0
+      ],
+      [
+       323.0,
+       513.0
+      ],
+      [
+       319.0,
+       535.0
+      ],
+      [
+       278.0,
+       528.0
+      ]
+     ]
+    },
+    {
+     "text": "ON",
+     "confidence": 0.917,
+     "box": [
+      [
+       245.0,
+       758.0
+      ],
+      [
+       278.0,
+       762.0
+      ],
+      [
+       274.0,
+       789.0
+      ],
+      [
+       241.0,
+       785.0
+      ]
+     ]
+    }
+   ],
+   "parsed": {
+    "odometer": {
+     "value": 59977,
+     "confidence": 0.996,
+     "level": "high",
+     "ocrConfidence": 0.996,
+     "requiresReview": false
+    },
+    "trip": null,
+    "unit": {
+     "value": "km",
+     "confidence": null,
+     "level": "default",
+     "requiresReview": true
+    }
+   },
+   "candidates": [
+    {
+     "raw": "59977",
+     "value": 59977.0,
+     "digits": 5,
+     "is_decimal": false,
+     "has_unit": false,
+     "from_speedo_merge": false,
+     "suspected_clipped": false,
+     "suspected_overflow": false,
+     "suspected_noisy": false,
+     "box": [
+      [
+       274.0,
+       387.0
+      ],
+      [
+       359.0,
+       402.0
+      ],
+      [
+       354.0,
+       428.0
+      ],
+      [
+       270.0,
+       412.0
+      ]
+     ],
+     "start_frac": 0.0,
+     "decimal_status": null,
+     "decimal_confidence": null,
+     "decimal_reason": null,
+     "requires_review": false,
+     "center": [
+      314.25,
+      407.25
+     ],
+     "confidence": 0.996,
+     "from_odo_box": false,
+     "from_trip_box": false,
+     "trip_sub": null,
+     "used": true
+    }
+   ],
+   "pick": {
+    "raw": "59977",
+    "value": 59977.0,
+    "digits": 5,
+    "is_decimal": false,
+    "has_unit": false,
+    "from_speedo_merge": false,
+    "suspected_clipped": false,
+    "suspected_overflow": false,
+    "suspected_noisy": false,
+    "box": [
+     [
+      274.0,
+      387.0
+     ],
+     [
+      359.0,
+      402.0
+     ],
+     [
+      354.0,
+      428.0
+     ],
+     [
+      270.0,
+      412.0
+     ]
+    ],
+    "start_frac": 0.0,
+    "decimal_status": null,
+    "decimal_confidence": null,
+    "decimal_reason": null,
+    "requires_review": false,
+    "center": [
+     314.25,
+     407.25
+    ],
+    "confidence": 0.996,
+    "from_odo_box": false,
+    "from_trip_box": false,
+    "trip_sub": null,
+    "used": true
+   },
+   "selected": true,
+   "frame": "0_input",
+   "rank": [
+    1,
+    1,
+    1,
+    1,
+    0.996,
+    1
+   ]
+  }
+ ],
+ "error": null,
+ "result": {
+  "extractedData": {
+   "odometer": {
+    "value": 59977,
+    "confidence": 0.996,
+    "level": "high",
+    "ocrConfidence": 0.996,
+    "requiresReview": false
+   },
+   "trip": null,
+   "unit": {
+    "value": "km",
+    "confidence": null,
+    "level": "default",
+    "requiresReview": true
+   }
+  },
+  "status": "success",
+  "redoRequired": false,
+  "message": "Odometer data extracted successfully.",
+  "image": "od78.jpg",
+  "candidateParameters": [
+   {
+    "value": 59977,
+    "confidence": 0.996,
+    "level": "high",
+    "ocrConfidence": 0.996,
+    "requiresReview": false,
+    "field": "odometer"
+   }
+  ],
+  "docType": "odometer",
+  "lighting": "day",
+  "passUsed": "original",
+  "processingTimeSec": 0.25,
+  "allDetectedData": [
+   {
+    "text": "40",
+    "confidence": 1.0,
+    "level": "high"
+   },
+   {
+    "text": "59977",
+    "confidence": 0.996,
+    "level": "high"
+   },
+   {
+    "text": "100",
+    "confidence": 0.998,
+    "level": "high"
+   },
+   {
+    "text": "km/h",
+    "confidence": 0.993,
+    "level": "high"
+   },
+   {
+    "text": "ON",
+    "confidence": 0.917,
+    "level": "high"
+   }
+  ]
+ },
+ "aligned": true
+}

@@ -1,0 +1,4 @@
+mode,images,average_seconds,p95_seconds,peak_memory_mb,hardware,shadow_enabled
+baseline,68,1.6803372073526963,2.331891599998926,not sampled in this run,local Windows desktop; not a 1GB/2vCPU server simulation,False
+candidate,68,1.7366375720581237,2.5793833999923663,not sampled in this run,local Windows desktop; not a 1GB/2vCPU server simulation,False
+supplemental_current_memory,3,1.819791633330402,2.581079999989015,349.62,local Windows desktop; supplemental 3-image run,False

@@ -1,0 +1,33 @@
+{
+  "python_test_exit": 0,
+  "python_test_output": "C:\\Users\\kusha\\ocr\\.venv\\Lib\\site-packages\\fastapi\\testclient.py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.\n  from starlette.testclient import TestClient as TestClient  # noqa\ntest_cardinal_and_fine_inverse (test_studio.GeometryTests.test_cardinal_and_fine_inverse) ... ok\ntest_exif_all_eight_pixel_exact (test_studio.GeometryTests.test_exif_all_eight_pixel_exact) ... ok\ntest_invalid_quad (test_studio.GeometryTests.test_invalid_quad) ... ok\ntest_duplicates_groups_and_benchmark_leakage (test_studio.StudioTests.test_duplicates_groups_and_benchmark_leakage) ... ok\ntest_exports_verified_only_and_unreadable_detection (test_studio.StudioTests.test_exports_verified_only_and_unreadable_detection) ... ok\ntest_http_proposal_import_and_local_boundary (test_studio.StudioTests.test_http_proposal_import_and_local_boundary) ... ok\ntest_missing_benchmark_and_invalid_annotations (test_studio.StudioTests.test_missing_benchmark_and_invalid_annotations) ... ok\ntest_persistence_revision_and_verified_lock (test_studio.StudioTests.test_persistence_revision_and_verified_lock) ... ok\n\n----------------------------------------------------------------------\nRan 8 tests in 3.419s\n\nOK\n",
+  "frontend_exit": 0,
+  "frontend_output": "Frontend canvas tests passed: coordinate round-trip, draw, undo, redo, resize, move, verified lock\n",
+  "javascript_syntax_exit": 0,
+  "parsed_python_files": [
+    "app.py",
+    "datasets.py",
+    "geometry.py",
+    "store.py",
+    "validate.py",
+    "tests/test_studio.py"
+  ],
+  "preexisting_files_hash_checked": 19359,
+  "changed_preexisting_files": [],
+  "dataset_discovery_counts": {
+    "image_entries": 878,
+    "unique_byte_hashes": 877,
+    "invalid_image_headers": [],
+    "exact_duplicate_groups": [
+      [
+        "train/od12 - Copy.jpg",
+        "train/od12.jpg"
+      ]
+    ]
+  },
+  "browser_visual_check": "Blocked: available automation browser could not connect to loopback test server; no screenshot/full visual validation claimed",
+  "server_smoke_check": "Uvicorn started on loopback8793 with isolated synthetic database, then stopped; ASGI HTTP contract covered by TestClient",
+  "model_inference_cuda": "Not exercised; optional trained YOLO26n best.pt not supplied",
+  "production_service": "Not started, stopped or modified",
+  "installs_downloads_training_uploads": "None"
+}

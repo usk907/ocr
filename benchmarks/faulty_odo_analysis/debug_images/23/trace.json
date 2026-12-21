@@ -1,0 +1,383 @@
+{
+ "id": 23,
+ "image": "dataset\\faulty_odo\\od65.jpg",
+ "sha256": "923e2146e3df3e3f95bac45d3e17a8ad7fd7fd1d6fa750f9cab6a88dd62f89f2",
+ "width": 1000,
+ "height": 750,
+ "passes": [
+  {
+   "angle": null,
+   "detections": [
+    {
+     "text": "2:22h",
+     "confidence": 0.881,
+     "box": [
+      [
+       260.0,
+       239.0
+      ],
+      [
+       389.0,
+       239.0
+      ],
+      [
+       389.0,
+       517.0
+      ],
+      [
+       260.0,
+       517.0
+      ]
+     ]
+    },
+    {
+     "text": "290LL",
+     "confidence": 0.994,
+     "box": [
+      [
+       470.0,
+       310.0
+      ],
+      [
+       530.0,
+       311.0
+      ],
+      [
+       526.0,
+       515.0
+      ],
+      [
+       466.0,
+       514.0
+      ]
+     ]
+    }
+   ],
+   "parsed": {
+    "odometer": null,
+    "trip": null,
+    "unit": {
+     "value": "km",
+     "confidence": null,
+     "level": "default"
+    },
+    "_clipped": false
+   },
+   "candidates": [],
+   "pick": null,
+   "selected": false,
+   "frame": "0_input",
+   "rank": [
+    0,
+    0,
+    1,
+    0,
+    0.0,
+    0
+   ]
+  },
+  {
+   "angle": null,
+   "detections": [
+    {
+     "text": "422.2",
+     "confidence": 0.939,
+     "box": [
+      [
+       216.0,
+       284.0
+      ],
+      [
+       418.0,
+       271.0
+      ],
+      [
+       423.0,
+       338.0
+      ],
+      [
+       220.0,
+       352.0
+      ]
+     ]
+    },
+    {
+     "text": "km",
+     "confidence": 1.0,
+     "box": [
+      [
+       403.0,
+       306.0
+      ],
+      [
+       459.0,
+       306.0
+      ],
+      [
+       459.0,
+       330.0
+      ],
+      [
+       403.0,
+       330.0
+      ]
+     ]
+    },
+    {
+     "text": "77062",
+     "confidence": 0.995,
+     "box": [
+      [
+       184.0,
+       456.0
+      ],
+      [
+       481.0,
+       458.0
+      ],
+      [
+       481.0,
+       533.0
+      ],
+      [
+       184.0,
+       531.0
+      ]
+     ]
+    }
+   ],
+   "parsed": {
+    "odometer": {
+     "value": 77062,
+     "confidence": 0.995,
+     "level": "high",
+     "ocrConfidence": 0.995,
+     "requiresReview": false
+    },
+    "trip": {
+     "value": 422.2,
+     "confidence": 0.939,
+     "level": "high",
+     "ocrConfidence": 0.939,
+     "requiresReview": false
+    },
+    "unit": {
+     "value": "km",
+     "confidence": 1.0,
+     "level": "high",
+     "requiresReview": false
+    }
+   },
+   "candidates": [
+    {
+     "raw": "422.2",
+     "value": 422.2,
+     "digits": 3,
+     "is_decimal": true,
+     "has_unit": false,
+     "from_speedo_merge": false,
+     "suspected_clipped": false,
+     "suspected_overflow": false,
+     "suspected_noisy": false,
+     "box": [
+      [
+       216.0,
+       284.0
+      ],
+      [
+       418.0,
+       271.0
+      ],
+      [
+       423.0,
+       338.0
+      ],
+      [
+       220.0,
+       352.0
+      ]
+     ],
+     "start_frac": 0.0,
+     "decimal_status": null,
+     "decimal_confidence": null,
+     "decimal_reason": null,
+     "requires_review": false,
+     "center": [
+      319.25,
+      311.25
+     ],
+     "confidence": 0.939,
+     "from_odo_box": false,
+     "from_trip_box": false,
+     "trip_sub": null,
+     "used": false
+    },
+    {
+     "raw": "77062",
+     "value": 77062.0,
+     "digits": 5,
+     "is_decimal": false,
+     "has_unit": false,
+     "from_speedo_merge": false,
+     "suspected_clipped": false,
+     "suspected_overflow": false,
+     "suspected_noisy": false,
+     "box": [
+      [
+       184.0,
+       456.0
+      ],
+      [
+       481.0,
+       458.0
+      ],
+      [
+       481.0,
+       533.0
+      ],
+      [
+       184.0,
+       531.0
+      ]
+     ],
+     "start_frac": 0.0,
+     "decimal_status": null,
+     "decimal_confidence": null,
+     "decimal_reason": null,
+     "requires_review": false,
+     "center": [
+      332.5,
+      494.5
+     ],
+     "confidence": 0.995,
+     "from_odo_box": false,
+     "from_trip_box": false,
+     "trip_sub": null,
+     "used": true
+    }
+   ],
+   "pick": {
+    "raw": "77062",
+    "value": 77062.0,
+    "digits": 5,
+    "is_decimal": false,
+    "has_unit": false,
+    "from_speedo_merge": false,
+    "suspected_clipped": false,
+    "suspected_overflow": false,
+    "suspected_noisy": false,
+    "box": [
+     [
+      184.0,
+      456.0
+     ],
+     [
+      481.0,
+      458.0
+     ],
+     [
+      481.0,
+      533.0
+     ],
+     [
+      184.0,
+      531.0
+     ]
+    ],
+    "start_frac": 0.0,
+    "decimal_status": null,
+    "decimal_confidence": null,
+    "decimal_reason": null,
+    "requires_review": false,
+    "center": [
+     332.5,
+     494.5
+    ],
+    "confidence": 0.995,
+    "from_odo_box": false,
+    "from_trip_box": false,
+    "trip_sub": null,
+    "used": true
+   },
+   "selected": true,
+   "frame": "1_cw",
+   "rank": [
+    1,
+    1,
+    1,
+    1,
+    0.995,
+    1
+   ]
+  }
+ ],
+ "error": null,
+ "result": {
+  "extractedData": {
+   "odometer": {
+    "value": 77062,
+    "confidence": 0.995,
+    "level": "high",
+    "ocrConfidence": 0.995,
+    "requiresReview": false
+   },
+   "trip": {
+    "value": 422.2,
+    "confidence": 0.939,
+    "level": "high",
+    "ocrConfidence": 0.939,
+    "requiresReview": false
+   },
+   "unit": {
+    "value": "km",
+    "confidence": 1.0,
+    "level": "high",
+    "requiresReview": false
+   }
+  },
+  "status": "success",
+  "redoRequired": false,
+  "message": "Odometer data extracted successfully.",
+  "image": "od65.jpg",
+  "candidateParameters": [
+   {
+    "value": 77062,
+    "confidence": 0.995,
+    "level": "high",
+    "ocrConfidence": 0.995,
+    "requiresReview": false,
+    "field": "odometer"
+   },
+   {
+    "value": 422.2,
+    "confidence": 0.939,
+    "level": "high",
+    "ocrConfidence": 0.939,
+    "requiresReview": false,
+    "field": "trip"
+   }
+  ],
+  "docType": "odometer",
+  "lighting": "day",
+  "passUsed": "rotated_90_cw",
+  "processingTimeSec": 0.497,
+  "allDetectedData": [
+   {
+    "text": "422.2",
+    "confidence": 0.939,
+    "level": "high"
+   },
+   {
+    "text": "km",
+    "confidence": 1.0,
+    "level": "high"
+   },
+   {
+    "text": "77062",
+    "confidence": 0.995,
+    "level": "high"
+   }
+  ]
+ },
+ "aligned": true
+}

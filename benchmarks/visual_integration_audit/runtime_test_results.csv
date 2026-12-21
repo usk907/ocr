@@ -1,0 +1,29 @@
+image,expected,mode,path,status,time,reading,passUsed,redo,missing,visualLogs
+odo1.jfif,,0,,,,,,,True,
+odo_0415.jpg,27722.4,0,dataset\raw_images\odo_0415.jpg,200,1.354,"{'value': 27722.4, 'confidence': 0.937, 'level': 'high', 'ocrConfidence': 0.937, 'decimalPlacementConfidence': 0.94, 'decimalStatus': 'decimal', 'requiresReview': False}",rotated_90_cw,False,,False
+od13.jpg,24914,0,dataset\faulty_odo\od13.jpg,200,1.039,"{'value': 24914, 'confidence': 0.83, 'level': 'medium', 'ocrConfidence': 0.983, 'requiresReview': True}",original_region,False,,False
+od51.jpg,81606.4,0,dataset\faulty_odo\od51.jpg,200,1.759,,rotated_180_region,True,,False
+od70.jpg,55261.8,0,dataset\faulty_odo\od70.jpg,200,1.907,"{'value': 55261.8, 'confidence': 0.854, 'level': 'medium', 'ocrConfidence': 0.922, 'decimalPlacementConfidence': 0.854, 'decimalStatus': 'decimal', 'requiresReview': True}",original_region,False,,False
+od7.webp,,0,,,,,,,True,
+ODO V 37.jpg,114187,0,dataset\faulty_odo\ODO V 37.jpg,200,1.266,"{'value': 114187, 'confidence': 0.83, 'level': 'medium', 'ocrConfidence': 0.965, 'requiresReview': True}",original_region,False,,False
+ODO V 47.jpg,58505.1,0,dataset\faulty_odo\ODO V 47.jpg,200,2.668,"{'value': 58505, 'confidence': 0.79, 'level': 'medium', 'ocrConfidence': 1.0, 'requiresReview': True}",rotated_90_ccw_km_anchor,False,,False
+od39.jpg,104648,0,dataset\faulty_odo\od39.jpg,200,1.148,"{'value': 104648, 'confidence': 0.83, 'level': 'medium', 'ocrConfidence': 0.999, 'requiresReview': True}",rotated_180,False,,False
+od37.jpg,41291.3,0,dataset\faulty_odo\od37.jpg,200,2.348,"{'value': 41291.3, 'confidence': 0.87, 'level': 'medium', 'ocrConfidence': 0.92, 'decimalPlacementConfidence': 0.97, 'decimalStatus': 'decimal', 'requiresReview': True}",rotated_90_cw_polarity,False,,False
+reconstructed_digital_decimal.png,,0,reconstructed_digital_decimal.png,200,4.502,,rotated_90_cw,True,,False
+reconstructed_digital_integer.png,,0,reconstructed_digital_integer.png,200,3.619,,rotated_90_cw,True,,False
+reconstructed_mechanical_decimal.png,,0,reconstructed_mechanical_decimal.png,200,3.848,,original_region,True,,False
+reconstructed_mechanical_integer.png,,0,reconstructed_mechanical_integer.png,200,3.95,,original_region,True,,False
+odo1.jfif,,1,,,,,,,True,
+odo_0415.jpg,27722.4,1,dataset\raw_images\odo_0415.jpg,200,0.838,"{'value': 27722.4, 'confidence': 0.937, 'level': 'high', 'ocrConfidence': 0.937, 'decimalPlacementConfidence': 0.94, 'decimalStatus': 'decimal', 'requiresReview': False}",rotated_90_cw,False,,False
+od13.jpg,24914,1,dataset\faulty_odo\od13.jpg,200,1.071,"{'value': 24914, 'confidence': 0.83, 'level': 'medium', 'ocrConfidence': 0.983, 'requiresReview': True}",original_region,False,,False
+od51.jpg,81606.4,1,dataset\faulty_odo\od51.jpg,200,1.744,,rotated_180_region,True,,False
+od70.jpg,55261.8,1,dataset\faulty_odo\od70.jpg,200,1.963,"{'value': 55261.8, 'confidence': 0.854, 'level': 'medium', 'ocrConfidence': 0.922, 'decimalPlacementConfidence': 0.854, 'decimalStatus': 'decimal', 'requiresReview': True}",original_region,False,,False
+od7.webp,,1,,,,,,,True,
+ODO V 37.jpg,114187,1,dataset\faulty_odo\ODO V 37.jpg,200,1.324,"{'value': 114187, 'confidence': 0.83, 'level': 'medium', 'ocrConfidence': 0.965, 'requiresReview': True}",original_region,False,,False
+ODO V 47.jpg,58505.1,1,dataset\faulty_odo\ODO V 47.jpg,200,2.666,"{'value': 58505, 'confidence': 0.79, 'level': 'medium', 'ocrConfidence': 1.0, 'requiresReview': True}",rotated_90_ccw_km_anchor,False,,False
+od39.jpg,104648,1,dataset\faulty_odo\od39.jpg,200,1.164,"{'value': 104648, 'confidence': 0.83, 'level': 'medium', 'ocrConfidence': 0.999, 'requiresReview': True}",rotated_180,False,,False
+od37.jpg,41291.3,1,dataset\faulty_odo\od37.jpg,200,2.325,"{'value': 41291.3, 'confidence': 0.87, 'level': 'medium', 'ocrConfidence': 0.92, 'decimalPlacementConfidence': 0.97, 'decimalStatus': 'decimal', 'requiresReview': True}",rotated_90_cw_polarity,False,,False
+reconstructed_digital_decimal.png,,1,reconstructed_digital_decimal.png,200,4.299,,rotated_90_cw,True,,False
+reconstructed_digital_integer.png,,1,reconstructed_digital_integer.png,200,3.667,,rotated_90_cw,True,,False
+reconstructed_mechanical_decimal.png,,1,reconstructed_mechanical_decimal.png,200,3.979,,original_region,True,,False
+reconstructed_mechanical_integer.png,,1,reconstructed_mechanical_integer.png,200,3.864,,original_region,True,,False

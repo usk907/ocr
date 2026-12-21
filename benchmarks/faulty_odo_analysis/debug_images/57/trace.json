@@ -1,0 +1,566 @@
+{
+ "id": 57,
+ "image": "dataset\\faulty_odo\\ODO V 44.jpg",
+ "sha256": "ea9e7f74342932c9a3a3510794719aeb00ca550449bfbad4e1de823814e284ed",
+ "width": 744,
+ "height": 992,
+ "passes": [
+  {
+   "angle": null,
+   "detections": [
+    {
+     "text": "X",
+     "confidence": 0.921,
+     "box": [
+      [
+       712.0,
+       764.0
+      ],
+      [
+       743.0,
+       764.0
+      ],
+      [
+       743.0,
+       804.0
+      ],
+      [
+       712.0,
+       804.0
+      ]
+     ]
+    },
+    {
+     "text": "PUSH",
+     "confidence": 0.768,
+     "box": [
+      [
+       466.0,
+       813.0
+      ],
+      [
+       491.0,
+       806.0
+      ],
+      [
+       507.0,
+       864.0
+      ],
+      [
+       482.0,
+       871.0
+      ]
+     ]
+    },
+    {
+     "text": "OCK",
+     "confidence": 0.975,
+     "box": [
+      [
+       516.0,
+       861.0
+      ],
+      [
+       568.0,
+       880.0
+      ],
+      [
+       554.0,
+       915.0
+      ],
+      [
+       503.0,
+       895.0
+      ]
+     ]
+    }
+   ],
+   "parsed": {
+    "odometer": null,
+    "trip": null,
+    "unit": {
+     "value": "km",
+     "confidence": null,
+     "level": "default"
+    },
+    "_clipped": false
+   },
+   "candidates": [],
+   "pick": null,
+   "selected": false,
+   "frame": "0_input",
+   "rank": [
+    0,
+    0,
+    1,
+    0,
+    0.0,
+    0
+   ]
+  },
+  {
+   "angle": null,
+   "detections": [
+    {
+     "text": "MORE",
+     "confidence": 0.562,
+     "box": [
+      [
+       263.0,
+       152.0
+      ],
+      [
+       299.0,
+       256.0
+      ],
+      [
+       266.0,
+       268.0
+      ],
+      [
+       230.0,
+       164.0
+      ]
+     ]
+    },
+    {
+     "text": "PUSH",
+     "confidence": 1.0,
+     "box": [
+      [
+       120.0,
+       482.0
+      ],
+      [
+       179.0,
+       465.0
+      ],
+      [
+       187.0,
+       491.0
+      ],
+      [
+       128.0,
+       509.0
+      ]
+     ]
+    }
+   ],
+   "parsed": {
+    "odometer": null,
+    "trip": null,
+    "unit": {
+     "value": "km",
+     "confidence": null,
+     "level": "default"
+    },
+    "_clipped": false
+   },
+   "candidates": [],
+   "pick": null,
+   "selected": false,
+   "frame": "1_cw",
+   "rank": [
+    0,
+    0,
+    1,
+    0,
+    0.0,
+    0
+   ]
+  },
+  {
+   "angle": null,
+   "detections": [
+    {
+     "text": "PUSH",
+     "confidence": 0.736,
+     "box": [
+      [
+       804.0,
+       251.0
+      ],
+      [
+       862.0,
+       235.0
+      ],
+      [
+       869.0,
+       260.0
+      ],
+      [
+       811.0,
+       276.0
+      ]
+     ]
+    }
+   ],
+   "parsed": {
+    "odometer": null,
+    "trip": null,
+    "unit": {
+     "value": "km",
+     "confidence": null,
+     "level": "default",
+     "requiresReview": true
+    }
+   },
+   "candidates": [],
+   "pick": null,
+   "selected": true,
+   "frame": "2_ccw",
+   "rank": [
+    0,
+    1,
+    1,
+    0,
+    0.0,
+    0
+   ]
+  },
+  {
+   "angle": null,
+   "detections": [],
+   "parsed": {
+    "odometer": null,
+    "trip": null,
+    "unit": {
+     "value": "km",
+     "confidence": null,
+     "level": "default"
+    },
+    "_clipped": false
+   },
+   "candidates": [],
+   "pick": null,
+   "selected": false,
+   "frame": "3_adaptive",
+   "rank": [
+    0,
+    0,
+    1,
+    0,
+    0.0,
+    0
+   ]
+  },
+  {
+   "angle": -14.8,
+   "detections": [
+    {
+     "text": "69E",
+     "confidence": 0.849,
+     "box": [
+      [
+       592.0,
+       608.0
+      ],
+      [
+       699.0,
+       608.0
+      ],
+      [
+       699.0,
+       800.0
+      ],
+      [
+       592.0,
+       800.0
+      ]
+     ]
+    },
+    {
+     "text": "ELN",
+     "confidence": 0.64,
+     "box": [
+      [
+       966.0,
+       851.0
+      ],
+      [
+       1055.0,
+       843.0
+      ],
+      [
+       1074.0,
+       1069.0
+      ],
+      [
+       985.0,
+       1077.0
+      ]
+     ]
+    }
+   ],
+   "parsed": {
+    "odometer": null,
+    "trip": null,
+    "unit": {
+     "value": "km",
+     "confidence": null,
+     "level": "default"
+    },
+    "_clipped": false
+   },
+   "candidates": [],
+   "pick": null,
+   "selected": false,
+   "frame": "4_deskew-14.8",
+   "angleRank": [
+    0,
+    0,
+    0
+   ],
+   "angleParse": {
+    "odometer": null,
+    "trip": null,
+    "unit": {
+     "value": "km",
+     "confidence": null,
+     "level": "default"
+    },
+    "_clipped": false
+   },
+   "angleWinner": true,
+   "rank": [
+    0,
+    0,
+    1,
+    0,
+    0.0,
+    0
+   ]
+  },
+  {
+   "angle": 0.0,
+   "detections": [
+    {
+     "text": "HS",
+     "confidence": 0.901,
+     "box": [
+      [
+       1156.0,
+       233.0
+      ],
+      [
+       1215.0,
+       233.0
+      ],
+      [
+       1215.0,
+       278.0
+      ],
+      [
+       1156.0,
+       278.0
+      ]
+     ]
+    }
+   ],
+   "parsed": {
+    "odometer": null,
+    "trip": null,
+    "unit": {
+     "value": "km",
+     "confidence": null,
+     "level": "default"
+    },
+    "_clipped": false
+   },
+   "candidates": [],
+   "pick": null,
+   "selected": false,
+   "frame": "5_deskew0.0",
+   "angleRank": [
+    0,
+    0,
+    0
+   ],
+   "angleParse": {
+    "odometer": null,
+    "trip": null,
+    "unit": {
+     "value": "km",
+     "confidence": null,
+     "level": "default"
+    },
+    "_clipped": false
+   }
+  },
+  {
+   "angle": -25.0,
+   "detections": [
+    {
+     "text": "ERSW",
+     "confidence": 0.743,
+     "box": [
+      [
+       954.0,
+       965.0
+      ],
+      [
+       1050.0,
+       977.0
+      ],
+      [
+       1023.0,
+       1205.0
+      ],
+      [
+       926.0,
+       1193.0
+      ]
+     ]
+    }
+   ],
+   "parsed": {
+    "odometer": null,
+    "trip": null,
+    "unit": {
+     "value": "km",
+     "confidence": null,
+     "level": "default"
+    },
+    "_clipped": false
+   },
+   "candidates": [],
+   "pick": null,
+   "selected": false,
+   "frame": "6_deskew-25.0",
+   "angleRank": [
+    0,
+    0,
+    0
+   ],
+   "angleParse": {
+    "odometer": null,
+    "trip": null,
+    "unit": {
+     "value": "km",
+     "confidence": null,
+     "level": "default"
+    },
+    "_clipped": false
+   }
+  },
+  {
+   "angle": 25.0,
+   "detections": [
+    {
+     "text": "C",
+     "confidence": 0.978,
+     "box": [
+      [
+       984.0,
+       204.0
+      ],
+      [
+       1037.0,
+       178.0
+      ],
+      [
+       1063.0,
+       231.0
+      ],
+      [
+       1010.0,
+       256.0
+      ]
+     ]
+    }
+   ],
+   "parsed": {
+    "odometer": null,
+    "trip": null,
+    "unit": {
+     "value": "km",
+     "confidence": null,
+     "level": "default"
+    },
+    "_clipped": false
+   },
+   "candidates": [],
+   "pick": null,
+   "selected": false,
+   "frame": "7_deskew25.0",
+   "angleRank": [
+    0,
+    0,
+    0
+   ],
+   "angleParse": {
+    "odometer": null,
+    "trip": null,
+    "unit": {
+     "value": "km",
+     "confidence": null,
+     "level": "default"
+    },
+    "_clipped": false
+   }
+  },
+  {
+   "angle": 12.0,
+   "detections": [],
+   "parsed": {
+    "odometer": null,
+    "trip": null,
+    "unit": {
+     "value": "km",
+     "confidence": null,
+     "level": "default"
+    },
+    "_clipped": false
+   },
+   "candidates": [],
+   "pick": null,
+   "selected": false,
+   "frame": "8_deskew12.0",
+   "angleRank": [
+    0,
+    0,
+    0
+   ],
+   "angleParse": {
+    "odometer": null,
+    "trip": null,
+    "unit": {
+     "value": "km",
+     "confidence": null,
+     "level": "default"
+    },
+    "_clipped": false
+   }
+  }
+ ],
+ "error": null,
+ "result": {
+  "extractedData": {
+   "odometer": null,
+   "trip": null,
+   "unit": {
+    "value": "km",
+    "confidence": null,
+    "level": "default",
+    "requiresReview": true
+   }
+  },
+  "status": "redo",
+  "redoRequired": true,
+  "message": "Unable to read the odometer clearly. Please retake the photo with the display clearly visible and avoid glare or blur.",
+  "image": "ODO V 44.jpg",
+  "candidateParameters": [],
+  "docType": "odometer",
+  "lighting": "day",
+  "passUsed": "rotated_90_ccw",
+  "processingTimeSec": 4.372,
+  "allDetectedData": [
+   {
+    "text": "PUSH",
+    "confidence": 0.736,
+    "level": "medium"
+   }
+  ]
+ },
+ "aligned": true
+}

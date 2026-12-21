@@ -1,0 +1,82 @@
+digit Soft focus. Second drum read as 6 across passes. Tenths correctly applied.
+rank CW found the exact tenths value. Deskew lost 8 and the final 7 but outranked CW.
+short CW retained whole digits only. Tenths unresolved.
+short CW retained whole digits only. Tenths unresolved.
+short Original dropped faint leading 2 and exited early.
+orientation Inverted LCD read in reverse order. No native 180 pass.
+scale Correct drum candidate lost to scale fragments in original and deskew.
+redo No reliable display text at this distance.
+!short First and last wheels missing. Tenths in transition.
+faint No odometer candidate from the inverted reflective LCD.
+redo No dashboard visible.
+digit CW read the first drum as 5. Tenths applied.
+wheel All digits available. Wheel evidence ambiguous and redo cleared the integer.
+scale Merged 60 70 80 treated as a six-wheel number and divided by ten.
+clock Nearest ODO match is clock text 806 below the label. Exact distance detected.
+digit Upper and lower drum edges overlap. Adaptive leading digit uncertain.
+redo Display defocused.
+short CW omits contrasting end cell.
+wheel Six correct digits in deskew. Ambiguous wheel blocked placement.
+digit Needle and blur obscure end cells. Low score triggered redo.
+orientation CCW-based deskew produced 7909. CW found all digits but wheel classified whole.
+wheel Possible whole classification on a scratched tenths row. Verify digits.
+short Trip preserved. Possible missing leading 1 on lower row.
+orientation Inverted tilted display. Deskew order inconsistent with visual prefix.
+faint No reliable distance from dim green display.
+short Close-up fragmented to 6084. Low score cleared it.
+merge Adjacent printed 2 prepended to five whole drums. Tenths omitted.
+short Original stops after whole wheels. Verify rolling end cell.
+!merge Scale 2 likely joined to whole drums under glare.
+short First drum and contrasting end cell missing on original.
+clock Possible trip B display. Decimal assigned outside odometer and clock also visible. Confirm mode.
+rank Original and CW recognized all digits but wheel ambiguity penalized LCD. Adaptive changed 9 to 8.
+verify Small tilted drums. Visual estimate needs independent confirmation.
+ok Exact adaptive reading with medium confidence.
+faint Haze and small scale leave no reliable candidate.
+!clock Clock 11:31 lost separator and became odometer.
+scale Rotated scale 50 and 70 joined. Dim lower LCD missed.
+clock Trip 915.9 lost decimal. Lower row obscured. Redo.
+rank Gear and clock joined as 41124. Deskew found exact distance but lost.
+redo Insufficient pixels on distance display.
+scale Adaptive joined 60 and 80. CW retained whole digits.
+scale Scale 80 and 100 joined. LCD split as 65 and 165.
+!merge Printed 2 precedes whole drums in OCR. End wheel between digits.
+whole CW recognized all digits but returned ten times distance.
+punct Adaptive punctuated drums as 1.25.7.1km. Trip alone produced success.
+digit Faint LCD lost a digit and changed others.
+!short Glare at both ends. Only inner digits retained.
+scale Scale 4 and 100 joined. Original exited before alternate views.
+orientation Inverted row. Alternate pass has whole digits but rolling end unresolved.
+faint No qualifying distance from small angled dial.
+faint Scratches obscure row. Scale text dominates.
+ok ODO read with medium confidence.
+clock Three-digit TOTAL detected but lacks attached unit. Clock misread as 1540.
+digital Exact digital string assessed as uncertain drums and cleared.
+short Trip retained. First 1 omitted on lower row.
+orientation Sideways reflection. No dependable full digital reading.
+faint No qualifying distance across passes despite visible LCD.
+ok Inverted TOTAL recovered with medium confidence.
+mark Printed rim code selected below dial instead of drum row.
+!clock Trip-only screen. Clock 4:22 read as 4222. Total absent.
+digit Washed out leading and rolling digits need verification.
+short CW dropped faint leading 1 while preserving trip.
+rank CW exact LCD penalized by wheel ambiguity. Adaptive dropped one 2.
+!orientation Reversed LCD fragment from opposite rotation.
+ok Deskew recovered faint LCD with medium confidence.
+angle Correct digits at +25 lost during angle selection. Selected 02159.
+orientation Adaptive on opposite rotation misread drum row. Low score triggered redo.
+digital Correct ODO cleared by ambiguous mechanical test.
+!short First drum and rolling final cell omitted.
+!short Last whole digit and tenths lost in blur.
+rank CW found exact total. Horizontal text vote preferred inverted clock fragment. Redo.
+orientation Strong perspective and inversion. Deskew fragment lacks visual support.
+rank Exact input penalized by wheel ambiguity. Short deskew string won.
+mixed Tiny end cell misread as 8 and classified whole.
+!mark MINDA printed rim identifier selected as whole mileage.
+!short Missing last whole and rolling digits.
+short Leading 1 dropped from ODO beside clock.
+orientation Tilted inverted dial. Deskew result inconsistent with visible drums.
+short Five whole digits found. Tenths missing and low score.
+rank Three orientations retained total. Deskew dropped interior 1 and won.
+verify Incomplete lit segments produce competing sequences. Verify manually.
+merge Scale 2 merged after 40 prefix. Deskew also lost trailing cells.

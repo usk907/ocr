@@ -1,0 +1,6 @@
+od63.jpg  P3  Ambiguous mechanical crop
+Possible whole classification on a scratched tenths row. Verify digits.
+Selected 7_deskew25.0   Candidate 59776   Returned 59776
+Odometer extracted with medium confidence. Please verify the reading or retake the photo.
+analysis/decimal_wheel.py 338-366 analyze_decimal_wheel
+Weak end-cell evidence leaves the integer unresolved. Rectify and compare the full last cell across independent crops.

@@ -1,0 +1,51 @@
+{
+  "version": 1,
+  "annotations": {
+    "2be5ff403fafa3c7e4f2e2342624fcf1a8d074c414c0c490ec123dce692bee8a": {
+      "image": "C:\\Users\\kusha\\ocr\\benchmarks\\annotator_pilot_10\\images\\od1.jpg",
+      "sha256": "2be5ff403fafa3c7e4f2e2342624fcf1a8d074c414c0c490ec123dce692bee8a",
+      "width": 765,
+      "height": 1020,
+      "meter_type": "mechanical",
+      "lighting": "unclear",
+      "approved": false,
+      "source": "ai_pp_ocrv6",
+      "ocr_version": "PP-OCRv6",
+      "elapsed_ms": 852.7,
+      "bbox_xyxy": [
+        244,
+        408,
+        626,
+        514
+      ],
+      "quad_xy": [
+        [
+          244.49,
+          419.44
+        ],
+        [
+          623.89,
+          408.5
+        ],
+        [
+          626.11,
+          502.5
+        ],
+        [
+          245.51,
+          514.05
+        ]
+      ],
+      "rotation_degrees": 0,
+      "proposed_rotation_degrees": 0,
+      "status": "pending",
+      "confidence": 0.785,
+      "ocr_confidence": 0.846,
+      "ocr_text_clue": "161214",
+      "includes_fractional_wheel": true,
+      "expanded_left": false,
+      "expanded_right": false,
+      "failure_reason": ""
+    }
+  }
+}

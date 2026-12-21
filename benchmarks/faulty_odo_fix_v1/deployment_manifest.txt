@@ -1,0 +1,20 @@
+Legacy /analyze | local candidate | HOLD for separate approval
+
+WinSCP transfer list relative to the service application root
+main.py
+  candidate SHA-256  091eb222ae286bcfaef5ade8cae12edf6eee06715bf6d7b4d35f97abade60a1a
+  prior local SHA-256  f4fe0f71e39c230dff966a486de67125aa17f809b4a9f1b73ea3478fd782673e
+parsers/odometer.py
+  candidate SHA-256  dc52fbe7d963cbeee675019fcec5a1c445c55418ebe467ec06d55018d088d8a7
+  prior local SHA-256  53367be93b79398858fff6dc0760d56a4b0ae809ab6c64f796ca00f3645fd369
+analysis/reliability.py
+  candidate SHA-256  9299f598a814793bad8a35698b1d344245e0af8c554f6fb041616eb9afdf6f34
+  prior local SHA-256  absent
+
+No deployment performed. Do not release this build until accuracy, missed tenths and review volume have been addressed and deployment has been approved.
+
+1. Confirm the existing service unit, application root and virtual environment on the target. Check versions and model availability on a matching Linux Python 3.11 staging host with two vCPUs and 1 GiB. Confirm analysis.dashboard.geometry and parse_reading, analysis.decimal_wheel._extract_wheel_core and the installed RapidOCR recognize_txt interface. Local requirements are unchanged. Do not install Windows pins blindly.
+2. Record the deployed checksums. Back up all three remote paths with ownership and modes, recording absent files. If remote code differs from the local baseline, reconcile that difference before rollout. Keep the server configuration, secrets, model files, Java service, Nginx and systemd settings intact.
+3. Stage only the three listed files over SFTP in binary mode, keeping relative paths. Verify with sha256sum. Exclude tests, the source snapshot, reports, debug images and datasets. Run the full test suite separately in staging. Use the existing credentials and request format for GET /health and POST /analyze with file and doc_type=odometer. Check both decimal references, an LCD, a competing clock and an unreadable case. Verify response schema, review and redo handling with TrackerPal. Load test under real concurrency and monitor process and host memory, latency and OOM events.
+4. Only after separate AWS authorization and staging acceptance, drain traffic, stop the confirmed OCR unit, install the staged files with existing ownership and permissions and start the same unit. Verify systemctl status, journalctl logs and repeat smoke checks before restoring traffic. Monitor blank, review, redo and incorrect automatic acceptance rates.
+5. Roll back on any failed check, unsafe satisfaction, memory pressure or excessive latency. Drain and stop the same unit. Restore the remote backups and permissions. Move analysis/reliability.py out of the application only if previously absent. Verify original hashes, start the unit and repeat checks before restoring traffic. The local source snapshot is a comparison copy. Prefer the actual pre-release server backup.

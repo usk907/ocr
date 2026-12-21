@@ -1,0 +1,410 @@
+[
+  {
+    "path": "dataset\\faulty_odo\\ODO V 14.jpg",
+    "sha256": "a5340fc824d22613c320b36b400a53b74972375033a3b6e5e25708483189f20c",
+    "group": "failed51",
+    "expected": "39009.4"
+  },
+  {
+    "path": "dataset\\faulty_odo\\ODO V 47.jpg",
+    "sha256": "05f4a4dd4c2dde8c5fc0642fc6f029c11f0aef04f23259cba57f316e8c4d42c6",
+    "group": "failed51",
+    "expected": "58505.1"
+  },
+  {
+    "path": "dataset\\faulty_odo\\od1.jpg",
+    "sha256": "2be5ff403fafa3c7e4f2e2342624fcf1a8d074c414c0c490ec123dce692bee8a",
+    "group": "failed51",
+    "expected": "15121.4"
+  },
+  {
+    "path": "dataset\\raw_images\\odo_0139.jpg",
+    "sha256": "f62d869f5510462c811862d00358330db8c4683c7dcfd8eafd9ee4b38ec75fdf",
+    "group": "failed51",
+    "expected": "60452.1"
+  },
+  {
+    "path": "dataset\\raw_images\\odo_0166.jpg",
+    "sha256": "124c059822ad8f6c88907d996fb0e841ab1c3695cf8f78b78b091244cc619712",
+    "group": "failed51",
+    "expected": "58645"
+  },
+  {
+    "path": "dataset\\raw_images\\odo_0168.jpg",
+    "sha256": "3ce3ed53a3079c770916cde3efc96d89e31def70091e5091e4a5bd33af57691e",
+    "group": "failed51",
+    "expected": "58715"
+  },
+  {
+    "path": "dataset\\raw_images\\odo_0171.jpg",
+    "sha256": "616ed762ac4b49f5577a1113e0d40c4836b98a7a1440eb0b409d6cfedf64ee32",
+    "group": "failed51",
+    "expected": "157622"
+  },
+  {
+    "path": "dataset\\raw_images\\odo_0217.jpg",
+    "sha256": "3a644c62c33449b43d24a4c53ed4466cbad77f73c326040e2d34065e32d579ab",
+    "group": "failed51",
+    "expected": "1322"
+  },
+  {
+    "path": "dataset\\raw_images\\odo_0275.jpg",
+    "sha256": "e8af2407d20f922fee6031f5e04ad452a50b0e91a7269e9c5fb6e965efded4da",
+    "group": "failed51",
+    "expected": "055757"
+  },
+  {
+    "path": "dataset\\raw_images\\odo_0309.jpg",
+    "sha256": "9ca4bdd4258f2920a52f581c0d89a936d76840b013158aa582c1bcb6424707da",
+    "group": "failed51",
+    "expected": "44521.1"
+  },
+  {
+    "path": "dataset\\raw_images\\odo_0674.jpg",
+    "sha256": "0ba188cc1c35c4add4f71799d195b684ca2364ccd167fcdfcf43b4d566aad0f4",
+    "group": "failed51",
+    "expected": "055816"
+  },
+  {
+    "path": "dataset\\faulty_odo\\ODO V 33.jpg",
+    "sha256": "4db25ab89c33c9b0bb7292f4b3a5fcc77f97554737fd8b7fc81862db754e10a0",
+    "group": "correct56",
+    "expected": "035916"
+  },
+  {
+    "path": "dataset\\faulty_odo\\ODO V 37.jpg",
+    "sha256": "0366a0bf6e89e1b9e3ac2018de58d733284b57ea94df5a4afd3b7c41b8dc5ed4",
+    "group": "correct56",
+    "expected": "114187"
+  },
+  {
+    "path": "dataset\\faulty_odo\\ODO VIK 047.jpg",
+    "sha256": "53bb81fd1da7d58884c917726248e9e253569e4c91ca66a59f02e7da2ccb130c",
+    "group": "correct56",
+    "expected": "13140"
+  },
+  {
+    "path": "dataset\\faulty_odo\\od13.jpg",
+    "sha256": "05ba5108f8906bb81452a3c1843cfb70a9b7ab4d44369c0adca35abe90ce7b79",
+    "group": "correct56",
+    "expected": "24914"
+  },
+  {
+    "path": "dataset\\faulty_odo\\od39.jpg",
+    "sha256": "a83b9e3e88c95fe7cab60b578b442c06bab212c327dabd44e5325ea7a6aa143d",
+    "group": "correct56",
+    "expected": "104648"
+  },
+  {
+    "path": "dataset\\faulty_odo\\od51.jpg",
+    "sha256": "d408e95ddb08fc51b08fcc604df11ac4d2b5854d1b283c8b16bd87531dbfaf87",
+    "group": "correct56",
+    "expected": "81606.4"
+  },
+  {
+    "path": "dataset\\faulty_odo\\od70.jpg",
+    "sha256": "6d50cd92ded7f8587db05715e3f40234ba78c7674e391daebda77a6ee90fc271",
+    "group": "correct56",
+    "expected": "55261.8"
+  },
+  {
+    "path": "dataset\\faulty_odo\\ODO V 1.jpg",
+    "sha256": "09ca23d92843928e1449f446c8b4819da7e3b7805da59c547eee9ad3fcf00c47",
+    "group": "failed51",
+    "expected": "14257.4"
+  },
+  {
+    "path": "dataset\\faulty_odo\\ODO V 10.jpg",
+    "sha256": "ad15f32da8b6059f3feb0261a53f26c21abd6e9e1a562aae6bbe83273466b029",
+    "group": "failed51",
+    "expected": "65165"
+  },
+  {
+    "path": "dataset\\faulty_odo\\ODO V 15.jpg",
+    "sha256": "8735fe39fa3228041d0e96e7fc834e32256f7e338825d613d877016c02c4257f",
+    "group": "failed51",
+    "expected": "12571.4"
+  },
+  {
+    "path": "dataset\\faulty_odo\\ODO V 17.jpg",
+    "sha256": "248f2a3915b6ef975be54d9ef97ad8bacf5249ae45049e1f224724dc3a4fe252",
+    "group": "failed51",
+    "expected": "035904"
+  },
+  {
+    "path": "dataset\\faulty_odo\\ODO V 22.jpg",
+    "sha256": "c7a8ae102f20df1373a8e7775600179ebffdea1b1cf9344917250c3937e5c21f",
+    "group": "failed51",
+    "expected": "29675.1"
+  },
+  {
+    "path": "dataset\\faulty_odo\\ODO V 32.jpg",
+    "sha256": "05798afafa29c84587a35e9f49e2c8117ec40138acd33a51ded051ead9a3a047",
+    "group": "failed51",
+    "expected": "679"
+  },
+  {
+    "path": "dataset\\faulty_odo\\ODO VIK 015.jpg",
+    "sha256": "ae084f1180da971ff831b438fbf259d0627a7eb452671d8dc8c77a5a95348a3f",
+    "group": "failed51",
+    "expected": "172159"
+  },
+  {
+    "path": "dataset\\faulty_odo\\ODO VIK 036.jpg",
+    "sha256": "9dbd18e55352bd60c20bf7e0f00b098b3a34c9b0f5c47d722134114816e0964b",
+    "group": "failed51",
+    "expected": "71548.5"
+  },
+  {
+    "path": "dataset\\faulty_odo\\ODO VIK 040.jpg",
+    "sha256": "1a0741bbb683e93f472e21b221aadebc967d5b5a25e3da5fc3278c0b97266dca",
+    "group": "failed51",
+    "expected": "11773"
+  },
+  {
+    "path": "dataset\\faulty_odo\\ODO VIK 08.jpg",
+    "sha256": "6046c51cea2944afe1f2fd6fe4c72e0d2d65fc71494366769c404407a314fb5a",
+    "group": "failed51",
+    "expected": "56911.1"
+  },
+  {
+    "path": "dataset\\faulty_odo\\od15.jpg",
+    "sha256": "0d97825952187462189484b93a8dc95e19d2cae361316c9fc26e867120fb095a",
+    "group": "failed51",
+    "expected": "055528"
+  },
+  {
+    "path": "dataset\\faulty_odo\\od32.jpg",
+    "sha256": "04c87c573cad52de3f7d988ff06814dd0fc1ac638f5402aeaf05f9cf3eed1c8f",
+    "group": "failed51",
+    "expected": "31794.9"
+  },
+  {
+    "path": "dataset\\faulty_odo\\od44.jpg",
+    "sha256": "0b8b54742239e6424a901d97f356831168b3f3f70e0875ea248e7e1ea206f95f",
+    "group": "failed51",
+    "expected": "90365.7"
+  },
+  {
+    "path": "dataset\\faulty_odo\\od80.jpg",
+    "sha256": "7739ec4d00537cb374f3b14e3cf50c9a672c4e155982a20353ec51fb82543cd4",
+    "group": "failed51",
+    "expected": "18455.5"
+  },
+  {
+    "path": "dataset\\faulty_odo\\od92.jpg",
+    "sha256": "6690f237ff923cf3076353587a4b6d1ca35f4c3880ae224ca318706e38ed9c49",
+    "group": "failed51",
+    "expected": "035904"
+  },
+  {
+    "path": "dataset\\raw_images\\odo_0056.jpg",
+    "sha256": "843da0756489e8005b862cf4526874c5e36a201f6cb0edbbd2118f36819a0426",
+    "group": "failed51",
+    "expected": "75231.1"
+  },
+  {
+    "path": "dataset\\raw_images\\odo_0065.jpg",
+    "sha256": "e3d7b0d7cc131681855f80c6260f2423c07f9931197660e93889a8fb2b4ce0f2",
+    "group": "failed51",
+    "expected": "62660.5"
+  },
+  {
+    "path": "dataset\\raw_images\\odo_0074.jpg",
+    "sha256": "9c1e09aa924d1d0f7f61fdbcf7b0981834d506b889595ef48f093d85a35d46a9",
+    "group": "failed51",
+    "expected": "15921"
+  },
+  {
+    "path": "dataset\\raw_images\\odo_0075.jpg",
+    "sha256": "3cf88a38e2c4ecec7e4c2e3a99235b44a11903e299c9c7830901a354fcd21a0a",
+    "group": "failed51",
+    "expected": "16083"
+  },
+  {
+    "path": "dataset\\raw_images\\odo_0105.jpg",
+    "sha256": "ac6a86b7c2f4e6a0b1725ce14ec3d50a7da4de92372c245249485adad63698f4",
+    "group": "failed51",
+    "expected": "39132.1"
+  },
+  {
+    "path": "dataset\\raw_images\\odo_0106.jpg",
+    "sha256": "378ea150112d0b47aa0342682abe2177366f47d2a3c1e192a7109af26eb2efc1",
+    "group": "failed51",
+    "expected": "39176.2"
+  },
+  {
+    "path": "dataset\\raw_images\\odo_0273.jpg",
+    "sha256": "be8e3a18a69ea2f6ab8d589622139ce818b5a80b3345644f0a9a26d37fe4891b",
+    "group": "failed51",
+    "expected": "88024.7"
+  },
+  {
+    "path": "dataset\\raw_images\\odo_0285.jpg",
+    "sha256": "f3c387d416db9e3125059e5443015ea93573b24c3907c781628c45e5aac0b2dd",
+    "group": "failed51",
+    "expected": "89651"
+  },
+  {
+    "path": "dataset\\raw_images\\odo_0348.jpg",
+    "sha256": "f9f91dcc120956a6adb9466a0d25fb9624f5137ea976c0496e4a015f848c62f0",
+    "group": "failed51",
+    "expected": "65473.2"
+  },
+  {
+    "path": "dataset\\raw_images\\odo_0368.jpg",
+    "sha256": "41ff1967dd9b004ace91c28510bb9767571490d4cf36c2e3ef5bef9eb00f9b87",
+    "group": "failed51",
+    "expected": "32292.4"
+  },
+  {
+    "path": "dataset\\raw_images\\odo_0446.jpg",
+    "sha256": "ecb90ac95ffecc9951a1c3ed3a7a0cc66a5b5f2ce0b579116763874595537718",
+    "group": "failed51",
+    "expected": "24272.1"
+  },
+  {
+    "path": "dataset\\raw_images\\odo_0453.jpg",
+    "sha256": "a58230700db5a8742f208f0d16cd129514cbed9f1b8ac8df6af4df7aaf24f214",
+    "group": "failed51",
+    "expected": "75231.1"
+  },
+  {
+    "path": "dataset\\raw_images\\odo_0462.jpg",
+    "sha256": "a63fddf9e4e5e31d60643a2e3f6ec887c6c2595c2dc4b20e9c2b81484203e714",
+    "group": "failed51",
+    "expected": "62660.5"
+  },
+  {
+    "path": "dataset\\raw_images\\odo_0503.jpg",
+    "sha256": "1a0715d143dfe2c0fa1508a19dee473d49419101e6db9d59d3383f6d214f5b8e",
+    "group": "failed51",
+    "expected": "39176.2"
+  },
+  {
+    "path": "dataset\\raw_images\\odo_0504.jpg",
+    "sha256": "40429ea2bb904fbc53038556c20da919b54dbb92de38c01f88f97a1103b9a0d6",
+    "group": "failed51",
+    "expected": "39221.1"
+  },
+  {
+    "path": "dataset\\raw_images\\odo_0536.jpg",
+    "sha256": "f4e107c1d4c731c1fff39bc4cdc5a1b6e572bd86a365888121598a7e3c4e6c5f",
+    "group": "failed51",
+    "expected": "60452.1"
+  },
+  {
+    "path": "dataset\\raw_images\\odo_0564.jpg",
+    "sha256": "d91af5a33c4e7f75e2ea341c5f47a46ea44aea4edfd245fb78a37ae34c8787d7",
+    "group": "failed51",
+    "expected": "58663"
+  },
+  {
+    "path": "dataset\\raw_images\\odo_0671.jpg",
+    "sha256": "dcef43de1308b83b1bcbbe46275889ca669be941309d27559100dfabe4ffc3d9",
+    "group": "failed51",
+    "expected": "88015.3"
+  },
+  {
+    "path": "dataset\\raw_images\\odo_0673.jpg",
+    "sha256": "09d96f4cfaa682004fb1567b064dd2c5463fad4aaa532dfa349d64017ccc249b",
+    "group": "failed51",
+    "expected": "055808"
+  },
+  {
+    "path": "dataset\\raw_images\\odo_0681.jpg",
+    "sha256": "81c22110217ec69e4437e1cb4d0dbbb71e4c10fa12d77d60887286532ed60834",
+    "group": "failed51",
+    "expected": "89615"
+  },
+  {
+    "path": "dataset\\raw_images\\odo_0706.jpg",
+    "sha256": "198b1864a657eb5c6f9e4dee5392c9a4773c336ad627505f4238e0679a87cec7",
+    "group": "failed51",
+    "expected": "44521.1"
+  },
+  {
+    "path": "dataset\\raw_images\\odo_0707.jpg",
+    "sha256": "017fda1b542c2772401d3835c370cf5c938f81fd818ccc0a566ef7ec2c904373",
+    "group": "failed51",
+    "expected": "44580.7"
+  },
+  {
+    "path": "dataset\\raw_images\\odo_0722.jpg",
+    "sha256": "022646c3ba8fc9d9048be8a0db2a684c6296c5469cb9cd1667304c03bfd112df",
+    "group": "failed51",
+    "expected": "31945.7"
+  },
+  {
+    "path": "dataset\\raw_images\\odo_0763.jpg",
+    "sha256": "3a55a6bbc55419cad643f92f6a32e026bbc72fb459bd1e0eeadcc092b8694cce",
+    "group": "failed51",
+    "expected": "50619.6"
+  },
+  {
+    "path": "dataset\\raw_images\\odo_0764.jpg",
+    "sha256": "b5e9fef163c97f0d8a6ac705c25de972c0cfa8ed138ae37d54de9d2b33630dc3",
+    "group": "failed51",
+    "expected": "32259.9"
+  },
+  {
+    "path": "dataset\\faulty_odo\\ODO V 6.jpg",
+    "sha256": "a4fd184e90583d9527fd10e0d5a4bddbd48a2050a763c99bb9b9b23b5e9d18d6",
+    "group": "correct56",
+    "expected": "227080"
+  },
+  {
+    "path": "dataset\\raw_images\\odo_0160.jpg",
+    "sha256": "3946f8cea4f619ba19d50cf2ca8af98db41f31f97b4b1fe60556f693f961337d",
+    "group": "correct56",
+    "expected": "15960.1"
+  },
+  {
+    "path": "dataset\\raw_images\\odo_0557.jpg",
+    "sha256": "c6b002ad3f3ee5942c1ad0337197e53bd4305d2e823e8a5ce441affe35486133",
+    "group": "correct56",
+    "expected": "15960.1"
+  },
+  {
+    "path": "dataset\\faulty_odo\\ODO V 31.jpg",
+    "sha256": "e4fd0f5c063dcb978b33d71fa7b648d0798cdabcf78ee34bddb8fe947b47b865",
+    "group": "correct56",
+    "expected": "20320"
+  },
+  {
+    "path": "dataset\\faulty_odo\\ODO V 44.jpg",
+    "sha256": "ea9e7f74342932c9a3a3510794719aeb00ca550449bfbad4e1de823814e284ed",
+    "group": "correct56",
+    "expected": "36970"
+  },
+  {
+    "path": "dataset\\faulty_odo\\ODO V 45.jpg",
+    "sha256": "94b51ae01aa268a9a9812c486e89fa49c616fac551a78fa07fac2d629494d67c",
+    "group": "correct56",
+    "expected": "13145"
+  },
+  {
+    "path": "dataset\\faulty_odo\\ODO V 5.jpg",
+    "sha256": "6770b037a4e774309f74a7a06f4f4f9db7abdc03e3d78121bc559765cd2342a3",
+    "group": "correct56",
+    "expected": "177127"
+  },
+  {
+    "path": "dataset\\faulty_odo\\ODO VIK 012.jpg",
+    "sha256": "fb92bbf58a0fedc670f2d8de23774ac4f1469ba9f63a9fcf910f32fe0bd8caf7",
+    "group": "correct56",
+    "expected": "24940"
+  },
+  {
+    "path": "dataset\\faulty_odo\\ODO VIK 016.jpg",
+    "sha256": "eb990e7720549b8407f666f7e6bc6da6f52b7dfc0a372a364cff1f12c3ae69ae",
+    "group": "correct56",
+    "expected": "02781.5"
+  },
+  {
+    "path": "dataset\\faulty_odo\\ODO VIK 017.jpg",
+    "sha256": "a578236029942f448c34a74ec8873dfeab9a90bcbfac9a63fdb638b69a019f39",
+    "group": "correct56",
+    "expected": "100372"
+  }
+]

@@ -1,0 +1,6 @@
+od98.jpg  P0  Pass selection
+Gear and clock joined as 41124. Deskew found exact distance but lost.
+Selected 2_ccw   Candidate 41124   Returned 41124
+Odometer data extracted successfully.
+main.py 143-166 _pass_rank and run_best_pass 182-262
+Orientation and confidence can outweigh repeated full readings. Compare same-region coverage and agreement before accepting a shorter or conflicting string.

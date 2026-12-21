@@ -1,0 +1,5 @@
+# od7.jpg exception analysis
+
+`od7.jpg` is a labeled blank-reading case in the saved manifest and also the one runtime exception; it is one unique image in the 57-hash failure set, not an additional 58th image. The existing baseline and shadow benchmark rows both report a JSON decoding failure because `/analyze` returned HTTP 500 with a non-JSON body. The targeted rerun reproduced HTTP 500.
+
+With TestClient configured to re-raise application exceptions, the underlying exception was a `UnicodeEncodeError`: Windows `cp1252` console encoding could not encode OCR text containing U+76EE while `region_trials()` printed `[OCR-REGION]`. The trace points to `analysis/reliability.py:540` inside `region_trials()`; call flow is `main.py:365` → `run_best_pass()` at `main.py:133` → `read_dashboard()` at `analysis/reliability.py:903` → `region_trials()` (line 321). This is an output/logging encoding failure, not an image decoder or RapidOCR model exception. Configure UTF-8 output or make diagnostic logging encoding-safe so unusual OCR text cannot turn successful image processing into HTTP 500. No source change was made.

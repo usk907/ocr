@@ -1,0 +1,6 @@
+od11.jpg  P1  Pass selection
+CW found the exact tenths value. Deskew lost 8 and the final 7 but outranked CW.
+Selected 6_deskew25.0   Candidate 2392   Returned 2392
+Odometer extracted with medium confidence. Please verify the reading or retake the photo.
+main.py 143-166 _pass_rank and run_best_pass 182-262
+Orientation and confidence can outweigh repeated full readings. Compare same-region coverage and agreement before accepting a shorter or conflicting string.

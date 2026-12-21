@@ -1,0 +1,46 @@
+source,groups
+dataset\faulty_odo\ODO V 1.jpg,dataset/faulty_odo
+dataset\faulty_odo\ODO V 10.jpg,dataset/faulty_odo
+dataset\faulty_odo\ODO V 14.jpg,dataset/faulty_odo
+dataset\faulty_odo\ODO V 17.jpg,dataset/faulty_odo
+dataset\faulty_odo\ODO V 22.jpg,dataset/faulty_odo
+dataset\faulty_odo\ODO V 47.jpg,dataset/faulty_odo
+dataset\faulty_odo\ODO V 6.jpg,dataset/faulty_odo
+dataset\faulty_odo\ODO VIK 036.jpg,dataset/faulty_odo
+dataset\faulty_odo\ODO VIK 040.jpg,dataset/faulty_odo
+dataset\faulty_odo\ODO VIK 08.jpg,dataset/faulty_odo
+dataset\faulty_odo\od1.jpg,dataset/faulty_odo
+dataset\faulty_odo\od15.jpg,dataset/faulty_odo
+dataset\faulty_odo\od32.jpg,dataset/faulty_odo
+dataset\faulty_odo\od44.jpg,dataset/faulty_odo
+dataset\faulty_odo\od51.jpg,dataset/faulty_odo
+dataset\faulty_odo\od7.jpg,dataset/faulty_odo
+dataset\faulty_odo\od80.jpg,dataset/faulty_odo
+dataset\raw_images\odo_0056.jpg,dataset/raw_images|odo_0056
+dataset\raw_images\odo_0065.jpg,dataset/raw_images|odo_0065
+dataset\raw_images\odo_0105.jpg,dataset/raw_images
+dataset\raw_images\odo_0106.jpg,dataset/raw_images|odo_0106
+dataset\raw_images\odo_0139.jpg,dataset/raw_images|odo_0139
+dataset\raw_images\odo_0159.jpg,dataset/raw_images
+dataset\raw_images\odo_0160.jpg,dataset/raw_images|odo_0160
+dataset\raw_images\odo_0166.jpg,dataset/raw_images
+dataset\raw_images\odo_0217.jpg,dataset/raw_images
+dataset\raw_images\odo_0273.jpg,dataset/raw_images
+dataset\raw_images\odo_0285.jpg,dataset/raw_images
+dataset\raw_images\odo_0309.jpg,dataset/raw_images|odo_0309
+dataset\raw_images\odo_0368.jpg,dataset/raw_images
+dataset\raw_images\odo_0446.jpg,dataset/raw_images
+dataset\raw_images\odo_0453.jpg,dataset/raw_images|odo_0056
+dataset\raw_images\odo_0462.jpg,dataset/raw_images|odo_0065
+dataset\raw_images\odo_0503.jpg,dataset/raw_images|odo_0106
+dataset\raw_images\odo_0504.jpg,dataset/raw_images
+dataset\raw_images\odo_0536.jpg,dataset/raw_images|odo_0139
+dataset\raw_images\odo_0557.jpg,dataset/raw_images|odo_0160
+dataset\raw_images\odo_0673.jpg,dataset/raw_images|odo_0673
+dataset\raw_images\odo_0674.jpg,dataset/raw_images|odo_0673
+dataset\raw_images\odo_0681.jpg,dataset/raw_images
+dataset\raw_images\odo_0706.jpg,dataset/raw_images|odo_0309
+dataset\raw_images\odo_0707.jpg,dataset/raw_images
+dataset\raw_images\odo_0722.jpg,dataset/raw_images
+dataset\raw_images\odo_0763.jpg,dataset/raw_images
+dataset\raw_images\odo_0764.jpg,dataset/raw_images

@@ -1,0 +1,117 @@
+[
+  {
+    "image": "od1.jpg",
+    "sha256": "2be5ff403faf",
+    "status": "pending",
+    "approved": false,
+    "rotation": 0,
+    "bbox_xyxy": [
+      218,
+      408,
+      626,
+      515
+    ],
+    "confidence": 0.785,
+    "meter_type": "mechanical",
+    "lighting": "unclear",
+    "fw": true,
+    "reason": "",
+    "max_roundtrip_err_px": 0.0,
+    "slider_sweep_drift_px": 0.0
+  },
+  {
+    "image": "od44.jpg",
+    "sha256": "0b8b54742239",
+    "status": "pending",
+    "approved": false,
+    "rotation": 270,
+    "bbox_xyxy": [
+      219,
+      309,
+      283,
+      444
+    ],
+    "confidence": 0.862,
+    "meter_type": "mechanical",
+    "lighting": "unclear",
+    "fw": true,
+    "reason": "",
+    "max_roundtrip_err_px": 0.0,
+    "slider_sweep_drift_px": 0.0
+  },
+  {
+    "image": "od65.jpg",
+    "sha256": "923e2146e3df",
+    "status": "pending",
+    "approved": false,
+    "rotation": 270,
+    "bbox_xyxy": [
+      469,
+      242,
+      563,
+      562
+    ],
+    "confidence": 0.836,
+    "meter_type": "unknown",
+    "lighting": "day",
+    "fw": false,
+    "reason": "",
+    "max_roundtrip_err_px": 0.0,
+    "slider_sweep_drift_px": 0.0
+  },
+  {
+    "image": "ODO VIK 032.jpg",
+    "sha256": "3f5d76d218a1",
+    "status": "pending",
+    "approved": false,
+    "rotation": 180,
+    "bbox_xyxy": [
+      466,
+      358,
+      592,
+      446
+    ],
+    "confidence": 0.868,
+    "meter_type": "mechanical",
+    "lighting": "day",
+    "fw": true,
+    "reason": "",
+    "max_roundtrip_err_px": 0.0,
+    "slider_sweep_drift_px": 0.0
+  },
+  {
+    "image": "ODO VIK 040.jpg",
+    "sha256": "1a0741bbb683",
+    "status": "pending",
+    "approved": false,
+    "rotation": 0,
+    "bbox_xyxy": [
+      261,
+      309,
+      405,
+      457
+    ],
+    "confidence": 0.839,
+    "meter_type": "mechanical",
+    "lighting": "day",
+    "fw": false,
+    "reason": "",
+    "max_roundtrip_err_px": 0.0,
+    "slider_sweep_drift_px": 0.0
+  },
+  {
+    "image": "odo_0050.jpg",
+    "sha256": "85deaa587295",
+    "status": "needs_manual_box",
+    "approved": false,
+    "rotation": 0,
+    "bbox_xyxy": null,
+    "confidence": 0.0,
+    "meter_type": "unknown",
+    "lighting": "unclear",
+    "fw": false,
+    "reason": "extreme_angle_manual_review",
+    "max_roundtrip_err_px": 0.0,
+    "slider_sweep_drift_px": 0.0
+  }
+]

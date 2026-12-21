@@ -1,0 +1,3 @@
+# Decimal failure analysis
+
+`od51.jpg`: API remains null/redo. Mechanical visual interpretation remains uncertain; the final wheel is not automatically called fractional. `od70.jpg`, `ODO V 47.jpg`, `odo_0415.jpg`, `od37.jpg` retain their existing parser decimal labels; these are not independent visual confirmations. `od13.jpg` retains integer response and no visual point classification is asserted. `odo1.jfif` is unavailable; `od7.webp` is unavailable. Current detector deliberately avoids supported/conclusive claims because visual evidence is heuristic. No false correction or decimal insertion occurred.

@@ -1,0 +1,124 @@
+[INFO] 2026-12-15 16:44:29,681 [RapidOCR] base.py:23: Using engine_name: onnxruntime
+[INFO] 2026-12-15 16:44:29,759 [RapidOCR] download_file.py:60: File exists and is valid: C:\Users\kusha\ocr\.venv\Lib\site-packages\rapidocr\models\PP-OCRv6_det_small.onnx
+[INFO] 2026-12-15 16:44:29,760 [RapidOCR] main.py:63: Using C:\Users\kusha\ocr\.venv\Lib\site-packages\rapidocr\models\PP-OCRv6_det_small.onnx
+[INFO] 2026-12-15 16:44:30,236 [RapidOCR] base.py:23: Using engine_name: onnxruntime
+[INFO] 2026-12-15 16:44:30,272 [RapidOCR] download_file.py:60: File exists and is valid: C:\Users\kusha\ocr\.venv\Lib\site-packages\rapidocr\models\PP-OCRv6_rec_small.onnx
+[INFO] 2026-12-15 16:44:30,272 [RapidOCR] main.py:63: Using C:\Users\kusha\ocr\.venv\Lib\site-packages\rapidocr\models\PP-OCRv6_rec_small.onnx
+[WARNING] 2026-12-15 16:44:37,885 [RapidOCR] main.py:164: The text detection result is empty
+[WARNING] 2026-12-15 16:44:41,336 [RapidOCR] main.py:164: The text detection result is empty
+[WARNING] 2026-12-15 16:44:41,561 [RapidOCR] main.py:164: The text detection result is empty
+[WARNING] 2026-12-15 16:44:45,160 [RapidOCR] main.py:164: The text detection result is empty
+[WARNING] 2026-12-15 16:44:45,376 [RapidOCR] main.py:164: The text detection result is empty
+[WARNING] 2026-12-15 16:44:45,599 [RapidOCR] main.py:164: The text detection result is empty
+[WARNING] 2026-12-15 16:44:46,807 [RapidOCR] main.py:164: The text detection result is empty
+[WARNING] 2026-12-15 16:44:47,033 [RapidOCR] main.py:164: The text detection result is empty
+[WARNING] 2026-12-15 16:44:47,271 [RapidOCR] main.py:164: The text detection result is empty
+[WARNING] 2026-12-15 16:44:47,487 [RapidOCR] main.py:164: The text detection result is empty
+[WARNING] 2026-12-15 16:44:47,704 [RapidOCR] main.py:164: The text detection result is empty
+[WARNING] 2026-12-15 16:44:48,027 [RapidOCR] main.py:164: The text detection result is empty
+[WARNING] 2026-12-15 16:44:57,000 [RapidOCR] main.py:164: The text detection result is empty
+[WARNING] 2026-12-15 16:45:00,803 [RapidOCR] main.py:164: The text detection result is empty
+A 20 None 3.256 527.2 None
+[WARNING] 2026-12-15 16:45:12,110 [RapidOCR] main.py:164: The text detection result is empty
+[WARNING] 2026-12-15 16:45:12,810 [RapidOCR] main.py:164: The text detection result is empty
+[WARNING] 2026-12-15 16:45:16,056 [RapidOCR] main.py:164: The text detection result is empty
+[WARNING] 2026-12-15 16:45:28,025 [RapidOCR] main.py:164: The text detection result is empty
+[WARNING] 2026-12-15 16:45:28,250 [RapidOCR] main.py:164: The text detection result is empty
+[WARNING] 2026-12-15 16:45:28,768 [RapidOCR] main.py:164: The text detection result is empty
+[WARNING] 2026-12-15 16:45:38,448 [RapidOCR] main.py:164: The text detection result is empty
+A 40 None 1.501 527.2 None
+[WARNING] 2026-12-15 16:45:59,247 [RapidOCR] main.py:164: The text detection result is empty
+[WARNING] 2026-12-15 16:45:59,470 [RapidOCR] main.py:164: The text detection result is empty
+[WARNING] 2026-12-15 16:46:00,238 [RapidOCR] main.py:164: The text detection result is empty
+A 60 4222 1.811 527.2 None
+[WARNING] 2026-12-15 16:46:25,831 [RapidOCR] main.py:164: The text detection result is empty
+[WARNING] 2026-12-15 16:46:43,918 [RapidOCR] main.py:164: The text detection result is empty
+[WARNING] 2026-12-15 16:46:44,620 [RapidOCR] main.py:164: The text detection result is empty
+[WARNING] 2026-12-15 16:46:54,856 [RapidOCR] main.py:164: The text detection result is empty
+A 80 13140 1.475 527.2 None
+[WARNING] 2026-12-15 16:47:00,484 [RapidOCR] main.py:164: The text detection result is empty
+[WARNING] 2026-12-15 16:47:05,047 [RapidOCR] main.py:164: The text detection result is empty
+[WARNING] 2026-12-15 16:47:05,248 [RapidOCR] main.py:164: The text detection result is empty
+[WARNING] 2026-12-15 16:47:05,769 [RapidOCR] main.py:164: The text detection result is empty
+[WARNING] 2026-12-15 16:47:05,997 [RapidOCR] main.py:164: The text detection result is empty
+[WARNING] 2026-12-15 16:47:11,930 [RapidOCR] main.py:164: The text detection result is empty
+[WARNING] 2026-12-15 16:47:26,230 [RapidOCR] main.py:164: The text detection result is empty
+[WARNING] 2026-12-15 16:47:27,429 [RapidOCR] main.py:164: The text detection result is empty
+B 20 60452 1.276 527.2 None
+[WARNING] 2026-12-15 16:47:36,488 [RapidOCR] main.py:164: The text detection result is empty
+[WARNING] 2026-12-15 16:47:36,687 [RapidOCR] main.py:164: The text detection result is empty
+[WARNING] 2026-12-15 16:47:36,901 [RapidOCR] main.py:164: The text detection result is empty
+[WARNING] 2026-12-15 16:47:37,114 [RapidOCR] main.py:164: The text detection result is empty
+[WARNING] 2026-12-15 16:47:37,344 [RapidOCR] main.py:164: The text detection result is empty
+[WARNING] 2026-12-15 16:47:37,906 [RapidOCR] main.py:164: The text detection result is empty
+[WARNING] 2026-12-15 16:47:38,180 [RapidOCR] main.py:164: The text detection result is empty
+[WARNING] 2026-12-15 16:47:38,409 [RapidOCR] main.py:164: The text detection result is empty
+[WARNING] 2026-12-15 16:47:38,625 [RapidOCR] main.py:164: The text detection result is empty
+[WARNING] 2026-12-15 16:47:38,832 [RapidOCR] main.py:164: The text detection result is empty
+[WARNING] 2026-12-15 16:47:39,033 [RapidOCR] main.py:164: The text detection result is empty
+[WARNING] 2026-12-15 16:47:39,614 [RapidOCR] main.py:164: The text detection result is empty
+[WARNING] 2026-12-15 16:47:40,655 [RapidOCR] main.py:164: The text detection result is empty
+[WARNING] 2026-12-15 16:47:40,914 [RapidOCR] main.py:164: The text detection result is empty
+[WARNING] 2026-12-15 16:47:41,159 [RapidOCR] main.py:164: The text detection result is empty
+[WARNING] 2026-12-15 16:47:41,408 [RapidOCR] main.py:164: The text detection result is empty
+[WARNING] 2026-12-15 16:47:41,647 [RapidOCR] main.py:164: The text detection result is empty
+[WARNING] 2026-12-15 16:47:41,985 [RapidOCR] main.py:164: The text detection result is empty
+[WARNING] 2026-12-15 16:47:42,388 [RapidOCR] main.py:164: The text detection result is empty
+[WARNING] 2026-12-15 16:47:42,770 [RapidOCR] main.py:164: The text detection result is empty
+[WARNING] 2026-12-15 16:47:43,175 [RapidOCR] main.py:164: The text detection result is empty
+[WARNING] 2026-12-15 16:47:43,599 [RapidOCR] main.py:164: The text detection result is empty
+[WARNING] 2026-12-15 16:47:43,979 [RapidOCR] main.py:164: The text detection result is empty
+[WARNING] 2026-12-15 16:47:44,374 [RapidOCR] main.py:164: The text detection result is empty
+[WARNING] 2026-12-15 16:48:01,275 [RapidOCR] main.py:164: The text detection result is empty
+[WARNING] 2026-12-15 16:48:01,512 [RapidOCR] main.py:164: The text detection result is empty
+[WARNING] 2026-12-15 16:48:01,744 [RapidOCR] main.py:164: The text detection result is empty
+[WARNING] 2026-12-15 16:48:02,579 [RapidOCR] main.py:164: The text detection result is empty
+[WARNING] 2026-12-15 16:48:02,804 [RapidOCR] main.py:164: The text detection result is empty
+[WARNING] 2026-12-15 16:48:06,135 [RapidOCR] main.py:164: The text detection result is empty
+B 40 None 1.831 527.2 None
+[WARNING] 2026-12-15 16:48:15,790 [RapidOCR] main.py:164: The text detection result is empty
+B 60 65492.6 0.643 527.2 None
+[WARNING] 2026-12-15 16:49:07,537 [RapidOCR] main.py:164: The text detection result is empty
+[WARNING] 2026-12-15 16:49:07,753 [RapidOCR] main.py:164: The text detection result is empty
+[WARNING] 2026-12-15 16:49:08,222 [RapidOCR] main.py:164: The text detection result is empty
+B 80 None 1.964 579.0 None
+[WARNING] 2026-12-15 16:49:19,590 [RapidOCR] main.py:164: The text detection result is empty
+[WARNING] 2026-12-15 16:49:19,790 [RapidOCR] main.py:164: The text detection result is empty
+[WARNING] 2026-12-15 16:49:20,017 [RapidOCR] main.py:164: The text detection result is empty
+[WARNING] 2026-12-15 16:49:20,231 [RapidOCR] main.py:164: The text detection result is empty
+[WARNING] 2026-12-15 16:49:20,431 [RapidOCR] main.py:164: The text detection result is empty
+[WARNING] 2026-12-15 16:49:20,762 [RapidOCR] main.py:164: The text detection result is empty
+[WARNING] 2026-12-15 16:49:20,975 [RapidOCR] main.py:164: The text detection result is empty
+[WARNING] 2026-12-15 16:49:21,181 [RapidOCR] main.py:164: The text detection result is empty
+[WARNING] 2026-12-15 16:49:21,396 [RapidOCR] main.py:164: The text detection result is empty
+[WARNING] 2026-12-15 16:49:21,615 [RapidOCR] main.py:164: The text detection result is empty
+[WARNING] 2026-12-15 16:49:21,825 [RapidOCR] main.py:164: The text detection result is empty
+[WARNING] 2026-12-15 16:49:22,176 [RapidOCR] main.py:164: The text detection result is empty
+[WARNING] 2026-12-15 16:49:23,129 [RapidOCR] main.py:164: The text detection result is empty
+[WARNING] 2026-12-15 16:49:23,365 [RapidOCR] main.py:164: The text detection result is empty
+[WARNING] 2026-12-15 16:49:23,610 [RapidOCR] main.py:164: The text detection result is empty
+[WARNING] 2026-12-15 16:49:23,838 [RapidOCR] main.py:164: The text detection result is empty
+[WARNING] 2026-12-15 16:49:24,469 [RapidOCR] main.py:164: The text detection result is empty
+[WARNING] 2026-12-15 16:49:24,738 [RapidOCR] main.py:164: The text detection result is empty
+[WARNING] 2026-12-15 16:49:24,974 [RapidOCR] main.py:164: The text detection result is empty
+[WARNING] 2026-12-15 16:49:25,269 [RapidOCR] main.py:164: The text detection result is empty
+[WARNING] 2026-12-15 16:49:25,501 [RapidOCR] main.py:164: The text detection result is empty
+[WARNING] 2026-12-15 16:49:25,734 [RapidOCR] main.py:164: The text detection result is empty
+[WARNING] 2026-12-15 16:49:26,114 [RapidOCR] main.py:164: The text detection result is empty
+[WARNING] 2026-12-15 16:49:30,090 [RapidOCR] main.py:164: The text detection result is empty
+[WARNING] 2026-12-15 16:49:33,109 [RapidOCR] main.py:164: The text detection result is empty
+[WARNING] 2026-12-15 16:49:41,815 [RapidOCR] main.py:164: The text detection result is empty
+B 100 None 1.566 579.0 None
+[WARNING] 2026-12-15 16:49:46,271 [RapidOCR] main.py:164: The text detection result is empty
+[WARNING] 2026-12-15 16:49:46,479 [RapidOCR] main.py:164: The text detection result is empty
+[WARNING] 2026-12-15 16:49:46,690 [RapidOCR] main.py:164: The text detection result is empty
+[WARNING] 2026-12-15 16:49:46,907 [RapidOCR] main.py:164: The text detection result is empty
+[WARNING] 2026-12-15 16:49:49,201 [RapidOCR] main.py:164: The text detection result is empty
+[WARNING] 2026-12-15 16:49:49,424 [RapidOCR] main.py:164: The text detection result is empty
+[WARNING] 2026-12-15 16:49:49,622 [RapidOCR] main.py:164: The text detection result is empty
+[WARNING] 2026-12-15 16:49:49,822 [RapidOCR] main.py:164: The text detection result is empty
+[WARNING] 2026-12-15 16:49:50,053 [RapidOCR] main.py:164: The text detection result is empty
+[WARNING] 2026-12-15 16:49:50,500 [RapidOCR] main.py:164: The text detection result is empty
+[WARNING] 2026-12-15 16:49:52,916 [RapidOCR] main.py:164: The text detection result is empty
+B 120 31937 2.209 579.0 None
+[WARNING] 2026-12-15 16:50:20,364 [RapidOCR] main.py:164: The text detection result is empty

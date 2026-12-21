@@ -1,0 +1,6 @@
+od42.jpg  Expected rejection  Insufficient source detail
+Display defocused.
+Selected 0_input   Candidate None   Returned None
+Unable to read the odometer clearly. Please retake the photo with the display clearly visible and avoid glare or blur.
+main.py 286-356 _build_extraction_status
+Retain redo and request a closer focused photo showing total mileage.

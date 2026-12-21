@@ -1,0 +1,6 @@
+od91.jpg  P0  Clock or trip interference
+Clock 11:31 lost separator and became odometer.
+Selected 4_deskew0.0   Candidate 1131   Returned 1131
+Odometer data extracted successfully.
+parsers/odometer.py 298-308 and 349-366 parse_odometer
+Nearest-label and digit-length rules admit time fragments. Associate TOTAL and ODO by row, retain separators and distinguish trip-only screens.

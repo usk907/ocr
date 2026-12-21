@@ -1,0 +1,6 @@
+ODO V 9.jpg  P0  Orientation and recognition
+Reversed LCD fragment from opposite rotation.
+Selected 2_ccw   Candidate 2961   Returned 2961
+Odometer data extracted successfully.
+main.py 182-235 run_best_pass
+Only original and quarter turns are directly tested. Try 180 degrees and local row rectification when anchors disagree.

@@ -1,0 +1,54 @@
+{
+  "results": [
+    {
+      "model": "lcd",
+      "path": "dataset\\raw_images\\odo_0673.jpg",
+      "window": "benchmarks\\visual_connectivity_fix_v1\\phase_7a_3b\\manual_digital\\odo_0673.jpg",
+      "kind": "saved_automatic_window",
+      "prediction": "8.0",
+      "reference": "808550",
+      "reference_status": "manual visual crop transcription; substring only for odo_0217",
+      "raw_digit_proxy_match": false,
+      "rapid_sequence": "808550",
+      "inference_ms": 22.030699998140335,
+      "complete_display_ms": 26.173599995672703
+    },
+    {
+      "model": "lcd",
+      "path": "dataset\\faulty_odo\\od15.jpg",
+      "window": "benchmarks\\visual_connectivity_fix_v1\\phase_7a_3b\\manual_digital\\od15.jpg",
+      "kind": "saved_automatic_window",
+      "prediction": "1.0",
+      "reference": "825550",
+      "reference_status": "manual visual crop transcription; substring only for odo_0217",
+      "raw_digit_proxy_match": false,
+      "rapid_sequence": "825550",
+      "inference_ms": 19.0223999961745,
+      "complete_display_ms": 19.675200019264594
+    },
+    {
+      "model": "lcd",
+      "path": "dataset\\raw_images\\odo_0217.jpg",
+      "window": "benchmarks\\visual_connectivity_fix_v1\\phase_7a_3b\\manual_digital\\odo_0217.jpg",
+      "kind": "saved_automatic_window",
+      "prediction": "32.5",
+      "reference": "322",
+      "reference_status": "manual visual crop transcription; substring only for odo_0217",
+      "raw_digit_proxy_match": false,
+      "rapid_sequence": "1213",
+      "inference_ms": 19.224300020141527,
+      "complete_display_ms": 19.741399999475107
+    }
+  ],
+  "digits": [],
+  "performance": {
+    "model": "lcd",
+    "init_seconds": 2.2794480999873485,
+    "inference_ms_mean": 20.092466671485454,
+    "inference_ms_max": 22.030699998140335,
+    "init_peak_bytes": 280354816,
+    "peak_bytes": 289480704,
+    "windows": 3,
+    "threads": 2
+  }
+}

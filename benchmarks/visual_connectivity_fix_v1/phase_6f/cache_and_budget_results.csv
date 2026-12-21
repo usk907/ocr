@@ -1,0 +1,2 @@
+request,candidate_window_pairs,segmentation_eval_limit,cache_scope,cache_hits,cache_misses,peak_memory
+od51.jpg,8,24,request-local content hash,recorded per result,recorded per result,not reliably measured

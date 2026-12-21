@@ -1,0 +1,925 @@
+{
+  "imports": [
+    {
+      "module": "legacy/analog_deskew.py",
+      "line": 1,
+      "import": "import math"
+    },
+    {
+      "module": "legacy/analog_deskew.py",
+      "line": 2,
+      "import": "from typing import Any, Callable, Dict, List, Optional, Tuple"
+    },
+    {
+      "module": "legacy/analog_deskew.py",
+      "line": 4,
+      "import": "import cv2"
+    },
+    {
+      "module": "legacy/analog_deskew.py",
+      "line": 5,
+      "import": "import numpy as np"
+    },
+    {
+      "module": "legacy/local_helpers.py",
+      "line": 1,
+      "import": "import cv2"
+    },
+    {
+      "module": "legacy/local_helpers.py",
+      "line": 2,
+      "import": "import numpy as np"
+    },
+    {
+      "module": "legacy/local_helpers.py",
+      "line": 3,
+      "import": "from typing import Any, Dict"
+    },
+    {
+      "module": "legacy/analysis/adaptive_reconstruction.py",
+      "line": 2,
+      "import": "import hashlib"
+    },
+    {
+      "module": "legacy/analysis/adaptive_reconstruction.py",
+      "line": 3,
+      "import": "from contextvars import ContextVar"
+    },
+    {
+      "module": "legacy/analysis/adaptive_reconstruction.py",
+      "line": 4,
+      "import": "from pathlib import Path"
+    },
+    {
+      "module": "legacy/analysis/adaptive_reconstruction.py",
+      "line": 5,
+      "import": "from time import perf_counter"
+    },
+    {
+      "module": "legacy/analysis/adaptive_reconstruction.py",
+      "line": 7,
+      "import": "import cv2"
+    },
+    {
+      "module": "legacy/analysis/adaptive_reconstruction.py",
+      "line": 8,
+      "import": "import numpy as np"
+    },
+    {
+      "module": "legacy/analysis/adaptive_reconstruction.py",
+      "line": 10,
+      "import": "from analysis.digit_segmentation import extract_adaptive_glyph, find_digit_boundaries, normalize_gray"
+    },
+    {
+      "module": "legacy/analysis/adaptive_reconstruction.py",
+      "line": 11,
+      "import": "from analysis.digit_templates import DIGITS, SEVEN_SEGMENT_MAP, eligible_real_templates, load_real_templates, render_mechanical_digit, render_seven_segment_digit"
+    },
+    {
+      "module": "legacy/analysis/adaptive_reconstruction.py",
+      "line": 13,
+      "import": "from analysis.display_reconstruction import bend_digit, parse_candidate_reading, reconstruct_segment_digit, render_adaptive_sequence"
+    },
+    {
+      "module": "legacy/analysis/adaptive_reconstruction.py",
+      "line": 15,
+      "import": "from analysis.visual_verification import MIN_DIGIT_MARGIN, MIN_DIGIT_SIMILARITY"
+    },
+    {
+      "module": "legacy/analysis/cropped_odometer.py",
+      "line": 1,
+      "import": "import re"
+    },
+    {
+      "module": "legacy/analysis/cropped_odometer.py",
+      "line": 2,
+      "import": "import cv2"
+    },
+    {
+      "module": "legacy/analysis/cropped_odometer.py",
+      "line": 3,
+      "import": "import numpy as np"
+    },
+    {
+      "module": "legacy/analysis/cropped_odometer.py",
+      "line": 4,
+      "import": "from analysis.diagnostics import diagnostic_print as print"
+    },
+    {
+      "module": "legacy/analysis/dashboard.py",
+      "line": 7,
+      "import": "import math"
+    },
+    {
+      "module": "legacy/analysis/dashboard.py",
+      "line": 8,
+      "import": "import re"
+    },
+    {
+      "module": "legacy/analysis/decimal_verification.py",
+      "line": 2,
+      "import": "import cv2"
+    },
+    {
+      "module": "legacy/analysis/decimal_verification.py",
+      "line": 3,
+      "import": "import numpy as np"
+    },
+    {
+      "module": "legacy/analysis/decimal_verification.py",
+      "line": 44,
+      "import": "import pathlib"
+    },
+    {
+      "module": "legacy/analysis/decimal_verification.py",
+      "line": 69,
+      "import": "import pathlib"
+    },
+    {
+      "module": "legacy/analysis/decimal_wheel.py",
+      "line": 12,
+      "import": "from typing import Any, Dict, List, Optional, Tuple"
+    },
+    {
+      "module": "legacy/analysis/decimal_wheel.py",
+      "line": 14,
+      "import": "import cv2"
+    },
+    {
+      "module": "legacy/analysis/decimal_wheel.py",
+      "line": 15,
+      "import": "import numpy as np"
+    },
+    {
+      "module": "legacy/analysis/detector.py",
+      "line": 2,
+      "import": "import threading"
+    },
+    {
+      "module": "legacy/analysis/detector.py",
+      "line": 4,
+      "import": "import cv2"
+    },
+    {
+      "module": "legacy/analysis/detector.py",
+      "line": 5,
+      "import": "import numpy as np"
+    },
+    {
+      "module": "legacy/analysis/diagnostics.py",
+      "line": 3,
+      "import": "import locale"
+    },
+    {
+      "module": "legacy/analysis/diagnostics.py",
+      "line": 4,
+      "import": "import sys"
+    },
+    {
+      "module": "legacy/analysis/digit_count.py",
+      "line": 2,
+      "import": "import cv2"
+    },
+    {
+      "module": "legacy/analysis/digit_count.py",
+      "line": 3,
+      "import": "import numpy as np"
+    },
+    {
+      "module": "legacy/analysis/digit_segmentation.py",
+      "line": 4,
+      "import": "import cv2"
+    },
+    {
+      "module": "legacy/analysis/digit_segmentation.py",
+      "line": 5,
+      "import": "import numpy as np"
+    },
+    {
+      "module": "legacy/analysis/digit_segmentation.py",
+      "line": 6,
+      "import": "from analysis.diagnostics import diagnostic_print as print"
+    },
+    {
+      "module": "legacy/analysis/digit_templates.py",
+      "line": 4,
+      "import": "from functools import lru_cache"
+    },
+    {
+      "module": "legacy/analysis/digit_templates.py",
+      "line": 6,
+      "import": "import cv2"
+    },
+    {
+      "module": "legacy/analysis/digit_templates.py",
+      "line": 7,
+      "import": "import numpy as np"
+    },
+    {
+      "module": "legacy/analysis/digit_templates.py",
+      "line": 9,
+      "import": "from analysis.digit_segmentation import normalize_digit"
+    },
+    {
+      "module": "legacy/analysis/digit_templates.py",
+      "line": 300,
+      "import": "import json"
+    },
+    {
+      "module": "legacy/analysis/digit_templates.py",
+      "line": 301,
+      "import": "import re"
+    },
+    {
+      "module": "legacy/analysis/digit_templates.py",
+      "line": 302,
+      "import": "from pathlib import Path"
+    },
+    {
+      "module": "legacy/analysis/digit_templates.py",
+      "line": 303,
+      "import": "from analysis.digit_segmentation import extract_adaptive_glyph"
+    },
+    {
+      "module": "legacy/analysis/display_reconstruction.py",
+      "line": 4,
+      "import": "import re"
+    },
+    {
+      "module": "legacy/analysis/display_reconstruction.py",
+      "line": 6,
+      "import": "import cv2"
+    },
+    {
+      "module": "legacy/analysis/display_reconstruction.py",
+      "line": 7,
+      "import": "import numpy as np"
+    },
+    {
+      "module": "legacy/analysis/display_reconstruction.py",
+      "line": 9,
+      "import": "from analysis.digit_templates import get_digit_templates"
+    },
+    {
+      "module": "legacy/analysis/display_reconstruction.py",
+      "line": 338,
+      "import": "from analysis.digit_segmentation import normalize_digit"
+    },
+    {
+      "module": "legacy/analysis/display_reconstruction.py",
+      "line": 339,
+      "import": "from analysis.digit_templates import SEVEN_SEGMENT_MAP"
+    },
+    {
+      "module": "legacy/analysis/engine.py",
+      "line": 2,
+      "import": "from threading import Lock"
+    },
+    {
+      "module": "legacy/analysis/engine.py",
+      "line": 3,
+      "import": "from typing import Protocol"
+    },
+    {
+      "module": "legacy/analysis/odometer_localization.py",
+      "line": 4,
+      "import": "import cv2"
+    },
+    {
+      "module": "legacy/analysis/odometer_localization.py",
+      "line": 5,
+      "import": "import numpy as np"
+    },
+    {
+      "module": "legacy/analysis/odometer_localization.py",
+      "line": 6,
+      "import": "import re"
+    },
+    {
+      "module": "legacy/analysis/odometer_localization.py",
+      "line": 7,
+      "import": "from analysis.diagnostics import diagnostic_print as print"
+    },
+    {
+      "module": "legacy/analysis/pipeline.py",
+      "line": 2,
+      "import": "import time"
+    },
+    {
+      "module": "legacy/analysis/pipeline.py",
+      "line": 4,
+      "import": "import cv2"
+    },
+    {
+      "module": "legacy/analysis/pipeline.py",
+      "line": 5,
+      "import": "import numpy as np"
+    },
+    {
+      "module": "legacy/analysis/pipeline.py",
+      "line": 7,
+      "import": "from analog_deskew import deskew_and_read_analog"
+    },
+    {
+      "module": "legacy/analysis/pipeline.py",
+      "line": 8,
+      "import": "from parsers.odometer import parse_odometer"
+    },
+    {
+      "module": "legacy/analysis/pipeline.py",
+      "line": 10,
+      "import": "from .dashboard import LABEL, dial_context, distance_confidence, extract, parse_reading, semantic_candidates"
+    },
+    {
+      "module": "legacy/analysis/pipeline.py",
+      "line": 11,
+      "import": "from .detector import annotate"
+    },
+    {
+      "module": "legacy/analysis/pipeline.py",
+      "line": 12,
+      "import": "from .validation import confirm, finalize, level, refine_candidates, trip_evidence, validate"
+    },
+    {
+      "module": "legacy/analysis/reliability.py",
+      "line": 3,
+      "import": "from dataclasses import dataclass"
+    },
+    {
+      "module": "legacy/analysis/reliability.py",
+      "line": 4,
+      "import": "import os"
+    },
+    {
+      "module": "legacy/analysis/reliability.py",
+      "line": 5,
+      "import": "import cv2"
+    },
+    {
+      "module": "legacy/analysis/reliability.py",
+      "line": 6,
+      "import": "import re"
+    },
+    {
+      "module": "legacy/analysis/reliability.py",
+      "line": 7,
+      "import": "import numpy as np"
+    },
+    {
+      "module": "legacy/analysis/reliability.py",
+      "line": 8,
+      "import": "from analysis.dashboard import geometry"
+    },
+    {
+      "module": "legacy/analysis/reliability.py",
+      "line": 9,
+      "import": "from analysis.diagnostics import diagnostic_print as print"
+    },
+    {
+      "module": "legacy/analysis/reliability.py",
+      "line": 10,
+      "import": "from analog_deskew import estimate_drum_tilt_angle, rotate_bound, enhance_analog_crop"
+    },
+    {
+      "module": "legacy/analysis/reliability.py",
+      "line": 11,
+      "import": "from parsers.odometer import parse_odometer"
+    },
+    {
+      "module": "legacy/analysis/reliability.py",
+      "line": 12,
+      "import": "from analysis.cropped_odometer import read_cropped_odometer"
+    },
+    {
+      "module": "legacy/analysis/reliability.py",
+      "line": 13,
+      "import": "from analysis.visual_pipeline import run_visual_shadow, run_visual_shadow_candidates"
+    },
+    {
+      "module": "legacy/analysis/reliability.py",
+      "line": 14,
+      "import": "from analysis.odometer_localization import normalize_digit_box"
+    },
+    {
+      "module": "legacy/analysis/reliability.py",
+      "line": 971,
+      "import": "from analysis.supporting_wheels import supporting_wheels"
+    },
+    {
+      "module": "legacy/analysis/reliability.py",
+      "line": 1227,
+      "import": "from analysis.targeted_recovery import recover_display"
+    },
+    {
+      "module": "legacy/analysis/supporting_wheels.py",
+      "line": 2,
+      "import": "from functools import lru_cache"
+    },
+    {
+      "module": "legacy/analysis/supporting_wheels.py",
+      "line": 3,
+      "import": "from pathlib import Path"
+    },
+    {
+      "module": "legacy/analysis/supporting_wheels.py",
+      "line": 4,
+      "import": "import hashlib"
+    },
+    {
+      "module": "legacy/analysis/supporting_wheels.py",
+      "line": 5,
+      "import": "import time"
+    },
+    {
+      "module": "legacy/analysis/supporting_wheels.py",
+      "line": 6,
+      "import": "import cv2"
+    },
+    {
+      "module": "legacy/analysis/supporting_wheels.py",
+      "line": 7,
+      "import": "import numpy as np"
+    },
+    {
+      "module": "legacy/analysis/supporting_wheels.py",
+      "line": 8,
+      "import": "import onnxruntime as ort"
+    },
+    {
+      "module": "legacy/analysis/supporting_wheels.py",
+      "line": 9,
+      "import": "from PIL import Image, ImageOps"
+    },
+    {
+      "module": "legacy/analysis/supporting_wheels.py",
+      "line": 47,
+      "import": "from analysis.adaptive_reconstruction import _layout"
+    },
+    {
+      "module": "legacy/analysis/targeted_recovery.py",
+      "line": 2,
+      "import": "import re"
+    },
+    {
+      "module": "legacy/analysis/targeted_recovery.py",
+      "line": 3,
+      "import": "import os"
+    },
+    {
+      "module": "legacy/analysis/targeted_recovery.py",
+      "line": 4,
+      "import": "from pathlib import Path"
+    },
+    {
+      "module": "legacy/analysis/targeted_recovery.py",
+      "line": 5,
+      "import": "from itertools import combinations"
+    },
+    {
+      "module": "legacy/analysis/targeted_recovery.py",
+      "line": 7,
+      "import": "import cv2"
+    },
+    {
+      "module": "legacy/analysis/targeted_recovery.py",
+      "line": 8,
+      "import": "import numpy as np"
+    },
+    {
+      "module": "legacy/analysis/targeted_recovery.py",
+      "line": 10,
+      "import": "from analysis.decimal_wheel import analyze_decimal_wheel"
+    },
+    {
+      "module": "legacy/analysis/targeted_recovery.py",
+      "line": 11,
+      "import": "from analysis.digit_count import estimate_digit_count"
+    },
+    {
+      "module": "legacy/analysis/targeted_recovery.py",
+      "line": 12,
+      "import": "from analysis.odometer_localization import normalize_digit_box"
+    },
+    {
+      "module": "legacy/analysis/targeted_recovery.py",
+      "line": 13,
+      "import": "from analysis.odometer_localization import rotation_matrix, inverse_transform_points"
+    },
+    {
+      "module": "legacy/analysis/targeted_recovery.py",
+      "line": 14,
+      "import": "from analysis.supporting_wheels import supporting_wheels"
+    },
+    {
+      "module": "legacy/analysis/targeted_recovery.py",
+      "line": 15,
+      "import": "from analysis.adaptive_reconstruction import adaptive_verification"
+    },
+    {
+      "module": "legacy/analysis/targeted_recovery.py",
+      "line": 22,
+      "import": "from analysis.diagnostics import diagnostic_print"
+    },
+    {
+      "module": "legacy/analysis/targeted_recovery.py",
+      "line": 251,
+      "import": "from analysis.adaptive_reconstruction import _layout"
+    },
+    {
+      "module": "legacy/analysis/validation.py",
+      "line": 5,
+      "import": "import re"
+    },
+    {
+      "module": "legacy/analysis/validation.py",
+      "line": 7,
+      "import": "from .dashboard import LABEL, dial_context, distance, distance_confidence, score_candidate"
+    },
+    {
+      "module": "legacy/analysis/validation.py",
+      "line": 8,
+      "import": "from .decimal_wheel import analyze_decimal_wheel"
+    },
+    {
+      "module": "legacy/analysis/visual_pipeline.py",
+      "line": 4,
+      "import": "import os"
+    },
+    {
+      "module": "legacy/analysis/visual_pipeline.py",
+      "line": 5,
+      "import": "import time"
+    },
+    {
+      "module": "legacy/analysis/visual_pipeline.py",
+      "line": 6,
+      "import": "import re"
+    },
+    {
+      "module": "legacy/analysis/visual_pipeline.py",
+      "line": 7,
+      "import": "import pathlib"
+    },
+    {
+      "module": "legacy/analysis/visual_pipeline.py",
+      "line": 8,
+      "import": "import cv2"
+    },
+    {
+      "module": "legacy/analysis/visual_pipeline.py",
+      "line": 9,
+      "import": "from analysis.diagnostics import diagnostic_print as print"
+    },
+    {
+      "module": "legacy/analysis/visual_pipeline.py",
+      "line": 11,
+      "import": "from analysis.odometer_localization import locate_odometer_windows"
+    },
+    {
+      "module": "legacy/analysis/visual_pipeline.py",
+      "line": 15,
+      "import": "from analysis.visual_verification import verify_odometer_candidate"
+    },
+    {
+      "module": "legacy/analysis/visual_pipeline.py",
+      "line": 261,
+      "import": "from analysis.adaptive_reconstruction import adaptive_verification"
+    },
+    {
+      "module": "legacy/analysis/visual_verification.py",
+      "line": 4,
+      "import": "from functools import lru_cache"
+    },
+    {
+      "module": "legacy/analysis/visual_verification.py",
+      "line": 5,
+      "import": "from pathlib import Path"
+    },
+    {
+      "module": "legacy/analysis/visual_verification.py",
+      "line": 6,
+      "import": "import hashlib"
+    },
+    {
+      "module": "legacy/analysis/visual_verification.py",
+      "line": 8,
+      "import": "import cv2"
+    },
+    {
+      "module": "legacy/analysis/visual_verification.py",
+      "line": 9,
+      "import": "import numpy as np"
+    },
+    {
+      "module": "legacy/analysis/visual_verification.py",
+      "line": 10,
+      "import": "from analysis.diagnostics import diagnostic_print as print"
+    },
+    {
+      "module": "legacy/analysis/visual_verification.py",
+      "line": 12,
+      "import": "from analysis.digit_segmentation import segment_digits, normalize_gray, create_binary_variants"
+    },
+    {
+      "module": "legacy/analysis/visual_verification.py",
+      "line": 13,
+      "import": "from analysis.digit_count import estimate_digit_count"
+    },
+    {
+      "module": "legacy/analysis/visual_verification.py",
+      "line": 14,
+      "import": "from analysis.decimal_verification import verify_decimal_evidence"
+    },
+    {
+      "module": "legacy/analysis/visual_verification.py",
+      "line": 15,
+      "import": "from analysis.digit_templates import get_digit_templates"
+    },
+    {
+      "module": "legacy/analysis/visual_verification.py",
+      "line": 16,
+      "import": "from analysis.display_reconstruction import parse_candidate_reading, reconstruct_display"
+    },
+    {
+      "module": "legacy/parsers/odometer.py",
+      "line": 1,
+      "import": "import math"
+    },
+    {
+      "module": "legacy/parsers/odometer.py",
+      "line": 2,
+      "import": "import re"
+    },
+    {
+      "module": "legacy/parsers/odometer.py",
+      "line": 3,
+      "import": "import cv2"
+    },
+    {
+      "module": "legacy/parsers/odometer.py",
+      "line": 4,
+      "import": "import numpy as np"
+    },
+    {
+      "module": "legacy/parsers/odometer.py",
+      "line": 5,
+      "import": "from typing import Any, Dict, List, Optional, Tuple"
+    },
+    {
+      "module": "legacy/parsers/odometer.py",
+      "line": 7,
+      "import": "from analysis.decimal_wheel import analyze_decimal_wheel, _extract_wheel_core"
+    },
+    {
+      "module": "legacy/parsers/odometer.py",
+      "line": 8,
+      "import": "from analysis.dashboard import geometry, parse_reading"
+    },
+    {
+      "module": "legacy/analysis/additional_recovery/candidate_verification.py",
+      "line": 3,
+      "import": "from typing import Any, Dict, List, Optional, Tuple"
+    },
+    {
+      "module": "legacy/analysis/additional_recovery/context_filter.py",
+      "line": 3,
+      "import": "import math"
+    },
+    {
+      "module": "legacy/analysis/additional_recovery/context_filter.py",
+      "line": 4,
+      "import": "import re"
+    },
+    {
+      "module": "legacy/analysis/additional_recovery/context_filter.py",
+      "line": 5,
+      "import": "from typing import Any, Dict, List, Optional, Tuple"
+    },
+    {
+      "module": "legacy/analysis/additional_recovery/context_filter.py",
+      "line": 7,
+      "import": "import cv2"
+    },
+    {
+      "module": "legacy/analysis/additional_recovery/context_filter.py",
+      "line": 8,
+      "import": "import numpy as np"
+    },
+    {
+      "module": "legacy/analysis/additional_recovery/digital_recovery.py",
+      "line": 3,
+      "import": "import re"
+    },
+    {
+      "module": "legacy/analysis/additional_recovery/digital_recovery.py",
+      "line": 4,
+      "import": "from typing import Any, Callable, Dict, List, Optional, Tuple"
+    },
+    {
+      "module": "legacy/analysis/additional_recovery/digital_recovery.py",
+      "line": 6,
+      "import": "import cv2"
+    },
+    {
+      "module": "legacy/analysis/additional_recovery/digital_recovery.py",
+      "line": 7,
+      "import": "import numpy as np"
+    },
+    {
+      "module": "legacy/analysis/additional_recovery/digital_recovery.py",
+      "line": 9,
+      "import": "from .context_filter import CLOCK_RE, CLOCK_AMPM_SPACE_RE, box_bounds, candidate_is_clock_like, detect_clocks_in_detections, map_box_to_original, orientation_landmark_score"
+    },
+    {
+      "module": "legacy/analysis/additional_recovery/digital_recovery.py",
+      "line": 18,
+      "import": "from .display_localization import propose_landmark_rois, propose_visual_enclosures"
+    },
+    {
+      "module": "legacy/analysis/additional_recovery/dispatcher.py",
+      "line": 3,
+      "import": "from contextvars import ContextVar"
+    },
+    {
+      "module": "legacy/analysis/additional_recovery/dispatcher.py",
+      "line": 4,
+      "import": "import os"
+    },
+    {
+      "module": "legacy/analysis/additional_recovery/dispatcher.py",
+      "line": 5,
+      "import": "import time"
+    },
+    {
+      "module": "legacy/analysis/additional_recovery/dispatcher.py",
+      "line": 6,
+      "import": "from typing import Any, Callable, Dict, List, Optional, Tuple"
+    },
+    {
+      "module": "legacy/analysis/additional_recovery/dispatcher.py",
+      "line": 8,
+      "import": "import numpy as np"
+    },
+    {
+      "module": "legacy/analysis/additional_recovery/dispatcher.py",
+      "line": 10,
+      "import": "from parsers.odometer import confidence_level"
+    },
+    {
+      "module": "legacy/analysis/additional_recovery/dispatcher.py",
+      "line": 11,
+      "import": "from .candidate_verification import verify_and_select_replacement"
+    },
+    {
+      "module": "legacy/analysis/additional_recovery/dispatcher.py",
+      "line": 12,
+      "import": "from .context_filter import best_upright_orientation_scores, candidate_is_clock_like, detect_clocks_in_detections, orientation_landmark_score, rotate_image_by_code"
+    },
+    {
+      "module": "legacy/analysis/additional_recovery/dispatcher.py",
+      "line": 19,
+      "import": "from .digital_recovery import recover_digital_candidates"
+    },
+    {
+      "module": "legacy/analysis/additional_recovery/dispatcher.py",
+      "line": 20,
+      "import": "from .mechanical_recovery import recover_mechanical_candidates"
+    },
+    {
+      "module": "legacy/analysis/additional_recovery/dispatcher.py",
+      "line": 21,
+      "import": "from .recovery_eligibility import assess_recovery_eligibility"
+    },
+    {
+      "module": "legacy/analysis/additional_recovery/dispatcher.py",
+      "line": 22,
+      "import": "from .display_type import DisplayType, classify_odometer_display"
+    },
+    {
+      "module": "legacy/analysis/additional_recovery/display_localization.py",
+      "line": 3,
+      "import": "import math"
+    },
+    {
+      "module": "legacy/analysis/additional_recovery/display_localization.py",
+      "line": 4,
+      "import": "import re"
+    },
+    {
+      "module": "legacy/analysis/additional_recovery/display_localization.py",
+      "line": 5,
+      "import": "from typing import Any, Dict, List, Tuple"
+    },
+    {
+      "module": "legacy/analysis/additional_recovery/display_localization.py",
+      "line": 7,
+      "import": "import cv2"
+    },
+    {
+      "module": "legacy/analysis/additional_recovery/display_localization.py",
+      "line": 8,
+      "import": "import numpy as np"
+    },
+    {
+      "module": "legacy/analysis/additional_recovery/display_localization.py",
+      "line": 10,
+      "import": "from .context_filter import CLOCK_RE, CLOCK_AMPM_SPACE_RE, box_bounds"
+    },
+    {
+      "module": "legacy/analysis/additional_recovery/display_type.py",
+      "line": 3,
+      "import": "from enum import Enum"
+    },
+    {
+      "module": "legacy/analysis/additional_recovery/display_type.py",
+      "line": 4,
+      "import": "import re"
+    },
+    {
+      "module": "legacy/analysis/additional_recovery/display_type.py",
+      "line": 6,
+      "import": "import cv2"
+    },
+    {
+      "module": "legacy/analysis/additional_recovery/display_type.py",
+      "line": 7,
+      "import": "import numpy as np"
+    },
+    {
+      "module": "legacy/analysis/additional_recovery/mechanical_recovery.py",
+      "line": 3,
+      "import": "import re"
+    },
+    {
+      "module": "legacy/analysis/additional_recovery/mechanical_recovery.py",
+      "line": 4,
+      "import": "from typing import Any, Callable, Dict, List, Optional, Tuple"
+    },
+    {
+      "module": "legacy/analysis/additional_recovery/mechanical_recovery.py",
+      "line": 6,
+      "import": "import cv2"
+    },
+    {
+      "module": "legacy/analysis/additional_recovery/mechanical_recovery.py",
+      "line": 7,
+      "import": "import numpy as np"
+    },
+    {
+      "module": "legacy/analysis/additional_recovery/mechanical_recovery.py",
+      "line": 9,
+      "import": "from analog_deskew import estimate_drum_tilt_angle, rotate_bound"
+    },
+    {
+      "module": "legacy/analysis/additional_recovery/mechanical_recovery.py",
+      "line": 10,
+      "import": "from analysis.decimal_wheel import analyze_decimal_wheel"
+    },
+    {
+      "module": "legacy/analysis/additional_recovery/mechanical_recovery.py",
+      "line": 11,
+      "import": "from analysis.reliability import geometry, rectify_candidate"
+    },
+    {
+      "module": "legacy/analysis/additional_recovery/mechanical_recovery.py",
+      "line": 12,
+      "import": "from .context_filter import box_bounds, map_box_to_original, orientation_landmark_score"
+    },
+    {
+      "module": "legacy/analysis/additional_recovery/mechanical_recovery.py",
+      "line": 17,
+      "import": "from .display_localization import propose_landmark_rois"
+    },
+    {
+      "module": "legacy/analysis/additional_recovery/recovery_eligibility.py",
+      "line": 3,
+      "import": "from typing import Any, Dict, List, Optional, Tuple"
+    },
+    {
+      "module": "legacy/analysis/additional_recovery/recovery_eligibility.py",
+      "line": 5,
+      "import": "from .context_filter import best_upright_orientation_scores, candidate_is_clock_like, detect_clocks_in_detections"
+    },
+    {
+      "module": "legacy/analysis/additional_recovery/__init__.py",
+      "line": 8,
+      "import": "from .dispatcher import consume_last_audit, is_additional_recovery_enabled, is_additional_recovery_shadow, run_additional_recovery"
+    }
+  ],
+  "omitted_assets": [
+    "private real template crops/manifest",
+    "VisionState weights",
+    "RapidOCR weights",
+    "YOLO weights",
+    "OpenOCR weights/dictionary",
+    "private dataset/labels/manifests"
+  ],
+  "runtime_libraries": [
+    "numpy",
+    "cv2",
+    "rapidocr",
+    "onnxruntime",
+    "PIL"
+  ],
+  "optional_library": "ultralytics"
+}

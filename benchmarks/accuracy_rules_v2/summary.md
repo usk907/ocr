@@ -1,0 +1,8 @@
+# Local OCR evidence correction
+Updated analysis/digit_count.py; backup in baseline_source. 68/68 API responses match baseline after excluding processingTimeSec. No numerical accuracy improvement is claimed: this patch corrects shadow diagnostic evidence, not OCR selection. Metrics are in metrics.json and CSVs; existing hash-matched verified labels are separated from provisional labels. Coverage is reported alongside correctness. Incorrect rejection rate cannot be established from these incomplete readability labels; leading-zero completeness cannot be established from numeric API values. CER is against numeric output text and must not be interpreted as full physical wheel transcription accuracy. Independent prospective evaluation and 1GB server performance are not established.
+
+Baseline average 1.680s / P95 2.332s; candidate average 1.737s / P95 2.579s. Sequential runs on a Windows desktop include runtime effects; latency differences do not establish a speedup. Peak memory was not collected in those runs. All visual acceptance remains shadow-only. No Java, AWS, server configuration, detector annotations or deployment changed.
+
+Server update ZIP contains only the changed runtime module, its original rollback copy, tests, hashes and instructions. It is a narrow evidence fix, not completion of all proposed accuracy experiments. Do not enable experimental ranking or visual corrections on the basis of this patch.
+
+Supplemental three-image process measurement: peak working set 349.62 MiB on this Windows desktop; not an AWS/server capacity guarantee. See memory_sample.json. Final full unit suite: 175 tests passed.

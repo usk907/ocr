@@ -1,0 +1,6 @@
+
+Algorithm       Hash                                                                   Path
+---------       ----                                                                   ----
+SHA256          6BDB26413FB8F94B7E7646F36151E272158C21C41BFDE73EBC09013D8B8D4D95       C:\Users\kusha\ocr\analysis\reli…
+SHA256          141A7424578CB6BEF7145C46691E2C6DBBB49BBD4EF5C28CE903BD1F5DC22C6B       C:\Users\kusha\ocr\analysis\crop…
+

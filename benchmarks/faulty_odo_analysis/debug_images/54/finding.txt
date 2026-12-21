@@ -1,0 +1,6 @@
+ODO V 33.jpg  P2  LCD routed to wheel check
+Exact digital string assessed as uncertain drums and cleared.
+Selected 2_ccw   Candidate 35916   Returned None
+Odometer decimal wheel placement is uncertain. Please retake a clearer, upright photo of the odometer.
+parsers/odometer.py 258-280 parse_odometer and main.py 341-348 _build_extraction_status
+Six-digit eligibility includes digital displays. Gate wheel checks on actual drum boundaries and retain review on conflicting evidence.

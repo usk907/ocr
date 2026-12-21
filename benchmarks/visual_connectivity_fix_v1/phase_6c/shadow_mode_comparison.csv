@@ -1,0 +1,9 @@
+image,semantic_equal,seconds_off,seconds_on,overhead_seconds
+od51.jpg,True,2.256,1.714,-0.542
+od13.jpg,True,1.09,1.064,-0.026
+od70.jpg,True,1.729,1.738,0.009
+ODO V 37.jpg,True,1.266,1.222,-0.044
+ODO V 47.jpg,True,2.469,2.398,-0.071
+od39.jpg,True,1.111,1.121,0.01
+od37.jpg,True,2.188,2.144,-0.044
+odo_0415.jpg,True,0.765,0.853,0.088

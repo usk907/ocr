@@ -1,0 +1,249 @@
+{
+ "id": 5,
+ "image": "dataset\\faulty_odo\\od13.jpg",
+ "sha256": "05ba5108f8906bb81452a3c1843cfb70a9b7ab4d44369c0adca35abe90ce7b79",
+ "width": 612,
+ "height": 816,
+ "passes": [
+  {
+   "angle": null,
+   "detections": [
+    {
+     "text": "km/h",
+     "confidence": 0.998,
+     "box": [
+      [
+       388.0,
+       317.0
+      ],
+      [
+       470.0,
+       309.0
+      ],
+      [
+       473.0,
+       345.0
+      ],
+      [
+       392.0,
+       352.0
+      ]
+     ]
+    },
+    {
+     "text": "odo",
+     "confidence": 0.994,
+     "box": [
+      [
+       381.0,
+       349.0
+      ],
+      [
+       477.0,
+       338.0
+      ],
+      [
+       481.0,
+       372.0
+      ],
+      [
+       385.0,
+       384.0
+      ]
+     ]
+    },
+    {
+     "text": "4914",
+     "confidence": 0.961,
+     "box": [
+      [
+       226.0,
+       371.0
+      ],
+      [
+       410.0,
+       344.0
+      ],
+      [
+       419.0,
+       405.0
+      ],
+      [
+       236.0,
+       432.0
+      ]
+     ]
+    }
+   ],
+   "parsed": {
+    "odometer": {
+     "value": 4914,
+     "confidence": 0.961,
+     "level": "high",
+     "ocrConfidence": 0.961,
+     "requiresReview": false
+    },
+    "trip": null,
+    "unit": {
+     "value": "km",
+     "confidence": null,
+     "level": "default",
+     "requiresReview": true
+    }
+   },
+   "candidates": [
+    {
+     "raw": "4914",
+     "value": 4914.0,
+     "digits": 4,
+     "is_decimal": false,
+     "has_unit": false,
+     "from_speedo_merge": false,
+     "suspected_clipped": false,
+     "suspected_overflow": false,
+     "suspected_noisy": false,
+     "box": [
+      [
+       226.0,
+       371.0
+      ],
+      [
+       410.0,
+       344.0
+      ],
+      [
+       419.0,
+       405.0
+      ],
+      [
+       236.0,
+       432.0
+      ]
+     ],
+     "start_frac": 0.0,
+     "decimal_status": null,
+     "decimal_confidence": null,
+     "decimal_reason": null,
+     "requires_review": false,
+     "center": [
+      322.75,
+      388.0
+     ],
+     "confidence": 0.961,
+     "from_odo_box": false,
+     "from_trip_box": false,
+     "trip_sub": null,
+     "used": true
+    }
+   ],
+   "pick": {
+    "raw": "4914",
+    "value": 4914.0,
+    "digits": 4,
+    "is_decimal": false,
+    "has_unit": false,
+    "from_speedo_merge": false,
+    "suspected_clipped": false,
+    "suspected_overflow": false,
+    "suspected_noisy": false,
+    "box": [
+     [
+      226.0,
+      371.0
+     ],
+     [
+      410.0,
+      344.0
+     ],
+     [
+      419.0,
+      405.0
+     ],
+     [
+      236.0,
+      432.0
+     ]
+    ],
+    "start_frac": 0.0,
+    "decimal_status": null,
+    "decimal_confidence": null,
+    "decimal_reason": null,
+    "requires_review": false,
+    "center": [
+     322.75,
+     388.0
+    ],
+    "confidence": 0.961,
+    "from_odo_box": false,
+    "from_trip_box": false,
+    "trip_sub": null,
+    "used": true
+   },
+   "selected": true,
+   "frame": "0_input",
+   "rank": [
+    1,
+    1,
+    1,
+    1,
+    0.961,
+    2
+   ]
+  }
+ ],
+ "error": null,
+ "result": {
+  "extractedData": {
+   "odometer": {
+    "value": 4914,
+    "confidence": 0.961,
+    "level": "high",
+    "ocrConfidence": 0.961,
+    "requiresReview": false
+   },
+   "trip": null,
+   "unit": {
+    "value": "km",
+    "confidence": null,
+    "level": "default",
+    "requiresReview": true
+   }
+  },
+  "status": "success",
+  "redoRequired": false,
+  "message": "Odometer data extracted successfully.",
+  "image": "od13.jpg",
+  "candidateParameters": [
+   {
+    "value": 4914,
+    "confidence": 0.961,
+    "level": "high",
+    "ocrConfidence": 0.961,
+    "requiresReview": false,
+    "field": "odometer"
+   }
+  ],
+  "docType": "odometer",
+  "lighting": "day",
+  "passUsed": "original",
+  "processingTimeSec": 0.355,
+  "allDetectedData": [
+   {
+    "text": "km/h",
+    "confidence": 0.998,
+    "level": "high"
+   },
+   {
+    "text": "odo",
+    "confidence": 0.994,
+    "level": "high"
+   },
+   {
+    "text": "4914",
+    "confidence": 0.961,
+    "level": "high"
+   }
+  ]
+ },
+ "aligned": true
+}

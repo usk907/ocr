@@ -1,0 +1,4 @@
+file,sha256,bbox_xyxy,display_type,uncertainty_reason,annotation_status
+odo_0186.jpg,0015e6f3f333b779be82fdebba9000cdb340ed82fb372e4550c1e1957cecde43,"[515.0, 255.0, 568.0, 455.0]",digital,Rotated low-contrast display; verify that the full odometer digit sequence is enclosed.,suggestion_pending_review
+odo_0385.jpg,2d58d3d881594c789bc9ff210588d5e7302be64fdb82fa4467aff69d6903dcae,"[366.0, 345.0, 411.0, 464.0]",digital,Small angled display partly obscured; verify complete sequence coverage and boundaries.,suggestion_pending_review
+odo_0704.jpg,8ec1267968bb9be4649010516f5be3262d4428563962f4927d18aea8d650bb5c,"[260.0, 290.0, 324.0, 371.0]",digital,Rotated display; verify the proposed box includes the complete total-distance sequence.,suggestion_pending_review

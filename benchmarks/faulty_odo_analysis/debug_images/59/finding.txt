@@ -1,0 +1,6 @@
+ODO V 47.jpg  P0  Printed identifiers
+Printed rim code selected below dial instead of drum row.
+Selected 2_ccw   Candidate 89238   Returned 89238
+Odometer data extracted successfully.
+parsers/odometer.py 349-366 parse_odometer
+Fallback accepts printed part numbers. Exclude peripheral captions using dial geometry and text context.

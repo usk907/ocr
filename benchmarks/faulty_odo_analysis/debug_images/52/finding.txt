@@ -1,0 +1,6 @@
+ODO V 31.jpg  OK  Exact value
+ODO read with medium confidence.
+Selected 0_input   Candidate 20320   Returned 20320
+Odometer extracted with medium confidence. Please verify the reading or retake the photo.
+main.py 286-365 _build_extraction_status
+Retain review flags and regression-test these examples.

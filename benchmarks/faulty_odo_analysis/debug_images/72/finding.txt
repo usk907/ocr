@@ -1,0 +1,6 @@
+ODO VIK 032.jpg  P3  Orientation and recognition
+Strong perspective and inversion. Deskew fragment lacks visual support.
+Selected 6_deskew25.0   Candidate 4940   Returned 4940
+Odometer extracted with medium confidence. Please verify the reading or retake the photo.
+main.py 182-235 run_best_pass
+Only original and quarter turns are directly tested. Try 180 degrees and local row rectification when anchors disagree.

@@ -1,0 +1,24 @@
+{
+  "generated_at": "2026-12-17T19:12:09+05:30",
+  "source_annotation_file": "annotations/detector_annotations.json",
+  "exported_human_approved_unique_images": 42,
+  "excluded_duplicate_aliases": [],
+  "classes": {
+    "0": "mechanical_odometer",
+    "1": "digital_odometer"
+  },
+  "split_class_counts": {
+    "train": {
+      "mechanical": 25,
+      "digital": 5
+    },
+    "val": {
+      "mechanical": 5,
+      "digital": 1
+    },
+    "test": {
+      "mechanical": 5,
+      "digital": 1
+    }
+  }
+}

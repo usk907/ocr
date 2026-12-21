@@ -1,0 +1,7 @@
+image_id,file,sha256,raw_digits,reading,decimal_position,readability,approved
+od1,od1.jpg,2be5ff403fafa3c7e4f2e2342624fcf1a8d074c414c0c490ec123dce692bee8a,161214,16121.4,5,readable,False
+od13,od13.jpg,05ba5108f8906bb81452a3c1843cfb70a9b7ab4d44369c0adca35abe90ce7b79,24914,,,ambiguous,False
+od15,od15.jpg,0d97825952187462189484b93a8dc95e19d2cae361316c9fc26e867120fb095a,825550,825550,,readable,False
+od16,od16.jpg,232edddae7b139b03ab5aeb82a7ef0112ab25d511370400ebd595f8e0b292c4e,435209,43520.9,5,readable,False
+od22,od22.jpg,8d8d95f47e52191b54ceba706dba581f4e081defbb08bf0aabbbd91a9a195b12,083521,,,ambiguous,False
+od36,od36.jpg,e87d6f179fccfe1f99af172084883cf3431dc447236efc039a6801f5c3d2bcda,315934,31593.4,5,readable,False

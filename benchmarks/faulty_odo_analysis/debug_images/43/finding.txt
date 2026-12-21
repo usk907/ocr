@@ -1,0 +1,6 @@
+ODO V 11.jpg  P0  Scale attached to drums
+Printed 2 precedes whole drums in OCR. End wheel between digits.
+Selected 4_deskew-14.6   Candidate 255270   Returned 255270
+Odometer data extracted successfully.
+parsers/odometer.py 96-108 _strip_leading_speedo_tick
+Prefix cleanup misses single scale digits. Re-read the rectangular drum window separately.

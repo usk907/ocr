@@ -1,0 +1,3 @@
+Run `python serve.py` from this directory, then open http://127.0.0.1:8765. Annotations save to ../annotations/annotations.json and resume automatically. Drag inside a box to move it, drag the lower-right handle to resize, or drag elsewhere to draw a replacement. Delete box clears it. Arrow keys navigate. Filter by all, localized or failed. Box approval and reading approval are separate.
+
+Localization overlays use bbox_xyxy coordinates in original-image space. Rotate is for visual inspection; box editing while rotated is not coordinate-mapped and should be done with the original orientation displayed.

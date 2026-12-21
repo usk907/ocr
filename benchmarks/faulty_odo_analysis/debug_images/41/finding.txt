@@ -1,0 +1,6 @@
+ODO V 1.jpg  P0  Merged speed markings
+Adaptive joined 60 and 80. CW retained whole digits.
+Selected 3_adaptive   Candidate 6080   Returned 6080
+Odometer data extracted successfully.
+parsers/odometer.py 83-93 _is_merged_speedo_ticks and 349-366 parse_odometer
+The four-digit adjacent-tick test misses longer or skipped ticks. Check radial position and neighboring scale labels before ranking.

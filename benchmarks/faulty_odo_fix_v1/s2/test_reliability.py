@@ -1,0 +1,29 @@
+import unittest
+from parsers.odometer import parse_odometer
+
+
+def token(text, x=10, y=10, w=100, h=20):
+    return dict(text=text, confidence=.98, box=[[x,y],[x+w,y],[x+w,y+h],[x,y+h]])
+
+
+class Reliability(unittest.TestCase):
+    def test_label_row(self):
+        d = [token("ODO", w=30), token("561", y=36), token("285479", x=62)]
+        self.assertEqual(parse_odometer(d)["odometer"]["value"], 285479)
+
+    def test_cluster_noise(self):
+        for t in ("708090", "90100", "MINDA 924661", "GEAR 3012", "TRIP A 2187"):
+            self.assertIsNone(parse_odometer([token(t)])["odometer"], t)
+
+    def test_compact_label(self):
+        self.assertEqual(parse_odometer([token("ODO607080km")])["odometer"]["value"], 607080)
+
+    def test_repeated_total_beats_short_fragment(self):
+        from analysis.reliability import Trial, choose
+        trials = []
+        for i, text in enumerate(("53971", "53971", "5371")):
+            d = [token(text)]
+            evidence = {}
+            fields = parse_odometer(d, evidence=evidence)
+            trials.append(Trial(text, "full", d, fields, evidence, i))
+        self.assertEqual(choose(trials).value, 53971)

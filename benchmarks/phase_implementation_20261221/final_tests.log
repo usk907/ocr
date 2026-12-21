@@ -1,0 +1,126 @@
+C:\Users\kusha\ocr\.venv\Lib\site-packages\fastapi\testclient.py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.
+  from starlette.testclient import TestClient as TestClient  # noqa
+[OCR-LOCALIZATION] text=12345 left=0.0 right=0.0 shape=(96, 288, 3)
+[OCR-LOCALIZATION] text=12345 left=0.1 right=0.1 shape=(96, 345, 3)
+[OCR-LOCALIZATION] text=12345 left=0.0 right=0.2 shape=(96, 345, 3)
+[OCR-SEGMENTATION] digits=6 boundaries=[0, 43, 93, 143, 193, 252, 300] valid=6/6 coverage=1.000
+[OCR-SEGMENTATION] digits=3 boundaries=[0, 87, 185, 300] valid=3/3 coverage=1.000
+[OCR-SEGMENTATION] digits=5 boundaries=[0, 52, 124, 181, 235, 300] valid=5/5 coverage=1.000
+[OCR-VISUAL] ocr=123456 visual=012345 family=mechanical agreement=0.000 expectedSimilarity=0.676 visualSimilarity=0.909 status=digit_disagreement
+[INFO] 2026-12-21 14:47:39,256 [RapidOCR] base.py:23: Using engine_name: onnxruntime
+[INFO] 2026-12-21 14:47:39,281 [RapidOCR] download_file.py:60: File exists and is valid: C:\Users\kusha\ocr\.venv\Lib\site-packages\rapidocr\models\PP-OCRv6_det_small.onnx
+[INFO] 2026-12-21 14:47:39,281 [RapidOCR] main.py:63: Using C:\Users\kusha\ocr\.venv\Lib\site-packages\rapidocr\models\PP-OCRv6_det_small.onnx
+[INFO] 2026-12-21 14:47:39,771 [RapidOCR] base.py:23: Using engine_name: onnxruntime
+[INFO] 2026-12-21 14:47:39,800 [RapidOCR] download_file.py:60: File exists and is valid: C:\Users\kusha\ocr\.venv\Lib\site-packages\rapidocr\models\PP-OCRv6_rec_small.onnx
+[INFO] 2026-12-21 14:47:39,800 [RapidOCR] main.py:63: Using C:\Users\kusha\ocr\.venv\Lib\site-packages\rapidocr\models\PP-OCRv6_rec_small.onnx
+
+[OCR-PASS] name=original orientation=0 shape=(720, 960, 3) detections=16
+[OCR-DETECTION] pass=original text=0 confidence=0.822 box=[[269.0, 0.0], [353.0, 0.0], [353.0, 56.0], [269.0, 56.0]]
+[OCR-DETECTION] pass=original text=10 confidence=0.861 box=[[423.0, 0.0], [508.0, 0.0], [508.0, 63.0], [423.0, 63.0]]
+[OCR-DETECTION] pass=original text=1 confidence=0.939 box=[[584.0, 0.0], [669.0, 0.0], [669.0, 96.0], [584.0, 96.0]]
+[OCR-DETECTION] pass=original text=08 confidence=0.836 box=[[143.0, 14.0], [224.0, 16.0], [220.0, 151.0], [139.0, 148.0]]
+[OCR-DETECTION] pass=original text=120 confidence=0.879 box=[[713.0, 39.0], [797.0, 39.0], [797.0, 207.0], [713.0, 207.0]]
+[OCR-DETECTION] pass=original text=ymm confidence=0.592 box=[[783.0, 81.0], [856.0, 88.0], [839.0, 260.0], [766.0, 253.0]]
+[OCR-DETECTION] pass=original text=P confidence=0.693 box=[[44.0, 133.0], [134.0, 133.0], [134.0, 266.0], [44.0, 266.0]]
+[OCR-DETECTION] pass=original text=4 confidence=0.984 box=[[228.0, 135.0], [307.0, 135.0], [307.0, 199.0], [228.0, 199.0]]
+[OCR-DETECTION] pass=original text=9 confidence=0.872 box=[[437.0, 125.0], [508.0, 125.0], [508.0, 206.0], [437.0, 206.0]]
+[OCR-DETECTION] pass=original text=272 confidence=0.796 box=[[203.0, 177.0], [327.0, 178.0], [324.0, 572.0], [199.0, 570.0]]
+[OCR-DETECTION] pass=original text=09 confidence=0.999 box=[[15.0, 262.0], [104.0, 262.0], [104.0, 400.0], [15.0, 400.0]]
+[OCR-DETECTION] pass=original text=50 confidence=0.86 box=[[46.0, 404.0], [139.0, 404.0], [139.0, 545.0], [46.0, 545.0]]
+[OCR-DETECTION] pass=original text=5 confidence=0.606 box=[[431.0, 477.0], [505.0, 477.0], [505.0, 552.0], [431.0, 552.0]]
+[OCR-DETECTION] pass=original text=0 confidence=0.674 box=[[262.0, 615.0], [354.0, 615.0], [354.0, 719.0], [262.0, 719.0]]
+[OCR-DETECTION] pass=original text=0 confidence=0.586 box=[[408.0, 646.0], [495.0, 646.0], [495.0, 719.0], [408.0, 719.0]]
+[OCR-DETECTION] pass=original text=10 confidence=0.732 box=[[577.0, 639.0], [653.0, 639.0], [653.0, 719.0], [577.0, 719.0]]
+[OCR-PARSED] pass=original odometer=None dial=True labels=[]
+[OCR-ELIGIBLE] pass=original candidates=[]
+[OCR-PICK] pass=original candidate=None
+
+[OCR-PASS] name=rotated_90_cw orientation=1 shape=(960, 720, 3) detections=16
+[OCR-DETECTION] pass=rotated_90_cw text=60 confidence=1.0 box=[[322.0, 19.0], [459.0, 22.0], [458.0, 93.0], [320.0, 91.0]]
+[OCR-DETECTION] pass=rotated_90_cw text=70 confidence=0.998 box=[[454.0, 44.0], [586.0, 51.0], [582.0, 132.0], [450.0, 126.0]]
+[OCR-DETECTION] pass=rotated_90_cw text=50 confidence=1.0 box=[[180.0, 55.0], [311.0, 55.0], [311.0, 131.0], [180.0, 131.0]]
+[OCR-DETECTION] pass=rotated_90_cw text=40 confidence=1.0 box=[[53.0, 144.0], [180.0, 147.0], [179.0, 218.0], [51.0, 215.0]]
+[OCR-DETECTION] pass=rotated_90_cw text=80 confidence=0.999 box=[[570.0, 138.0], [706.0, 141.0], [704.0, 221.0], [568.0, 218.0]]
+[OCR-DETECTION] pass=rotated_90_cw text=277224 confidence=0.937 box=[[144.0, 207.0], [630.0, 196.0], [633.0, 317.0], [147.0, 328.0]]
+[OCR-DETECTION] pass=rotated_90_cw text=30 confidence=0.999 box=[[0.0, 268.0], [100.0, 268.0], [100.0, 345.0], [0.0, 345.0]]
+[OCR-DETECTION] pass=rotated_90_cw text=9 confidence=0.996 box=[[655.0, 278.0], [719.0, 278.0], [719.0, 345.0], [655.0, 345.0]]
+[OCR-DETECTION] pass=rotated_90_cw text=km confidence=0.996 box=[[525.0, 307.0], [609.0, 307.0], [609.0, 348.0], [525.0, 348.0]]
+[OCR-DETECTION] pass=rotated_90_cw text=0 confidence=0.583 box=[[0.0, 407.0], [73.0, 407.0], [73.0, 492.0], [0.0, 492.0]]
+[OCR-DETECTION] pass=rotated_90_cw text=10 confidence=0.962 box=[[505.0, 421.0], [719.0, 421.0], [719.0, 514.0], [505.0, 514.0]]
+[OCR-DETECTION] pass=rotated_90_cw text=G confidence=0.809 box=[[164.0, 431.0], [241.0, 431.0], [241.0, 495.0], [164.0, 495.0]]
+[OCR-DETECTION] pass=rotated_90_cw text=10 confidence=0.996 box=[[0.0, 574.0], [85.0, 574.0], [85.0, 656.0], [0.0, 656.0]]
+[OCR-DETECTION] pass=rotated_90_cw text=11 confidence=0.992 box=[[624.0, 586.0], [719.0, 586.0], [719.0, 667.0], [624.0, 667.0]]
+[OCR-DETECTION] pass=rotated_90_cw text=120 confidence=1.0 box=[[514.0, 714.0], [688.0, 714.0], [688.0, 795.0], [514.0, 795.0]]
+[OCR-DETECTION] pass=rotated_90_cw text=km/h confidence=0.994 box=[[469.0, 776.0], [630.0, 779.0], [629.0, 838.0], [467.0, 835.0]]
+[OCR-PARSED] pass=rotated_90_cw odometer={'value': 27722.4, 'confidence': 0.937, 'level': 'high', 'digits': '27722.4', 'decimalPosition': 5, 'ocrConfidence': 0.937, 'decimalPlacementConfidence': 0.94, 'decimalStatus': 'decimal', 'requiresReview': False} dial=True labels=[]
+[OCR-ELIGIBLE] pass=rotated_90_cw candidates=[{'raw': '277224', 'value': 27722.4, 'digits': 6, 'is_decimal': True, 'has_unit': False, 'from_speedo_merge': False, 'suspected_clipped': False, 'suspected_overflow': False, 'suspected_noisy': False, 'box': [[144.0, 207.0], [630.0, 196.0], [633.0, 317.0], [147.0, 328.0]], 'start_frac': 0.0, 'decimal_status': 'decimal', 'decimal_confidence': 0.94, 'decimal_reason': 'visual_decimal_wheel_detected', 'requires_review': False, 'center': (388.5, 262.0), 'confidence': 0.937, 'from_odo_box': False, 'from_trip_box': False, 'trip_sub': None, 'used': True, 'analog_tenths': True}]
+[OCR-PICK] pass=rotated_90_cw candidate={'raw': '277224', 'value': 27722.4, 'digits': 6, 'is_decimal': True, 'has_unit': False, 'from_speedo_merge': False, 'suspected_clipped': False, 'suspected_overflow': False, 'suspected_noisy': False, 'box': [[144.0, 207.0], [630.0, 196.0], [633.0, 317.0], [147.0, 328.0]], 'start_frac': 0.0, 'decimal_status': 'decimal', 'decimal_confidence': 0.94, 'decimal_reason': 'visual_decimal_wheel_detected', 'requires_review': False, 'center': (388.5, 262.0), 'confidence': 0.937, 'from_odo_box': False, 'from_trip_box': False, 'trip_sub': None, 'used': True, 'analog_tenths': True}
+[OCR-RANK] pass=rotated_90_cw value=27722.4 family=full strength=1.617 rank=1.617 recovered_prefix=False
+[OCR-WINNER] value=27722.4 pass=rotated_90_cw
+[OCR-RANK] pass=rotated_90_cw value=27722.4 family=full strength=1.617 rank=1.617 recovered_prefix=False
+[OCR-WINNER] value=27722.4 pass=rotated_90_cw
+[OCR-RECOVERY] value=27722.4 level=high strength=1.617 short=False conflict=False trigger=True
+[OCR-RANK] pass=rotated_90_cw value=27722.4 family=full strength=1.617 rank=1.617 recovered_prefix=False
+[OCR-WINNER] value=27722.4 pass=rotated_90_cw
+[OCR-CROP-PRIORITY] pass=rotated_90_cw value=27722.4 strength=1.617
+[OCR-CROP-PRIORITY] pass=original value=None strength=-1.000
+[OCR-WINDOW] pass=rotated_90_cw raw=277224 width=489.00 height=132.00 ratio=3.705 dial=True box=[[144.0, 207.0], [630.0, 196.0], [633.0, 317.0], [147.0, 328.0]]
+[OCR-PROPOSALS] count=2
+[OCR-REGION] pass=rotated_90_cw original=277224 recognized=277224 confidence=0.951
+[OCR-REGION] pass=rotated_90_cw original=277224 recognized=277224 confidence=0.998
+[OCR-REGION] pass=rotated_90_cw original=277224 recognized=277224 confidence=0.960
+[OCR-REGION] pass=rotated_90_cw original=277224 recognized=277224 confidence=0.957
+[OCR-RANK] pass=rotated_90_cw value=27722.4 family=full strength=1.617 rank=1.847 recovered_prefix=False
+[OCR-RANK] pass=rotated_90_cw_region value=27722.4 family=region strength=1.781 rank=2.011 recovered_prefix=False
+[OCR-RANK] pass=rotated_90_cw_region value=27722.4 family=region strength=1.828 rank=2.058 recovered_prefix=False
+[OCR-RANK] pass=rotated_90_cw_region value=277224 family=region strength=1.600 rank=1.600 recovered_prefix=False
+[OCR-RANK] pass=rotated_90_cw_region value=277224 family=region strength=1.597 rank=1.597 recovered_prefix=False
+[OCR-WINNER] value=27722.4 pass=rotated_90_cw_region
+[OCR-RANK] pass=rotated_90_cw value=27722.4 family=full strength=1.617 rank=1.847 recovered_prefix=False
+[OCR-RANK] pass=rotated_90_cw_region value=27722.4 family=region strength=1.781 rank=2.011 recovered_prefix=False
+[OCR-RANK] pass=rotated_90_cw_region value=27722.4 family=region strength=1.828 rank=2.058 recovered_prefix=False
+[OCR-RANK] pass=rotated_90_cw_region value=277224 family=region strength=1.600 rank=1.600 recovered_prefix=False
+[OCR-RANK] pass=rotated_90_cw_region value=277224 family=region strength=1.597 rank=1.597 recovered_prefix=False
+[OCR-WINNER] value=27722.4 pass=rotated_90_cw_region
+[OCR-CROPPED-CHECK] value=27722.4 level=high confidence=0.937
+[OCR-CROPPED-SKIP] Existing reading retained
+[OCR-VISUAL-SHADOW-SKIP] trial=rotated_90_cw family=full reason=unsupported_trial_family
+[OCR-SEGMENTATION] digits=6 boundaries=[0, 45, 97, 149, 201, 253, 312] valid=6/6 coverage=1.000
+[OCR-SEGMENTATION] digits=3 boundaries=[0, 90, 194, 312] valid=3/3 coverage=1.000
+[OCR-SEGMENTATION] digits=4 boundaries=[0, 74, 145, 229, 312] valid=4/4 coverage=1.000
+[OCR-VISUAL] ocr=314159 visual=314159 family=mechanical agreement=1.000 expectedSimilarity=0.948 visualSimilarity=0.948 status=digit_agreement
+[OCR-RANK] pass=53971 value=53971 family=full strength=1.340 rank=1.450 recovered_prefix=False
+[OCR-RANK] pass=53971 value=53971 family=full strength=1.340 rank=1.450 recovered_prefix=False
+[OCR-RANK] pass=5371 value=5371 family=full strength=1.100 rank=1.100 recovered_prefix=False
+[OCR-WINNER] value=53971 pass=53971
+[OCR-RANK] pass=a value=38274 family=full strength=1.340 rank=1.340 recovered_prefix=False
+[OCR-WINNER] value=38274 pass=a
+[OCR-CROP-PRIORITY] pass=a value=38274 strength=1.340
+[OCR-WINDOW] pass=a raw=38274 width=100.00 height=20.00 ratio=5.000 dial=False box=[[10, 10], [110, 10], [110, 30], [10, 30]]
+[OCR-PROPOSALS] count=3
+[OCR-REGION] pass=a original=38274 recognized=97579 confidence=1.000
+[OCR-REGION] pass=a original=38274 recognized=97579 confidence=1.000
+[OCR-REGION] pass=a original=38274 recognized=97579 confidence=1.000
+[OCR-REGION] pass=a original=38274 recognized=97579 confidence=1.000
+[OCR-REGION] pass=a original=38274 recognized=97579 confidence=1.000
+[OCR-REGION] pass=a original=38274 recognized=97579 confidence=1.000
+[OCR-REGION] pass=a original=38274 recognized=97579 confidence=1.000
+[OCR-REGION] pass=a original=38274 recognized=97579 confidence=1.000
+[OCR-REGION] pass=a original=38274 recognized=97579 confidence=1.000
+[OCR-CROPPED] candidate=123456
+[OCR-CROPPED-MAIN] type=unknown readings=[]
+[OCR-CROPPED-WHEEL-SPACE] available_ratio=1.000
+[OCR-CROPPED-WHEEL-BOX] box=[[120.0, 10.0], [138.3333282470703, 10.0], [138.3333282470703, 60.0], [120.0, 60.0]] wheel_shape=(96, 35, 3)
+[OCR-CROPPED-WHEEL] contrast=0.00
+[OCR-PREFIX-VERIFY] text=234567m confidence=0.98
+[OCR-EXPERIMENTAL] selected_complete_prefix=234567
+[OCR-PREFIX-VERIFY] text=999999 confidence=0.99
+[OCR-PREFIX-VERIFY] text=234567 confidence=0.99
+[OCR-VISUAL-SHADOW-END] results=1 elapsed=0.000s legacyResultUnchanged=True
+[OCR-VISUAL-SHADOW] reading=12345 proposals=1 linked=1
+[OCR-VISUAL-SHADOW-ERROR] RuntimeError: diagnostic
+[OCR-VISUAL-SHADOW-END] results=0 elapsed=0.000s legacyResultUnchanged=True
+----------------------------------------------------------------------
+Ran 202 tests in 4.545s
+
+OK

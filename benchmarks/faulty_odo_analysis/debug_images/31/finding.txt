@@ -1,0 +1,6 @@
+od84.jpg  P3  Clock or trip interference
+Possible trip B display. Decimal assigned outside odometer and clock also visible. Confirm mode.
+Selected 3_adaptive   Candidate 3883   Returned None
+Odometer reading confidence is too low. Please retake the photo clearly with better lighting and no glare.
+parsers/odometer.py 298-308 and 349-366 parse_odometer
+Nearest-label and digit-length rules admit time fragments. Associate TOTAL and ODO by row, retain separators and distinguish trip-only screens.

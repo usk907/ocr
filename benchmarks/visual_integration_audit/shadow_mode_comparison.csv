@@ -1,0 +1,15 @@
+image,disabled,enabled,semantic_equal,time_disabled,time_enabled,visual_executed
+ODO V 37.jpg,"{'value': 114187, 'confidence': 0.83, 'level': 'medium', 'ocrConfidence': 0.965, 'requiresReview': True}","{'value': 114187, 'confidence': 0.83, 'level': 'medium', 'ocrConfidence': 0.965, 'requiresReview': True}",True,1.266,1.324,False
+ODO V 47.jpg,"{'value': 58505, 'confidence': 0.79, 'level': 'medium', 'ocrConfidence': 1.0, 'requiresReview': True}","{'value': 58505, 'confidence': 0.79, 'level': 'medium', 'ocrConfidence': 1.0, 'requiresReview': True}",True,2.668,2.666,False
+od13.jpg,"{'value': 24914, 'confidence': 0.83, 'level': 'medium', 'ocrConfidence': 0.983, 'requiresReview': True}","{'value': 24914, 'confidence': 0.83, 'level': 'medium', 'ocrConfidence': 0.983, 'requiresReview': True}",True,1.039,1.071,False
+od37.jpg,"{'value': 41291.3, 'confidence': 0.87, 'level': 'medium', 'ocrConfidence': 0.92, 'decimalPlacementConfidence': 0.97, 'decimalStatus': 'decimal', 'requiresReview': True}","{'value': 41291.3, 'confidence': 0.87, 'level': 'medium', 'ocrConfidence': 0.92, 'decimalPlacementConfidence': 0.97, 'decimalStatus': 'decimal', 'requiresReview': True}",True,2.348,2.325,False
+od39.jpg,"{'value': 104648, 'confidence': 0.83, 'level': 'medium', 'ocrConfidence': 0.999, 'requiresReview': True}","{'value': 104648, 'confidence': 0.83, 'level': 'medium', 'ocrConfidence': 0.999, 'requiresReview': True}",True,1.148,1.164,False
+od51.jpg,,,True,1.759,1.744,False
+od7.webp,,,True,,,False
+od70.jpg,"{'value': 55261.8, 'confidence': 0.854, 'level': 'medium', 'ocrConfidence': 0.922, 'decimalPlacementConfidence': 0.854, 'decimalStatus': 'decimal', 'requiresReview': True}","{'value': 55261.8, 'confidence': 0.854, 'level': 'medium', 'ocrConfidence': 0.922, 'decimalPlacementConfidence': 0.854, 'decimalStatus': 'decimal', 'requiresReview': True}",True,1.907,1.963,False
+odo1.jfif,,,True,,,False
+odo_0415.jpg,"{'value': 27722.4, 'confidence': 0.937, 'level': 'high', 'ocrConfidence': 0.937, 'decimalPlacementConfidence': 0.94, 'decimalStatus': 'decimal', 'requiresReview': False}","{'value': 27722.4, 'confidence': 0.937, 'level': 'high', 'ocrConfidence': 0.937, 'decimalPlacementConfidence': 0.94, 'decimalStatus': 'decimal', 'requiresReview': False}",True,1.354,0.838,False
+reconstructed_digital_decimal.png,,,True,4.502,4.299,False
+reconstructed_digital_integer.png,,,True,3.619,3.667,False
+reconstructed_mechanical_decimal.png,,,True,3.848,3.979,False
+reconstructed_mechanical_integer.png,,,True,3.95,3.864,False

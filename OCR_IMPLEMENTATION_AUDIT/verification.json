@@ -1,0 +1,16 @@
+{
+  "initial_git": {
+    "exit_code": 128,
+    "error": "Root was not a Git repository"
+  },
+  "final_git": {
+    "exit_code": 128,
+    "error": "fatal: not a git repository (or any of the parent directories): .git"
+  },
+  "changed_or_missing_existing_files": [],
+  "new_files_outside_audit": [],
+  "rule_ids_unique": true,
+  "source_locations_valid": true,
+  "preexisting_files_hashed": 19359,
+  "scope": "All original non-venv/non-bytecode files; dependency sources read without executing service; final audit-only additions excluded"
+}

@@ -1,0 +1,17 @@
+{
+  "available_images": 878,
+  "selected": 100,
+  "review_buckets": {
+    "mechanical_review": 50,
+    "digital_review": 50
+  },
+  "provisional_type_hints": {
+    "mechanical": 33,
+    "unknown": 53,
+    "digital": 14
+  },
+  "pilot_suggestions_imported_by_SHA256": 10,
+  "near_duplicate_groups_total": 876,
+  "near_duplicate_groups_with_multiple_images": 2,
+  "note": "Quota buckets are balanced; type hints remain provisional and 50%+ may need human classification. Near-duplicate dHash groups are a leakage proxy; vehicle/session identifiers were not available."
+}

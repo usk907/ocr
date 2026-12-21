@@ -1,0 +1,6 @@
+ODO VIK 043.jpg  P3  Incomplete OCR
+Five whole digits found. Tenths missing and low score.
+Selected 6_deskew25.0   Candidate 80788   Returned None
+Odometer reading confidence is too low. Please retake the photo clearly with better lighting and no glare.
+main.py 111-124 run_ocr and 158-166 _is_confident_match
+A partial string can score highly. Check both display edges and retry a padded native-resolution crop before early exit.

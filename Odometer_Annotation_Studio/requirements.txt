@@ -1,0 +1,7 @@
+fastapi==0.166.0
+uvicorn==0.56.0
+numpy==2.5.5
+opencv-python==5.1.0.95
+Pillow
+# Optional only: compatible Ultralytics and PyTorch for local YOLO inference.
+# No automatic installation. Annotation and export do not require model packages.

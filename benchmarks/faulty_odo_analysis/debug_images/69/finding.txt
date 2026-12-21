@@ -1,0 +1,6 @@
+ODO VIK 018.jpg  P0  Incomplete OCR
+First drum and rolling final cell omitted.
+Selected 0_input   Candidate 8399   Returned 8399
+Odometer data extracted successfully.
+main.py 111-124 run_ocr and 158-166 _is_confident_match
+A partial string can score highly. Check both display edges and retry a padded native-resolution crop before early exit.

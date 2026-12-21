@@ -1,0 +1,6 @@
+od16.jpg  P1  Merged speed markings
+Correct drum candidate lost to scale fragments in original and deskew.
+Selected 7_deskew25.0   Candidate 81090   Returned 81090
+Odometer extracted with medium confidence. Please verify the reading or retake the photo.
+parsers/odometer.py 83-93 _is_merged_speedo_ticks and 349-366 parse_odometer
+The four-digit adjacent-tick test misses longer or skipped ticks. Check radial position and neighboring scale labels before ranking.

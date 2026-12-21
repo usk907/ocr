@@ -1,0 +1,9 @@
+trial,ocrReading,visualReading,family,ocrDigits,estimatedDigits,countAgreement,segmentationCoverage,reliableDigits,status,uncertainty
+rotated_180_region,190918,110800,mechanical,6,3,False,1.0,0,uncertain,[]
+rotated_180_region,190918,808838,digital,6,3,False,1.0,0,uncertain,[]
+rotated_180_region,190918,850007,mechanical,6,5,False,1.0,0,uncertain,[]
+rotated_180_region,190918,843840,digital,6,5,False,1.0,0,uncertain,[]
+rotated_180_region,90918,20000,mechanical,5,5,True,1.0,0,uncertain,[]
+rotated_180_region,90918,83434,digital,5,5,True,1.0,0,uncertain,[]
+rotated_180_region,790918,331000,mechanical,6,,,1.0,0,uncertain,['count_scores_close']
+rotated_180_region,790918,848440,digital,6,,,1.0,0,uncertain,['count_scores_close']

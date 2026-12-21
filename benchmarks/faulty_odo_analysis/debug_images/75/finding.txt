@@ -1,0 +1,6 @@
+ODO VIK 037.jpg  P0  Printed identifiers
+MINDA printed rim identifier selected as whole mileage.
+Selected 0_input   Candidate 387428   Returned 387428
+Odometer data extracted successfully.
+parsers/odometer.py 349-366 parse_odometer
+Fallback accepts printed part numbers. Exclude peripheral captions using dial geometry and text context.

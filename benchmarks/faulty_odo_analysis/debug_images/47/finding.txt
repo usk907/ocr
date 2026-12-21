@@ -1,0 +1,6 @@
+ODO V 21.jpg  P0  Incomplete OCR
+Glare at both ends. Only inner digits retained.
+Selected 0_input   Candidate 8504   Returned 8504
+Odometer data extracted successfully.
+main.py 111-124 run_ocr and 158-166 _is_confident_match
+A partial string can score highly. Check both display edges and retry a padded native-resolution crop before early exit.

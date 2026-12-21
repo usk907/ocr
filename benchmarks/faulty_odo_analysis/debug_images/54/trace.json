@@ -1,0 +1,2471 @@
+{
+ "id": 54,
+ "image": "dataset\\faulty_odo\\ODO V 33.jpg",
+ "sha256": "4db25ab89c33c9b0bb7292f4b3a5fcc77f97554737fd8b7fc81862db754e10a0",
+ "width": 1020,
+ "height": 765,
+ "passes": [
+  {
+   "angle": null,
+   "detections": [
+    {
+     "text": "9:65E0",
+     "confidence": 0.93,
+     "box": [
+      [
+       474.0,
+       338.0
+      ],
+      [
+       609.0,
+       365.0
+      ],
+      [
+       601.0,
+       405.0
+      ],
+      [
+       466.0,
+       378.0
+      ]
+     ]
+    },
+    {
+     "text": "0",
+     "confidence": 0.984,
+     "box": [
+      [
+       326.0,
+       393.0
+      ],
+      [
+       349.0,
+       393.0
+      ],
+      [
+       349.0,
+       425.0
+      ],
+      [
+       326.0,
+       425.0
+      ]
+     ]
+    },
+    {
+     "text": "0",
+     "confidence": 0.989,
+     "box": [
+      [
+       701.0,
+       449.0
+      ],
+      [
+       728.0,
+       456.0
+      ],
+      [
+       721.0,
+       487.0
+      ],
+      [
+       694.0,
+       481.0
+      ]
+     ]
+    },
+    {
+     "text": "SUZUKI",
+     "confidence": 0.839,
+     "box": [
+      [
+       462.0,
+       483.0
+      ],
+      [
+       577.0,
+       509.0
+      ],
+      [
+       570.0,
+       538.0
+      ],
+      [
+       456.0,
+       513.0
+      ]
+     ]
+    },
+    {
+     "text": "10",
+     "confidence": 0.954,
+     "box": [
+      [
+       693.0,
+       485.0
+      ],
+      [
+       742.0,
+       494.0
+      ],
+      [
+       735.0,
+       540.0
+      ],
+      [
+       685.0,
+       531.0
+      ]
+     ]
+    },
+    {
+     "text": "kKmkh",
+     "confidence": 0.548,
+     "box": [
+      [
+       481.0,
+       528.0
+      ],
+      [
+       538.0,
+       540.0
+      ],
+      [
+       533.0,
+       566.0
+      ],
+      [
+       475.0,
+       553.0
+      ]
+     ]
+    },
+    {
+     "text": "20",
+     "confidence": 0.764,
+     "box": [
+      [
+       669.0,
+       539.0
+      ],
+      [
+       719.0,
+       549.0
+      ],
+      [
+       711.0,
+       588.0
+      ],
+      [
+       662.0,
+       578.0
+      ]
+     ]
+    },
+    {
+     "text": "30",
+     "confidence": 0.996,
+     "box": [
+      [
+       630.0,
+       583.0
+      ],
+      [
+       691.0,
+       596.0
+      ],
+      [
+       681.0,
+       645.0
+      ],
+      [
+       620.0,
+       633.0
+      ]
+     ]
+    },
+    {
+     "text": "09",
+     "confidence": 1.0,
+     "box": [
+      [
+       461.0,
+       613.0
+      ],
+      [
+       503.0,
+       627.0
+      ],
+      [
+       492.0,
+       663.0
+      ],
+      [
+       449.0,
+       650.0
+      ]
+     ]
+    },
+    {
+     "text": "economy",
+     "confidence": 0.596,
+     "box": [
+      [
+       530.0,
+       606.0
+      ],
+      [
+       624.0,
+       573.0
+      ],
+      [
+       634.0,
+       602.0
+      ],
+      [
+       540.0,
+       635.0
+      ]
+     ]
+    },
+    {
+     "text": "50",
+     "confidence": 0.883,
+     "box": [
+      [
+       510.0,
+       623.0
+      ],
+      [
+       570.0,
+       633.0
+      ],
+      [
+       562.0,
+       681.0
+      ],
+      [
+       502.0,
+       671.0
+      ]
+     ]
+    },
+    {
+     "text": "40",
+     "confidence": 0.986,
+     "box": [
+      [
+       578.0,
+       624.0
+      ],
+      [
+       626.0,
+       624.0
+      ],
+      [
+       626.0,
+       664.0
+      ],
+      [
+       578.0,
+       664.0
+      ]
+     ]
+    }
+   ],
+   "parsed": {
+    "odometer": null,
+    "trip": null,
+    "unit": {
+     "value": "km",
+     "confidence": null,
+     "level": "default"
+    },
+    "_clipped": false
+   },
+   "candidates": [],
+   "pick": null,
+   "selected": false,
+   "frame": "0_input",
+   "rank": [
+    0,
+    1,
+    1,
+    0,
+    0.0,
+    0
+   ]
+  },
+  {
+   "angle": null,
+   "detections": [
+    {
+     "text": "70",
+     "confidence": 0.51,
+     "box": [
+      [
+       87.0,
+       385.0
+      ],
+      [
+       127.0,
+       397.0
+      ],
+      [
+       107.0,
+       463.0
+      ],
+      [
+       66.0,
+       451.0
+      ]
+     ]
+    },
+    {
+     "text": "09",
+     "confidence": 1.0,
+     "box": [
+      [
+       68.0,
+       443.0
+      ],
+      [
+       105.0,
+       453.0
+      ],
+      [
+       90.0,
+       512.0
+      ],
+      [
+       53.0,
+       502.0
+      ]
+     ]
+    },
+    {
+     "text": "SUZUKI",
+     "confidence": 0.706,
+     "box": [
+      [
+       206.0,
+       457.0
+      ],
+      [
+       236.0,
+       464.0
+      ],
+      [
+       209.0,
+       577.0
+      ],
+      [
+       179.0,
+       570.0
+      ]
+     ]
+    },
+    {
+     "text": "9:65E0",
+     "confidence": 0.886,
+     "box": [
+      [
+       336.0,
+       468.0
+      ],
+      [
+       380.0,
+       476.0
+      ],
+      [
+       355.0,
+       610.0
+      ],
+      [
+       311.0,
+       602.0
+      ]
+     ]
+    },
+    {
+     "text": "Kkmh",
+     "confidence": 0.71,
+     "box": [
+      [
+       167.0,
+       481.0
+      ],
+      [
+       192.0,
+       488.0
+      ],
+      [
+       177.0,
+       538.0
+      ],
+      [
+       152.0,
+       531.0
+      ]
+     ]
+    },
+    {
+     "text": "50",
+     "confidence": 0.97,
+     "box": [
+      [
+       46.0,
+       502.0
+      ],
+      [
+       94.0,
+       507.0
+      ],
+      [
+       87.0,
+       571.0
+      ],
+      [
+       39.0,
+       566.0
+      ]
+     ]
+    },
+    {
+     "text": "40",
+     "confidence": 0.795,
+     "box": [
+      [
+       55.0,
+       578.0
+      ],
+      [
+       95.0,
+       578.0
+      ],
+      [
+       95.0,
+       627.0
+      ],
+      [
+       55.0,
+       627.0
+      ]
+     ]
+    },
+    {
+     "text": "30",
+     "confidence": 0.953,
+     "box": [
+      [
+       88.0,
+       619.0
+      ],
+      [
+       141.0,
+       633.0
+      ],
+      [
+       123.0,
+       697.0
+      ],
+      [
+       70.0,
+       682.0
+      ]
+     ]
+    },
+    {
+     "text": "20",
+     "confidence": 0.997,
+     "box": [
+      [
+       139.0,
+       663.0
+      ],
+      [
+       179.0,
+       668.0
+      ],
+      [
+       171.0,
+       719.0
+      ],
+      [
+       132.0,
+       714.0
+      ]
+     ]
+    },
+    {
+     "text": "10",
+     "confidence": 0.98,
+     "box": [
+      [
+       188.0,
+       694.0
+      ],
+      [
+       225.0,
+       694.0
+      ],
+      [
+       225.0,
+       735.0
+      ],
+      [
+       188.0,
+       735.0
+      ]
+     ]
+    }
+   ],
+   "parsed": {
+    "odometer": null,
+    "trip": null,
+    "unit": {
+     "value": "km",
+     "confidence": null,
+     "level": "default"
+    },
+    "_clipped": false
+   },
+   "candidates": [],
+   "pick": null,
+   "selected": false,
+   "frame": "1_cw",
+   "rank": [
+    0,
+    0,
+    1,
+    0,
+    0.0,
+    0
+   ]
+  },
+  {
+   "angle": null,
+   "detections": [
+    {
+     "text": "20",
+     "confidence": 0.805,
+     "box": [
+      [
+       546.0,
+       239.0
+      ],
+      [
+       587.0,
+       245.0
+      ],
+      [
+       579.0,
+       297.0
+      ],
+      [
+       538.0,
+       291.0
+      ]
+     ]
+    },
+    {
+     "text": "30C",
+     "confidence": 0.545,
+     "box": [
+      [
+       593.0,
+       265.0
+      ],
+      [
+       643.0,
+       276.0
+      ],
+      [
+       630.0,
+       336.0
+      ],
+      [
+       580.0,
+       325.0
+      ]
+     ]
+    },
+    {
+     "text": "00",
+     "confidence": 0.576,
+     "box": [
+      [
+       627.0,
+       331.0
+      ],
+      [
+       667.0,
+       335.0
+      ],
+      [
+       662.0,
+       384.0
+      ],
+      [
+       622.0,
+       380.0
+      ]
+     ]
+    },
+    {
+     "text": "035916",
+     "confidence": 0.995,
+     "box": [
+      [
+       365.0,
+       347.0
+      ],
+      [
+       409.0,
+       357.0
+      ],
+      [
+       379.0,
+       493.0
+      ],
+      [
+       335.0,
+       483.0
+      ]
+     ]
+    },
+    {
+     "text": "SUZUKI",
+     "confidence": 0.999,
+     "box": [
+      [
+       507.0,
+       380.0
+      ],
+      [
+       540.0,
+       387.0
+      ],
+      [
+       514.0,
+       503.0
+      ],
+      [
+       481.0,
+       495.0
+      ]
+     ]
+    },
+    {
+     "text": "50",
+     "confidence": 0.603,
+     "box": [
+      [
+       635.0,
+       386.0
+      ],
+      [
+       683.0,
+       399.0
+      ],
+      [
+       667.0,
+       459.0
+      ],
+      [
+       619.0,
+       447.0
+      ]
+     ]
+    },
+    {
+     "text": "km/h",
+     "confidence": 1.0,
+     "box": [
+      [
+       541.0,
+       421.0
+      ],
+      [
+       566.0,
+       427.0
+      ],
+      [
+       553.0,
+       482.0
+      ],
+      [
+       528.0,
+       476.0
+      ]
+     ]
+    },
+    {
+     "text": "\u5408",
+     "confidence": 0.952,
+     "box": [
+      [
+       513.0,
+       684.0
+      ],
+      [
+       540.0,
+       687.0
+      ],
+      [
+       535.0,
+       726.0
+      ],
+      [
+       509.0,
+       723.0
+      ]
+     ]
+    }
+   ],
+   "wheel": [
+    {
+     "status": "ambiguous",
+     "hasDecimalWheel": false,
+     "decimalConfidence": 0.624,
+     "decimalScore": 0.324,
+     "features": {
+      "refHiFrac": 0.681,
+      "lastHiFrac": 0.999,
+      "hiJump": 0.318,
+      "polarityFlipped": false,
+      "bgJump": -4.1,
+      "p25Jump": 13.0,
+      "p50Jump": 4.5,
+      "p75Jump": -5.0,
+      "chromaDiffAB": 9.5,
+      "stepRatio": 1.3,
+      "dynamicRange": 55.0,
+      "laplacianVar": 28.5,
+      "isGrayscale": false,
+      "explicitCue": false,
+      "rawSize": [
+       45,
+       139
+      ]
+     },
+     "reason": "uncertain_final_wheel_differentiation"
+    }
+   ],
+   "parsed": {
+    "odometer": {
+     "value": 35916,
+     "confidence": 0.624,
+     "level": "low",
+     "ocrConfidence": 0.995,
+     "decimalPlacementConfidence": 0.624,
+     "decimalStatus": "ambiguous",
+     "requiresReview": true
+    },
+    "trip": null,
+    "unit": {
+     "value": "km",
+     "confidence": null,
+     "level": "default",
+     "requiresReview": true
+    },
+    "temperature": {
+     "value": "30\u00b0C",
+     "confidence": 0.545,
+     "level": "low",
+     "requiresReview": true
+    },
+    "_clipped": false
+   },
+   "candidates": [
+    {
+     "raw": "035916",
+     "value": 35916.0,
+     "digits": 6,
+     "is_decimal": false,
+     "has_unit": false,
+     "from_speedo_merge": false,
+     "suspected_clipped": false,
+     "suspected_overflow": false,
+     "suspected_noisy": false,
+     "box": [
+      [
+       365.0,
+       347.0
+      ],
+      [
+       409.0,
+       357.0
+      ],
+      [
+       379.0,
+       493.0
+      ],
+      [
+       335.0,
+       483.0
+      ]
+     ],
+     "start_frac": 0.0,
+     "decimal_status": "ambiguous",
+     "decimal_confidence": 0.624,
+     "decimal_reason": "uncertain_final_wheel_differentiation",
+     "requires_review": true,
+     "center": [
+      372.0,
+      420.0
+     ],
+     "confidence": 0.995,
+     "from_odo_box": false,
+     "from_trip_box": false,
+     "trip_sub": null,
+     "used": true
+    }
+   ],
+   "pick": {
+    "raw": "035916",
+    "value": 35916.0,
+    "digits": 6,
+    "is_decimal": false,
+    "has_unit": false,
+    "from_speedo_merge": false,
+    "suspected_clipped": false,
+    "suspected_overflow": false,
+    "suspected_noisy": false,
+    "box": [
+     [
+      365.0,
+      347.0
+     ],
+     [
+      409.0,
+      357.0
+     ],
+     [
+      379.0,
+      493.0
+     ],
+     [
+      335.0,
+      483.0
+     ]
+    ],
+    "start_frac": 0.0,
+    "decimal_status": "ambiguous",
+    "decimal_confidence": 0.624,
+    "decimal_reason": "uncertain_final_wheel_differentiation",
+    "requires_review": true,
+    "center": [
+     372.0,
+     420.0
+    ],
+    "confidence": 0.995,
+    "from_odo_box": false,
+    "from_trip_box": false,
+    "trip_sub": null,
+    "used": true
+   },
+   "selected": true,
+   "frame": "2_ccw",
+   "rank": [
+    1,
+    0,
+    1,
+    1,
+    0.624,
+    1
+   ]
+  },
+  {
+   "angle": null,
+   "detections": [
+    {
+     "text": "035916",
+     "confidence": 0.994,
+     "box": [
+      [
+       364.0,
+       350.0
+      ],
+      [
+       409.0,
+       359.0
+      ],
+      [
+       381.0,
+       492.0
+      ],
+      [
+       335.0,
+       482.0
+      ]
+     ]
+    },
+    {
+     "text": "SUZUKI",
+     "confidence": 0.996,
+     "box": [
+      [
+       507.0,
+       380.0
+      ],
+      [
+       541.0,
+       387.0
+      ],
+      [
+       515.0,
+       501.0
+      ],
+      [
+       481.0,
+       493.0
+      ]
+     ]
+    },
+    {
+     "text": "50 60 70",
+     "confidence": 0.943,
+     "box": [
+      [
+       630.0,
+       378.0
+      ],
+      [
+       690.0,
+       393.0
+      ],
+      [
+       643.0,
+       581.0
+      ],
+      [
+       583.0,
+       567.0
+      ]
+     ]
+    },
+    {
+     "text": "km/h",
+     "confidence": 0.999,
+     "box": [
+      [
+       540.0,
+       418.0
+      ],
+      [
+       568.0,
+       424.0
+      ],
+      [
+       556.0,
+       484.0
+      ],
+      [
+       528.0,
+       478.0
+      ]
+     ]
+    },
+    {
+     "text": "000",
+     "confidence": 0.794,
+     "box": [
+      [
+       391.0,
+       588.0
+      ],
+      [
+       488.0,
+       605.0
+      ],
+      [
+       479.0,
+       655.0
+      ],
+      [
+       382.0,
+       637.0
+      ]
+     ]
+    }
+   ],
+   "wheel": [
+    {
+     "status": "ambiguous",
+     "hasDecimalWheel": false,
+     "decimalConfidence": 0.611,
+     "decimalScore": 0.311,
+     "features": {
+      "refHiFrac": 0.718,
+      "lastHiFrac": 0.998,
+      "hiJump": 0.279,
+      "polarityFlipped": false,
+      "bgJump": -2.9,
+      "p25Jump": 13.0,
+      "p50Jump": 5.0,
+      "p75Jump": -4.0,
+      "chromaDiffAB": 10.2,
+      "stepRatio": 1.2,
+      "dynamicRange": 55.0,
+      "laplacianVar": 27.0,
+      "isGrayscale": false,
+      "explicitCue": false,
+      "rawSize": [
+       47,
+       136
+      ]
+     },
+     "reason": "uncertain_final_wheel_differentiation"
+    }
+   ],
+   "parsed": {
+    "odometer": {
+     "value": 35916,
+     "confidence": 0.611,
+     "level": "low",
+     "ocrConfidence": 0.994,
+     "decimalPlacementConfidence": 0.611,
+     "decimalStatus": "ambiguous",
+     "requiresReview": true
+    },
+    "trip": null,
+    "unit": {
+     "value": "km",
+     "confidence": null,
+     "level": "default"
+    },
+    "_clipped": false
+   },
+   "candidates": [
+    {
+     "raw": "035916",
+     "value": 35916.0,
+     "digits": 6,
+     "is_decimal": false,
+     "has_unit": false,
+     "from_speedo_merge": false,
+     "suspected_clipped": false,
+     "suspected_overflow": false,
+     "suspected_noisy": false,
+     "box": [
+      [
+       364.0,
+       350.0
+      ],
+      [
+       409.0,
+       359.0
+      ],
+      [
+       381.0,
+       492.0
+      ],
+      [
+       335.0,
+       482.0
+      ]
+     ],
+     "start_frac": 0.0,
+     "decimal_status": "ambiguous",
+     "decimal_confidence": 0.611,
+     "decimal_reason": "uncertain_final_wheel_differentiation",
+     "requires_review": true,
+     "center": [
+      372.25,
+      420.75
+     ],
+     "confidence": 0.994,
+     "from_odo_box": false,
+     "from_trip_box": false,
+     "trip_sub": null,
+     "used": true
+    }
+   ],
+   "pick": {
+    "raw": "035916",
+    "value": 35916.0,
+    "digits": 6,
+    "is_decimal": false,
+    "has_unit": false,
+    "from_speedo_merge": false,
+    "suspected_clipped": false,
+    "suspected_overflow": false,
+    "suspected_noisy": false,
+    "box": [
+     [
+      364.0,
+      350.0
+     ],
+     [
+      409.0,
+      359.0
+     ],
+     [
+      381.0,
+      492.0
+     ],
+     [
+      335.0,
+      482.0
+     ]
+    ],
+    "start_frac": 0.0,
+    "decimal_status": "ambiguous",
+    "decimal_confidence": 0.611,
+    "decimal_reason": "uncertain_final_wheel_differentiation",
+    "requires_review": true,
+    "center": [
+     372.25,
+     420.75
+    ],
+    "confidence": 0.994,
+    "from_odo_box": false,
+    "from_trip_box": false,
+    "trip_sub": null,
+    "used": true
+   },
+   "selected": false,
+   "frame": "3_adaptive",
+   "rank": [
+    1,
+    0,
+    1,
+    1,
+    0.611,
+    1
+   ]
+  },
+  {
+   "angle": 13.7,
+   "detections": [
+    {
+     "text": "10",
+     "confidence": 0.632,
+     "box": [
+      [
+       694.0,
+       176.0
+      ],
+      [
+       764.0,
+       176.0
+      ],
+      [
+       764.0,
+       250.0
+      ],
+      [
+       694.0,
+       250.0
+      ]
+     ]
+    },
+    {
+     "text": "0",
+     "confidence": 0.982,
+     "box": [
+      [
+       623.0,
+       203.0
+      ],
+      [
+       679.0,
+       194.0
+      ],
+      [
+       688.0,
+       254.0
+      ],
+      [
+       632.0,
+       263.0
+      ]
+     ]
+    },
+    {
+     "text": "035916",
+     "confidence": 0.997,
+     "box": [
+      [
+       521.0,
+       451.0
+      ],
+      [
+       599.0,
+       449.0
+      ],
+      [
+       606.0,
+       685.0
+      ],
+      [
+       528.0,
+       687.0
+      ]
+     ]
+    },
+    {
+     "text": "SUZUKI",
+     "confidence": 0.999,
+     "box": [
+      [
+       777.0,
+       445.0
+      ],
+      [
+       837.0,
+       444.0
+      ],
+      [
+       842.0,
+       648.0
+      ],
+      [
+       782.0,
+       650.0
+      ]
+     ]
+    },
+    {
+     "text": "km/h",
+     "confidence": 0.998,
+     "box": [
+      [
+       849.0,
+       495.0
+      ],
+      [
+       897.0,
+       494.0
+      ],
+      [
+       899.0,
+       603.0
+      ],
+      [
+       852.0,
+       604.0
+      ]
+     ]
+    },
+    {
+     "text": "0",
+     "confidence": 0.605,
+     "box": [
+      [
+       868.0,
+       830.0
+      ],
+      [
+       920.0,
+       830.0
+      ],
+      [
+       920.0,
+       880.0
+      ],
+      [
+       868.0,
+       880.0
+      ]
+     ]
+    },
+    {
+     "text": "0O0",
+     "confidence": 0.689,
+     "box": [
+      [
+       662.0,
+       856.0
+      ],
+      [
+       832.0,
+       838.0
+      ],
+      [
+       841.0,
+       918.0
+      ],
+      [
+       670.0,
+       936.0
+      ]
+     ]
+    }
+   ],
+   "parsed": {
+    "odometer": {
+     "value": 35916,
+     "confidence": 0.5,
+     "level": "low",
+     "ocrConfidence": 0.997,
+     "decimalPlacementConfidence": 0.5,
+     "decimalStatus": "ambiguous",
+     "requiresReview": true
+    },
+    "trip": null,
+    "unit": {
+     "value": "km",
+     "confidence": null,
+     "level": "default"
+    },
+    "_clipped": false
+   },
+   "candidates": [
+    {
+     "raw": "035916",
+     "value": 35916.0,
+     "digits": 6,
+     "is_decimal": false,
+     "has_unit": false,
+     "from_speedo_merge": false,
+     "suspected_clipped": false,
+     "suspected_overflow": false,
+     "suspected_noisy": false,
+     "box": [
+      [
+       521.0,
+       451.0
+      ],
+      [
+       599.0,
+       449.0
+      ],
+      [
+       606.0,
+       685.0
+      ],
+      [
+       528.0,
+       687.0
+      ]
+     ],
+     "start_frac": 0.0,
+     "decimal_status": "ambiguous",
+     "decimal_confidence": 0.5,
+     "decimal_reason": "no_image_for_mechanical_wheel_verification",
+     "requires_review": true,
+     "center": [
+      563.5,
+      568.0
+     ],
+     "confidence": 0.997,
+     "from_odo_box": false,
+     "from_trip_box": false,
+     "trip_sub": null,
+     "used": true
+    }
+   ],
+   "pick": {
+    "raw": "035916",
+    "value": 35916.0,
+    "digits": 6,
+    "is_decimal": false,
+    "has_unit": false,
+    "from_speedo_merge": false,
+    "suspected_clipped": false,
+    "suspected_overflow": false,
+    "suspected_noisy": false,
+    "box": [
+     [
+      521.0,
+      451.0
+     ],
+     [
+      599.0,
+      449.0
+     ],
+     [
+      606.0,
+      685.0
+     ],
+     [
+      528.0,
+      687.0
+     ]
+    ],
+    "start_frac": 0.0,
+    "decimal_status": "ambiguous",
+    "decimal_confidence": 0.5,
+    "decimal_reason": "no_image_for_mechanical_wheel_verification",
+    "requires_review": true,
+    "center": [
+     563.5,
+     568.0
+    ],
+    "confidence": 0.997,
+    "from_odo_box": false,
+    "from_trip_box": false,
+    "trip_sub": null,
+    "used": true
+   },
+   "selected": false,
+   "frame": "4_deskew13.7",
+   "angleRank": [
+    1,
+    0,
+    0.5
+   ],
+   "angleParse": {
+    "odometer": {
+     "value": 35916,
+     "confidence": 0.5,
+     "level": "low",
+     "ocrConfidence": 0.997,
+     "decimalPlacementConfidence": 0.5,
+     "decimalStatus": "ambiguous",
+     "requiresReview": true
+    },
+    "trip": null,
+    "unit": {
+     "value": "km",
+     "confidence": null,
+     "level": "default"
+    },
+    "_clipped": false
+   }
+  },
+  {
+   "angle": 0.0,
+   "detections": [
+    {
+     "text": "10",
+     "confidence": 0.574,
+     "box": [
+      [
+       678.0,
+       132.0
+      ],
+      [
+       747.0,
+       144.0
+      ],
+      [
+       735.0,
+       217.0
+      ],
+      [
+       666.0,
+       206.0
+      ]
+     ]
+    },
+    {
+     "text": "0",
+     "confidence": 0.972,
+     "box": [
+      [
+       609.0,
+       156.0
+      ],
+      [
+       656.0,
+       164.0
+      ],
+      [
+       649.0,
+       202.0
+      ],
+      [
+       603.0,
+       194.0
+      ]
+     ]
+    },
+    {
+     "text": "20",
+     "confidence": 0.713,
+     "box": [
+      [
+       769.0,
+       166.0
+      ],
+      [
+       837.0,
+       175.0
+      ],
+      [
+       826.0,
+       265.0
+      ],
+      [
+       758.0,
+       257.0
+      ]
+     ]
+    },
+    {
+     "text": "035916",
+     "confidence": 0.996,
+     "box": [
+      [
+       447.0,
+       357.0
+      ],
+      [
+       526.0,
+       374.0
+      ],
+      [
+       477.0,
+       608.0
+      ],
+      [
+       398.0,
+       591.0
+      ]
+     ]
+    },
+    {
+     "text": "SUZUKI",
+     "confidence": 0.999,
+     "box": [
+      [
+       700.0,
+       412.0
+      ],
+      [
+       760.0,
+       426.0
+      ],
+      [
+       715.0,
+       628.0
+      ],
+      [
+       655.0,
+       615.0
+      ]
+     ]
+    },
+    {
+     "text": "7",
+     "confidence": 0.562,
+     "box": [
+      [
+       408.0,
+       475.0
+      ],
+      [
+       428.0,
+       475.0
+      ],
+      [
+       428.0,
+       500.0
+      ],
+      [
+       408.0,
+       500.0
+      ]
+     ]
+    },
+    {
+     "text": "km/h",
+     "confidence": 0.999,
+     "box": [
+      [
+       755.0,
+       479.0
+      ],
+      [
+       806.0,
+       490.0
+      ],
+      [
+       783.0,
+       598.0
+      ],
+      [
+       732.0,
+       587.0
+      ]
+     ]
+    },
+    {
+     "text": "0O0",
+     "confidence": 0.627,
+     "box": [
+      [
+       492.0,
+       783.0
+      ],
+      [
+       661.0,
+       811.0
+      ],
+      [
+       648.0,
+       890.0
+      ],
+      [
+       479.0,
+       862.0
+      ]
+     ]
+    }
+   ],
+   "parsed": {
+    "odometer": {
+     "value": 35916,
+     "confidence": 0.5,
+     "level": "low",
+     "ocrConfidence": 0.996,
+     "decimalPlacementConfidence": 0.5,
+     "decimalStatus": "ambiguous",
+     "requiresReview": true
+    },
+    "trip": null,
+    "unit": {
+     "value": "km",
+     "confidence": null,
+     "level": "default"
+    },
+    "_clipped": false
+   },
+   "candidates": [
+    {
+     "raw": "035916",
+     "value": 35916.0,
+     "digits": 6,
+     "is_decimal": false,
+     "has_unit": false,
+     "from_speedo_merge": false,
+     "suspected_clipped": false,
+     "suspected_overflow": false,
+     "suspected_noisy": false,
+     "box": [
+      [
+       447.0,
+       357.0
+      ],
+      [
+       526.0,
+       374.0
+      ],
+      [
+       477.0,
+       608.0
+      ],
+      [
+       398.0,
+       591.0
+      ]
+     ],
+     "start_frac": 0.0,
+     "decimal_status": "ambiguous",
+     "decimal_confidence": 0.5,
+     "decimal_reason": "no_image_for_mechanical_wheel_verification",
+     "requires_review": true,
+     "center": [
+      462.0,
+      482.5
+     ],
+     "confidence": 0.996,
+     "from_odo_box": false,
+     "from_trip_box": false,
+     "trip_sub": null,
+     "used": true
+    }
+   ],
+   "pick": {
+    "raw": "035916",
+    "value": 35916.0,
+    "digits": 6,
+    "is_decimal": false,
+    "has_unit": false,
+    "from_speedo_merge": false,
+    "suspected_clipped": false,
+    "suspected_overflow": false,
+    "suspected_noisy": false,
+    "box": [
+     [
+      447.0,
+      357.0
+     ],
+     [
+      526.0,
+      374.0
+     ],
+     [
+      477.0,
+      608.0
+     ],
+     [
+      398.0,
+      591.0
+     ]
+    ],
+    "start_frac": 0.0,
+    "decimal_status": "ambiguous",
+    "decimal_confidence": 0.5,
+    "decimal_reason": "no_image_for_mechanical_wheel_verification",
+    "requires_review": true,
+    "center": [
+     462.0,
+     482.5
+    ],
+    "confidence": 0.996,
+    "from_odo_box": false,
+    "from_trip_box": false,
+    "trip_sub": null,
+    "used": true
+   },
+   "selected": false,
+   "frame": "5_deskew0.0",
+   "angleRank": [
+    1,
+    0,
+    0.5
+   ],
+   "angleParse": {
+    "odometer": {
+     "value": 35916,
+     "confidence": 0.5,
+     "level": "low",
+     "ocrConfidence": 0.996,
+     "decimalPlacementConfidence": 0.5,
+     "decimalStatus": "ambiguous",
+     "requiresReview": true
+    },
+    "trip": null,
+    "unit": {
+     "value": "km",
+     "confidence": null,
+     "level": "default"
+    },
+    "_clipped": false
+   }
+  },
+  {
+   "angle": -25.0,
+   "detections": [
+    {
+     "text": "0",
+     "confidence": 0.974,
+     "box": [
+      [
+       990.0,
+       397.0
+      ],
+      [
+       1025.0,
+       431.0
+      ],
+      [
+       995.0,
+       461.0
+      ],
+      [
+       960.0,
+       427.0
+      ]
+     ]
+    },
+    {
+     "text": "2",
+     "confidence": 0.518,
+     "box": [
+      [
+       1122.0,
+       474.0
+      ],
+      [
+       1181.0,
+       515.0
+      ],
+      [
+       1130.0,
+       585.0
+      ],
+      [
+       1071.0,
+       544.0
+      ]
+     ]
+    },
+    {
+     "text": "9165E0",
+     "confidence": 0.92,
+     "box": [
+      [
+       607.0,
+       704.0
+      ],
+      [
+       749.0,
+       512.0
+      ],
+      [
+       815.0,
+       560.0
+      ],
+      [
+       674.0,
+       752.0
+      ]
+     ]
+    },
+    {
+     "text": "SUZUKI",
+     "confidence": 0.805,
+     "box": [
+      [
+       832.0,
+       832.0
+      ],
+      [
+       956.0,
+       673.0
+      ],
+      [
+       1002.0,
+       708.0
+      ],
+      [
+       878.0,
+       867.0
+      ]
+     ]
+    },
+    {
+     "text": "kmkh",
+     "confidence": 0.681,
+     "box": [
+      [
+       912.0,
+       843.0
+      ],
+      [
+       979.0,
+       755.0
+      ],
+      [
+       1018.0,
+       784.0
+      ],
+      [
+       952.0,
+       872.0
+      ]
+     ]
+    },
+    {
+     "text": "000",
+     "confidence": 0.705,
+     "box": [
+      [
+       611.0,
+       916.0
+      ],
+      [
+       755.0,
+       1014.0
+      ],
+      [
+       707.0,
+       1082.0
+      ],
+      [
+       563.0,
+       984.0
+      ]
+     ]
+    },
+    {
+     "text": "2",
+     "confidence": 0.511,
+     "box": [
+      [
+       722.0,
+       1189.0
+      ],
+      [
+       754.0,
+       1189.0
+      ],
+      [
+       754.0,
+       1222.0
+      ],
+      [
+       722.0,
+       1222.0
+      ]
+     ]
+    }
+   ],
+   "parsed": {
+    "odometer": null,
+    "trip": null,
+    "unit": {
+     "value": "km",
+     "confidence": null,
+     "level": "default"
+    },
+    "_clipped": false
+   },
+   "candidates": [],
+   "pick": null,
+   "selected": false,
+   "frame": "6_deskew-25.0",
+   "angleRank": [
+    0,
+    0,
+    0
+   ],
+   "angleParse": {
+    "odometer": null,
+    "trip": null,
+    "unit": {
+     "value": "km",
+     "confidence": null,
+     "level": "default"
+    },
+    "_clipped": false
+   }
+  },
+  {
+   "angle": 25.0,
+   "detections": [
+    {
+     "text": "20",
+     "confidence": 0.759,
+     "box": [
+      [
+       751.0,
+       184.0
+      ],
+      [
+       856.0,
+       184.0
+      ],
+      [
+       856.0,
+       278.0
+      ],
+      [
+       751.0,
+       278.0
+      ]
+     ]
+    },
+    {
+     "text": "00",
+     "confidence": 0.754,
+     "box": [
+      [
+       593.0,
+       226.0
+      ],
+      [
+       745.0,
+       176.0
+      ],
+      [
+       775.0,
+       263.0
+      ],
+      [
+       623.0,
+       313.0
+      ]
+     ]
+    },
+    {
+     "text": "SUZUKI",
+     "confidence": 0.999,
+     "box": [
+      [
+       807.0,
+       451.0
+      ],
+      [
+       866.0,
+       439.0
+      ],
+      [
+       911.0,
+       639.0
+      ],
+      [
+       852.0,
+       652.0
+      ]
+     ]
+    },
+    {
+     "text": "km/h",
+     "confidence": 0.999,
+     "box": [
+      [
+       887.0,
+       491.0
+      ],
+      [
+       935.0,
+       479.0
+      ],
+      [
+       960.0,
+       582.0
+      ],
+      [
+       913.0,
+       593.0
+      ]
+     ]
+    },
+    {
+     "text": "0359",
+     "confidence": 0.999,
+     "box": [
+      [
+       555.0,
+       509.0
+      ],
+      [
+       640.0,
+       490.0
+      ],
+      [
+       680.0,
+       663.0
+      ],
+      [
+       595.0,
+       682.0
+      ]
+     ]
+    },
+    {
+     "text": "00",
+     "confidence": 0.635,
+     "box": [
+      [
+       770.0,
+       878.0
+      ],
+      [
+       1032.0,
+       781.0
+      ],
+      [
+       1064.0,
+       864.0
+      ],
+      [
+       801.0,
+       962.0
+      ]
+     ]
+    }
+   ],
+   "parsed": {
+    "odometer": {
+     "value": 359,
+     "confidence": 0.999,
+     "level": "high",
+     "ocrConfidence": 0.999
+    },
+    "trip": null,
+    "unit": {
+     "value": "km",
+     "confidence": null,
+     "level": "default"
+    },
+    "_clipped": false
+   },
+   "candidates": [
+    {
+     "raw": "0359",
+     "value": 359.0,
+     "digits": 4,
+     "is_decimal": false,
+     "has_unit": false,
+     "from_speedo_merge": false,
+     "suspected_clipped": false,
+     "suspected_overflow": false,
+     "suspected_noisy": false,
+     "box": [
+      [
+       555.0,
+       509.0
+      ],
+      [
+       640.0,
+       490.0
+      ],
+      [
+       680.0,
+       663.0
+      ],
+      [
+       595.0,
+       682.0
+      ]
+     ],
+     "start_frac": 0.0,
+     "decimal_status": null,
+     "decimal_confidence": null,
+     "decimal_reason": null,
+     "requires_review": false,
+     "center": [
+      617.5,
+      586.0
+     ],
+     "confidence": 0.999,
+     "from_odo_box": false,
+     "from_trip_box": false,
+     "trip_sub": null,
+     "used": true
+    }
+   ],
+   "pick": {
+    "raw": "0359",
+    "value": 359.0,
+    "digits": 4,
+    "is_decimal": false,
+    "has_unit": false,
+    "from_speedo_merge": false,
+    "suspected_clipped": false,
+    "suspected_overflow": false,
+    "suspected_noisy": false,
+    "box": [
+     [
+      555.0,
+      509.0
+     ],
+     [
+      640.0,
+      490.0
+     ],
+     [
+      680.0,
+      663.0
+     ],
+     [
+      595.0,
+      682.0
+     ]
+    ],
+    "start_frac": 0.0,
+    "decimal_status": null,
+    "decimal_confidence": null,
+    "decimal_reason": null,
+    "requires_review": false,
+    "center": [
+     617.5,
+     586.0
+    ],
+    "confidence": 0.999,
+    "from_odo_box": false,
+    "from_trip_box": false,
+    "trip_sub": null,
+    "used": true
+   },
+   "selected": false,
+   "frame": "7_deskew25.0",
+   "angleRank": [
+    1,
+    0,
+    0.999
+   ],
+   "angleParse": {
+    "odometer": {
+     "value": 359,
+     "confidence": 0.999,
+     "level": "high",
+     "ocrConfidence": 0.999
+    },
+    "trip": null,
+    "unit": {
+     "value": "km",
+     "confidence": null,
+     "level": "default"
+    },
+    "_clipped": false
+   },
+   "angleWinner": true,
+   "rank": [
+    1,
+    0,
+    1,
+    0,
+    0.999,
+    1
+   ]
+  },
+  {
+   "angle": -12.0,
+   "detections": [
+    {
+     "text": "1",
+     "confidence": 0.592,
+     "box": [
+      [
+       876.0,
+       267.0
+      ],
+      [
+       959.0,
+       300.0
+      ],
+      [
+       928.0,
+       376.0
+      ],
+      [
+       846.0,
+       343.0
+      ]
+     ]
+    },
+    {
+     "text": "2",
+     "confidence": 0.818,
+     "box": [
+      [
+       951.0,
+       306.0
+      ],
+      [
+       1038.0,
+       363.0
+      ],
+      [
+       990.0,
+       437.0
+      ],
+      [
+       903.0,
+       380.0
+      ]
+     ]
+    },
+    {
+     "text": "n",
+     "confidence": 0.542,
+     "box": [
+      [
+       542.0,
+       545.0
+      ],
+      [
+       569.0,
+       554.0
+      ],
+      [
+       560.0,
+       580.0
+      ],
+      [
+       533.0,
+       571.0
+      ]
+     ]
+    },
+    {
+     "text": "km/h",
+     "confidence": 0.999,
+     "box": [
+      [
+       882.0,
+       627.0
+      ],
+      [
+       928.0,
+       648.0
+      ],
+      [
+       883.0,
+       748.0
+      ],
+      [
+       836.0,
+       727.0
+      ]
+     ]
+    },
+    {
+     "text": "9:65E0",
+     "confidence": 0.886,
+     "box": [
+      [
+       511.0,
+       662.0
+      ],
+      [
+       605.0,
+       442.0
+      ],
+      [
+       679.0,
+       473.0
+      ],
+      [
+       584.0,
+       693.0
+      ]
+     ]
+    },
+    {
+     "text": "SUZUKI",
+     "confidence": 0.823,
+     "box": [
+      [
+       755.0,
+       736.0
+      ],
+      [
+       844.0,
+       550.0
+      ],
+      [
+       899.0,
+       577.0
+      ],
+      [
+       810.0,
+       762.0
+      ]
+     ]
+    },
+    {
+     "text": "0O0",
+     "confidence": 0.639,
+     "box": [
+      [
+       562.0,
+       868.0
+      ],
+      [
+       721.0,
+       931.0
+      ],
+      [
+       692.0,
+       1006.0
+      ],
+      [
+       533.0,
+       943.0
+      ]
+     ]
+    }
+   ],
+   "parsed": {
+    "odometer": null,
+    "trip": null,
+    "unit": {
+     "value": "km",
+     "confidence": null,
+     "level": "default"
+    },
+    "_clipped": false
+   },
+   "candidates": [],
+   "pick": null,
+   "selected": false,
+   "frame": "8_deskew-12.0",
+   "angleRank": [
+    0,
+    0,
+    0
+   ],
+   "angleParse": {
+    "odometer": null,
+    "trip": null,
+    "unit": {
+     "value": "km",
+     "confidence": null,
+     "level": "default"
+    },
+    "_clipped": false
+   }
+  }
+ ],
+ "error": null,
+ "result": {
+  "extractedData": {
+   "odometer": null,
+   "trip": null,
+   "unit": {
+    "value": "km",
+    "confidence": null,
+    "level": "default",
+    "requiresReview": true
+   },
+   "temperature": {
+    "value": "30\u00b0C",
+    "confidence": 0.545,
+    "level": "low",
+    "requiresReview": true
+   }
+  },
+  "status": "redo",
+  "redoRequired": true,
+  "message": "Odometer decimal wheel placement is uncertain. Please retake a clearer, upright photo of the odometer.",
+  "image": "ODO V 33.jpg",
+  "candidateParameters": [
+   {
+    "value": 35916,
+    "confidence": 0.624,
+    "level": "low",
+    "ocrConfidence": 0.995,
+    "decimalPlacementConfidence": 0.624,
+    "decimalStatus": "ambiguous",
+    "requiresReview": true,
+    "field": "odometer"
+   }
+  ],
+  "docType": "odometer",
+  "lighting": "day",
+  "passUsed": "rotated_90_ccw",
+  "processingTimeSec": 4.284,
+  "allDetectedData": [
+   {
+    "text": "20",
+    "confidence": 0.805,
+    "level": "medium"
+   },
+   {
+    "text": "30C",
+    "confidence": 0.545,
+    "level": "low"
+   },
+   {
+    "text": "00",
+    "confidence": 0.576,
+    "level": "low"
+   },
+   {
+    "text": "035916",
+    "confidence": 0.995,
+    "level": "high"
+   },
+   {
+    "text": "SUZUKI",
+    "confidence": 0.999,
+    "level": "high"
+   },
+   {
+    "text": "50",
+    "confidence": 0.603,
+    "level": "low"
+   },
+   {
+    "text": "km/h",
+    "confidence": 1.0,
+    "level": "high"
+   },
+   {
+    "text": "\u5408",
+    "confidence": 0.952,
+    "level": "high"
+   }
+  ]
+ },
+ "aligned": true
+}

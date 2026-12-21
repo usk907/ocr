@@ -1,0 +1,6 @@
+od68.jpg  P3  Orientation and recognition
+Inverted tilted display. Deskew order inconsistent with visual prefix.
+Selected 5_deskew-25.0   Candidate 68561   Returned 68561
+Odometer extracted with medium confidence. Please verify the reading or retake the photo.
+main.py 182-235 run_best_pass
+Only original and quarter turns are directly tested. Try 180 degrees and local row rectification when anchors disagree.

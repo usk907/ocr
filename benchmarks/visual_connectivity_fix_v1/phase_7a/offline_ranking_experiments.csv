@@ -1,0 +1,7 @@
+method,exact_accuracy,correct_recovered,previously_correct_broken,incorrect_high_confidence,acceptance_precision,acceptance_coverage,status,reason
+legacy,,,,,,,not estimable,No structured saved candidate-level evidence; using labels to invent rankings would be invalid
+localization completeness,,,,,,,not estimable,No structured saved candidate-level evidence; using labels to invent rankings would be invalid
+independent digit count,,,,,,,not estimable,No structured saved candidate-level evidence; using labels to invent rankings would be invalid
+visual digit agreement,,,,,,,not estimable,No structured saved candidate-level evidence; using labels to invent rankings would be invalid
+decimal evidence,,,,,,,not estimable,No structured saved candidate-level evidence; using labels to invent rankings would be invalid
+combined visual evidence,,,,,,,not estimable,No structured saved candidate-level evidence; using labels to invent rankings would be invalid

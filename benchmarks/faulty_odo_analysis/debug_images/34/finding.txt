@@ -1,0 +1,6 @@
+od89.jpg  OK  Exact value
+Exact adaptive reading with medium confidence.
+Selected 3_adaptive   Candidate 38591.3   Returned 38591.3
+Odometer extracted with medium confidence. Please verify the reading or retake the photo.
+main.py 286-365 _build_extraction_status
+Retain review flags and regression-test these examples.

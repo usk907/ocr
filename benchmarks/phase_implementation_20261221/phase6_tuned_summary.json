@@ -1,0 +1,30 @@
+{
+  "/analyze": {
+    "images": 46,
+    "http_errors": 0,
+    "verified_images": 14,
+    "verified_exact": 0,
+    "verified_wrong_auto": 0,
+    "automatic_accepts": 3,
+    "blank": 12,
+    "mean_seconds": 3.846,
+    "p50_seconds": 3.795,
+    "p95_seconds": 5.544,
+    "p99_seconds": 6.608
+  },
+  "/v2/analyze": {
+    "images": 2,
+    "http_errors": 0,
+    "verified_images": 2,
+    "verified_exact": 0,
+    "verified_wrong_auto": 0,
+    "automatic_accepts": 0,
+    "blank": 0,
+    "mean_seconds": 13.711,
+    "p50_seconds": 13.711,
+    "p95_seconds": 17.585,
+    "p99_seconds": 17.585
+  },
+  "process_working_set_mib": 263.36,
+  "process_peak_working_set_mib": 928.64
+}

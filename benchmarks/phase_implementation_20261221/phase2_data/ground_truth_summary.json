@@ -1,0 +1,16 @@
+{
+  "images": 878,
+  "unique_hashes": 877,
+  "reading_status_unique": {
+    "verified_numeric": 14,
+    "unlabeled": 863
+  },
+  "verified_raw_digits_unique": 0,
+  "approved_geometry_unique": 43,
+  "groups": 876,
+  "fixed20_images": 20,
+  "previously_benchmarked_groups": 85,
+  "holdout_note": "Draft grouping requires human vehicle/session review and a prospectively labeled independent test.",
+  "seconds": 1.034,
+  "verified_image_hashes": true
+}

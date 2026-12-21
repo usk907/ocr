@@ -1,0 +1,6 @@
+image,display_family_assessment,visual_classification,reference_label_evaluation_only,independent_support
+od51.jpg,mechanical,uncertain,null
+od70.jpg,mechanical,tenths_candidate/uncertain,55261.8
+ODO V 37.jpg,mechanical,whole_candidate/uncertain,114187
+ODO V 47.jpg,mechanical,uncertain,58505.1
+od37.jpg,mechanical,uncertain,41291.3

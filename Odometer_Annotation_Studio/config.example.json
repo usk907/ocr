@@ -1,0 +1,9 @@
+{
+  "host": "127.0.0.1",
+  "port": 8790,
+  "data_directory": "./data",
+  "dataset_directory": "CHOOSE_THE_EXTRACTED_ORIGINAL_IMAGE_DIRECTORY",
+  "benchmark_manifest": "../OdoOCR_Hybrid_Colab/manifests/custom_test_20.json",
+  "detector_model_path": "SUPPLY_LOCAL_BEST_PT_OR_SUPPORTED_ONNX",
+  "device": "cpu"
+}

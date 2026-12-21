@@ -1,0 +1,9 @@
+# Manual installation only. No script/notebook installs dependencies.
+rapidocr==3.10.1
+onnxruntime==1.32.0
+opencv-python==5.1.0.95
+numpy==2.5.5
+Pillow
+# Optional YOLO adapter: ultralytics supporting your locally trained YOLO26 export.
+# Explicitly select a compatible version yourself; no network lookup was performed.
+# OpenOCR ONNX adapter does not require installing the OpenOCR training repository.

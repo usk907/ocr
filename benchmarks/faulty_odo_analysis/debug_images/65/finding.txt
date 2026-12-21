@@ -1,0 +1,6 @@
+ODO VIK 012.jpg  OK  Exact value
+Deskew recovered faint LCD with medium confidence.
+Selected 4_deskew-36.5   Candidate 24940   Returned 24940
+Odometer extracted with medium confidence. Please verify the reading or retake the photo.
+main.py 286-365 _build_extraction_status
+Retain review flags and regression-test these examples.

@@ -1,0 +1,6 @@
+ODO V 15.jpg  P1  Fragmented numeric token
+Adaptive punctuated drums as 1.25.7.1km. Trip alone produced success.
+Selected 3_adaptive   Candidate None   Returned None
+Dashboard data extracted successfully.
+parsers/odometer.py 180-199 parse_odometer and main.py 286-322 _build_extraction_status
+Repeated punctuation splits the distance and a trip can satisfy success. Re-read the same row and require an odometer for odometer acceptance.

@@ -1,0 +1,30 @@
+{
+  "description": "Conservative visual correlation groups. IDs indicate a split-leakage grouping, not verified vehicle ownership unless stated.",
+  "groups": {
+    "corr_same_vehicle_001": {
+      "kind": "same_vehicle_visual_match",
+      "files": [
+        "odo_0309.jpg",
+        "odo_0706.jpg"
+      ],
+      "confidence": "high",
+      "basis": "near-identical dashboard, bezel, and surroundings in original photos"
+    },
+    "corr_visual_similarity_001": {
+      "kind": "similar_dashboard_style_vehicle_unconfirmed",
+      "files": [
+        "odo_0108.jpg",
+        "odo_0505.jpg"
+      ],
+      "confidence": "medium",
+      "basis": "perceptual-hash candidate pair; grouped conservatively to prevent visual leakage"
+    }
+  },
+  "exact_duplicate_groups": [
+    [
+      "od12 - Copy.jpg",
+      "od12.jpg"
+    ]
+  ],
+  "method_note": "Visual similarity is a proxy; vehicle/session metadata is unavailable. Group candidates are conservatively held in one split."
+}

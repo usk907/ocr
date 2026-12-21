@@ -1,0 +1,10 @@
+{
+  "tests_exit_code": 0,
+  "test_summary": "test_coordinate_roundtrip (test_package.PackageTests.test_coordinate_roundtrip) ... ok\ntest_duplicate_and_missing_manifest_rejected (test_package.PackageTests.test_duplicate_and_missing_manifest_rejected) ... ok\ntest_geometry_restores_opencv_on_error (test_package.PackageTests.test_geometry_restores_opencv_on_error) ... ok\ntest_missing_artifact_fails_without_download (test_package.PackageTests.test_missing_artifact_fails_without_download) ... ok\ntest_network_blocked (test_package.PackageTests.test_network_blocked) ... ok\ntest_openocr_error_falls_back (test_package.PackageTests.test_openocr_error_falls_back) ... ok\ntest_ordered_manifest_identity_and_missing_images (test_package.PackageTests.test_ordered_manifest_identity_and_missing_images) ... ok\ntest_same_image_all_modes_both_policies (test_package.PackageTests.test_same_image_all_modes_both_policies) ... ok\ntest_vendored_sources_match (test_package.PackageTests.test_vendored_sources_match) ... ok\ntest_wrong_subset_fails_before_model_init (test_package.PackageTests.test_wrong_subset_fails_before_model_init) ... ok\n\n----------------------------------------------------------------------\nRan 10 tests in 0.427s\n\nOK\n",
+  "python_files_parsed": 41,
+  "notebook_code_cells_parsed": 7,
+  "production_source_changed": [],
+  "real_model_inference": "Not run; trained artifacts/manifest not supplied",
+  "manifest20": "Not supplied; required from original Colab samples, no substitute generated",
+  "automatic_installs_downloads_uploads_training": "None"
+}

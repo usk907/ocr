@@ -1,0 +1,28 @@
+[
+  {
+    "path": "experiments/OdoOCR",
+    "status": {
+      "exit_code": 0,
+      "output": "",
+      "error": ""
+    },
+    "history": {
+      "exit_code": 0,
+      "output": "e515db6 Resolve gitignore conflict and merge remote changes\n110c825 Merge local OdoOCR training package with GitHub repository\n92cd2ba Publish isolated OdoOCR Colab training package\n15bb517 Document authorized private repository workflow\n31dfbe1 Add isolated OdoOCR training package",
+      "error": ""
+    }
+  },
+  {
+    "path": "training/external_datasets/Odometer_Detection",
+    "status": {
+      "exit_code": 0,
+      "output": "",
+      "error": ""
+    },
+    "history": {
+      "exit_code": 0,
+      "output": "1ba3e0c Create LICENSE\n83acd02 Update README.md\n989184f add files\nf6ca487 Update README.md\n576e289 Initial commit",
+      "error": ""
+    }
+  }
+]

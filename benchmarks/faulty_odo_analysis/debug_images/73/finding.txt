@@ -1,0 +1,6 @@
+odo vik 033.jpg  P0  Pass selection
+Exact input penalized by wheel ambiguity. Short deskew string won.
+Selected 4_deskew-2.1   Candidate 1047   Returned 1047
+Odometer data extracted successfully.
+main.py 143-166 _pass_rank and run_best_pass 182-262
+Orientation and confidence can outweigh repeated full readings. Compare same-region coverage and agreement before accepting a shorter or conflicting string.

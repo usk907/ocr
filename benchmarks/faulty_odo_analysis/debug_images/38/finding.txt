@@ -1,0 +1,6 @@
+od97.jpg  P3  Clock or trip interference
+Trip 915.9 lost decimal. Lower row obscured. Redo.
+Selected 0_input   Candidate 9159   Returned None
+Odometer reading confidence is too low. Please retake the photo clearly with better lighting and no glare.
+parsers/odometer.py 298-308 and 349-366 parse_odometer
+Nearest-label and digit-length rules admit time fragments. Associate TOTAL and ODO by row, retain separators and distinguish trip-only screens.

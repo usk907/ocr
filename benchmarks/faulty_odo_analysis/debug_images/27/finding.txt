@@ -1,0 +1,6 @@
+od70.jpg  P0  Scale attached to drums
+Adjacent printed 2 prepended to five whole drums. Tenths omitted.
+Selected 3_adaptive   Candidate 255261   Returned 255261
+Odometer data extracted successfully.
+parsers/odometer.py 96-108 _strip_leading_speedo_tick
+Prefix cleanup misses single scale digits. Re-read the rectangular drum window separately.

@@ -1,0 +1,3 @@
+# API execution flow
+
+`POST /analyze`: API key dependency → multipart/JSON URL/file resolution → bytes decode and resize (max width 960) → lighting mean classifier → RapidOCR passes → `read_dashboard` orientation trials → `parse_odometer` candidate/trip/decimal wheel extraction → rank → adaptive enhancement/deskew when weak → region recovery and validation → optional cropped fallback → optional visual shadow (env=1, only selected `family=full`, orientation 0) → extraction status policy → response dict with candidates, detections and timing. URL fetch caps at 20 MiB. Exceptions: decode maps ValueError to HTTP 400; OCR/recognition errors are not broadly caught; visual exceptions are swallowed.

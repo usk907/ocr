@@ -1,0 +1,6 @@
+ODO V 44.jpg  P1  Insufficient distance evidence
+No qualifying distance across passes despite visible LCD.
+Selected 2_ccw   Candidate None   Returned None
+Unable to read the odometer clearly. Please retake the photo with the display clearly visible and avoid glare or blur.
+main.py 59-76 decode_and_resize and 92-99 enhance_adaptive
+No reliable full distance survives. Try a native-resolution LCD crop with local contrast before requesting recapture.

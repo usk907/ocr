@@ -1,0 +1,6 @@
+ODO VIK 016.jpg  P1  Orientation and recognition
+Adaptive on opposite rotation misread drum row. Low score triggered redo.
+Selected 3_adaptive   Candidate 41081   Returned None
+Odometer reading confidence is too low. Please retake the photo clearly with better lighting and no glare.
+main.py 182-235 run_best_pass
+Only original and quarter turns are directly tested. Try 180 degrees and local row rectification when anchors disagree.

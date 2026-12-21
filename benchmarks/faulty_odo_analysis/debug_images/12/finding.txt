@@ -1,0 +1,6 @@
+od32.jpg  P0  Digit recognition
+CW read the first drum as 5. Tenths applied.
+Selected 1_cw   Candidate 51794.9   Returned 51794.9
+Odometer data extracted successfully.
+main.py 111-124 run_ocr
+Character substitutions persist despite token confidence. Compare aligned glyphs across local contrast variants and review disagreements.

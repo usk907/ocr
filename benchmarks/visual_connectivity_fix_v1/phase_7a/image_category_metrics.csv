@@ -1,0 +1,22 @@
+category,sample_count,labeled_count,exact_numeric,accuracy,candidate_availability,visual_result_rows,failure_reason
+display_family: Digital decimal,1,0,0,,rank-log proxy in candidate_availability.csv,0,Family metadata from existing labels; conditions are not annotated
+display_family: Digital integer,31,23,15,0.6521739130434783,rank-log proxy in candidate_availability.csv,88,Family metadata from existing labels; conditions are not annotated
+display_family: Mechanical with decimal wheel,44,20,7,0.35,rank-log proxy in candidate_availability.csv,126,Family metadata from existing labels; conditions are not annotated
+display_family: Unknown,6,0,0,,rank-log proxy in candidate_availability.csv,5,Family metadata from existing labels; conditions are not annotated
+display_family: unclassified,796,64,28,0.4375,rank-log proxy in candidate_availability.csv,2446,Family metadata from existing labels; conditions are not annotated
+condition: mechanical integer,not annotated,,,,,,No reproducible per-image condition annotation available
+condition: mechanical decimal,not annotated,,,,,,No reproducible per-image condition annotation available
+condition: digital integer,not annotated,,,,,,No reproducible per-image condition annotation available
+condition: digital decimal,not annotated,,,,,,No reproducible per-image condition annotation available
+condition: multiple readings,not annotated,,,,,,No reproducible per-image condition annotation available
+condition: rotated,not annotated,,,,,,No reproducible per-image condition annotation available
+condition: tilted/perspective,not annotated,,,,,,No reproducible per-image condition annotation available
+condition: cropped,not annotated,,,,,,No reproducible per-image condition annotation available
+condition: low resolution,not annotated,,,,,,No reproducible per-image condition annotation available
+condition: night,not annotated,,,,,,No reproducible per-image condition annotation available
+condition: glare/reflection,not annotated,,,,,,No reproducible per-image condition annotation available
+condition: motion blur,not annotated,,,,,,No reproducible per-image condition annotation available
+condition: partially obscured,not annotated,,,,,,No reproducible per-image condition annotation available
+condition: transitioning wheels,not annotated,,,,,,No reproducible per-image condition annotation available
+condition: unrelated markings,not annotated,,,,,,No reproducible per-image condition annotation available
+condition: ambiguous/unreadable,not annotated,,,,,,No reproducible per-image condition annotation available

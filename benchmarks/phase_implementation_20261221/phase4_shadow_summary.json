@@ -1,0 +1,14 @@
+{
+  "verified_images": 14,
+  "with_detector_proposals": 8,
+  "with_openocr_text": 5,
+  "rapid_exact_candidate_images": 0,
+  "openocr_exact_candidate_images": 1,
+  "any_exact_candidate_images": 1,
+  "mean_seconds": 1.679,
+  "p95_seconds": 3.988,
+  "setup_seconds": 0.078,
+  "model_sha256": "2cebf56ec416d97a3a656337ae026502fbb95be11400c2ec8df512404f225085",
+  "dictionary_sha256": "28b2362ad4ab2dc38769aa72feb535e3a9ddb3fd2a7585a05920e6393b1dc7f7",
+  "interpretation": "Oracle presence among tentative candidates. No accepted readings were changed."
+}

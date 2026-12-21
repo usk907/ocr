@@ -1,0 +1,361 @@
+{
+ "id": 62,
+ "image": "dataset\\faulty_odo\\ODO V 5.jpg",
+ "sha256": "6770b037a4e774309f74a7a06f4f4f9db7abdc03e3d78121bc559765cd2342a3",
+ "width": 1000,
+ "height": 750,
+ "passes": [
+  {
+   "angle": null,
+   "detections": [
+    {
+     "text": "E3S31",
+     "confidence": 0.706,
+     "box": [
+      [
+       622.0,
+       568.0
+      ],
+      [
+       659.0,
+       565.0
+      ],
+      [
+       668.0,
+       669.0
+      ],
+      [
+       631.0,
+       672.0
+      ]
+     ]
+    }
+   ],
+   "parsed": {
+    "odometer": null,
+    "trip": null,
+    "unit": {
+     "value": "km",
+     "confidence": null,
+     "level": "default"
+    },
+    "_clipped": false
+   },
+   "candidates": [],
+   "pick": null,
+   "selected": false,
+   "frame": "0_input",
+   "rank": [
+    0,
+    0,
+    1,
+    0,
+    0.0,
+    0
+   ]
+  },
+  {
+   "angle": null,
+   "detections": [
+    {
+     "text": "487.2",
+     "confidence": 0.915,
+     "box": [
+      [
+       250.0,
+       281.0
+      ],
+      [
+       444.0,
+       274.0
+      ],
+      [
+       447.0,
+       338.0
+      ],
+      [
+       252.0,
+       345.0
+      ]
+     ]
+    },
+    {
+     "text": "77127",
+     "confidence": 0.99,
+     "box": [
+      [
+       228.0,
+       460.0
+      ],
+      [
+       461.0,
+       458.0
+      ],
+      [
+       462.0,
+       517.0
+      ],
+      [
+       228.0,
+       519.0
+      ]
+     ]
+    },
+    {
+     "text": "RESETA",
+     "confidence": 0.876,
+     "box": [
+      [
+       44.0,
+       628.0
+      ],
+      [
+       168.0,
+       617.0
+      ],
+      [
+       172.0,
+       657.0
+      ],
+      [
+       47.0,
+       668.0
+      ]
+     ]
+    }
+   ],
+   "parsed": {
+    "odometer": {
+     "value": 77127,
+     "confidence": 0.99,
+     "level": "high",
+     "ocrConfidence": 0.99,
+     "requiresReview": false
+    },
+    "trip": {
+     "value": 487.2,
+     "confidence": 0.915,
+     "level": "high",
+     "ocrConfidence": 0.915,
+     "requiresReview": false
+    },
+    "unit": {
+     "value": "km",
+     "confidence": null,
+     "level": "default",
+     "requiresReview": true
+    }
+   },
+   "candidates": [
+    {
+     "raw": "487.2",
+     "value": 487.2,
+     "digits": 3,
+     "is_decimal": true,
+     "has_unit": false,
+     "from_speedo_merge": false,
+     "suspected_clipped": false,
+     "suspected_overflow": false,
+     "suspected_noisy": false,
+     "box": [
+      [
+       250.0,
+       281.0
+      ],
+      [
+       444.0,
+       274.0
+      ],
+      [
+       447.0,
+       338.0
+      ],
+      [
+       252.0,
+       345.0
+      ]
+     ],
+     "start_frac": 0.0,
+     "decimal_status": null,
+     "decimal_confidence": null,
+     "decimal_reason": null,
+     "requires_review": false,
+     "center": [
+      348.25,
+      309.5
+     ],
+     "confidence": 0.915,
+     "from_odo_box": false,
+     "from_trip_box": false,
+     "trip_sub": null,
+     "used": false
+    },
+    {
+     "raw": "77127",
+     "value": 77127.0,
+     "digits": 5,
+     "is_decimal": false,
+     "has_unit": false,
+     "from_speedo_merge": false,
+     "suspected_clipped": false,
+     "suspected_overflow": false,
+     "suspected_noisy": false,
+     "box": [
+      [
+       228.0,
+       460.0
+      ],
+      [
+       461.0,
+       458.0
+      ],
+      [
+       462.0,
+       517.0
+      ],
+      [
+       228.0,
+       519.0
+      ]
+     ],
+     "start_frac": 0.0,
+     "decimal_status": null,
+     "decimal_confidence": null,
+     "decimal_reason": null,
+     "requires_review": false,
+     "center": [
+      344.75,
+      488.5
+     ],
+     "confidence": 0.99,
+     "from_odo_box": false,
+     "from_trip_box": false,
+     "trip_sub": null,
+     "used": true
+    }
+   ],
+   "pick": {
+    "raw": "77127",
+    "value": 77127.0,
+    "digits": 5,
+    "is_decimal": false,
+    "has_unit": false,
+    "from_speedo_merge": false,
+    "suspected_clipped": false,
+    "suspected_overflow": false,
+    "suspected_noisy": false,
+    "box": [
+     [
+      228.0,
+      460.0
+     ],
+     [
+      461.0,
+      458.0
+     ],
+     [
+      462.0,
+      517.0
+     ],
+     [
+      228.0,
+      519.0
+     ]
+    ],
+    "start_frac": 0.0,
+    "decimal_status": null,
+    "decimal_confidence": null,
+    "decimal_reason": null,
+    "requires_review": false,
+    "center": [
+     344.75,
+     488.5
+    ],
+    "confidence": 0.99,
+    "from_odo_box": false,
+    "from_trip_box": false,
+    "trip_sub": null,
+    "used": true
+   },
+   "selected": true,
+   "frame": "1_cw",
+   "rank": [
+    1,
+    1,
+    1,
+    1,
+    0.99,
+    0
+   ]
+  }
+ ],
+ "error": null,
+ "result": {
+  "extractedData": {
+   "odometer": {
+    "value": 77127,
+    "confidence": 0.99,
+    "level": "high",
+    "ocrConfidence": 0.99,
+    "requiresReview": false
+   },
+   "trip": {
+    "value": 487.2,
+    "confidence": 0.915,
+    "level": "high",
+    "ocrConfidence": 0.915,
+    "requiresReview": false
+   },
+   "unit": {
+    "value": "km",
+    "confidence": null,
+    "level": "default",
+    "requiresReview": true
+   }
+  },
+  "status": "success",
+  "redoRequired": false,
+  "message": "Odometer data extracted successfully.",
+  "image": "ODO V 5.jpg",
+  "candidateParameters": [
+   {
+    "value": 77127,
+    "confidence": 0.99,
+    "level": "high",
+    "ocrConfidence": 0.99,
+    "requiresReview": false,
+    "field": "odometer"
+   },
+   {
+    "value": 487.2,
+    "confidence": 0.915,
+    "level": "high",
+    "ocrConfidence": 0.915,
+    "requiresReview": false,
+    "field": "trip"
+   }
+  ],
+  "docType": "odometer",
+  "lighting": "day",
+  "passUsed": "rotated_90_cw",
+  "processingTimeSec": 0.568,
+  "allDetectedData": [
+   {
+    "text": "487.2",
+    "confidence": 0.915,
+    "level": "high"
+   },
+   {
+    "text": "77127",
+    "confidence": 0.99,
+    "level": "high"
+   },
+   {
+    "text": "RESETA",
+    "confidence": 0.876,
+    "level": "medium"
+   }
+  ]
+ },
+ "aligned": true
+}

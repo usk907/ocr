@@ -1,0 +1,6 @@
+od15.jpg  P0  Orientation and recognition
+Inverted LCD read in reverse order. No native 180 pass.
+Selected 4_deskew0.0   Candidate 8255   Returned 8255
+Odometer data extracted successfully.
+main.py 182-235 run_best_pass
+Only original and quarter turns are directly tested. Try 180 degrees and local row rectification when anchors disagree.

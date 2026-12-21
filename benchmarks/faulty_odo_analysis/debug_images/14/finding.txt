@@ -1,0 +1,6 @@
+od37.jpg  P0  Merged speed markings
+Merged 60 70 80 treated as a six-wheel number and divided by ten.
+Selected 1_cw   Candidate 60708   Returned 60708
+Odometer data extracted successfully.
+parsers/odometer.py 83-93 _is_merged_speedo_ticks and 349-366 parse_odometer
+The four-digit adjacent-tick test misses longer or skipped ticks. Check radial position and neighboring scale labels before ranking.

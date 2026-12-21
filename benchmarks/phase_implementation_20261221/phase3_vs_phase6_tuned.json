@@ -1,0 +1,30 @@
+{
+  "/analyze": {
+    "pairs": 46,
+    "changed_values": [],
+    "lost_verified_exact": [],
+    "new_verified_exact": [],
+    "lost_provisional_exact": [],
+    "new_http_errors": [],
+    "changed_status": [],
+    "changed_redo": [],
+    "changed_review": [],
+    "changed_acceptance": [],
+    "before_mean_seconds": 2.3,
+    "after_mean_seconds": 3.846
+  },
+  "/v2/analyze": {
+    "pairs": 2,
+    "changed_values": [],
+    "lost_verified_exact": [],
+    "new_verified_exact": [],
+    "lost_provisional_exact": [],
+    "new_http_errors": [],
+    "changed_status": [],
+    "changed_redo": [],
+    "changed_review": [],
+    "changed_acceptance": [],
+    "before_mean_seconds": 8.075,
+    "after_mean_seconds": 13.711
+  }
+}

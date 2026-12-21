@@ -1,0 +1,28 @@
+{
+  "files_enumerated": 52524,
+  "text_files_machine_inspected": 1285,
+  "python_files_ast_inspected": 267,
+  "structural_inventory_rows": 25069,
+  "categories": {
+    "API": 157,
+    "DIG": 85,
+    "FAL": 874,
+    "LOC": 3089,
+    "MEC": 1016,
+    "NUM": 1524,
+    "PER": 585,
+    "PRE": 1065,
+    "REC": 486,
+    "ROT": 1174,
+    "SCR": 2256,
+    "VAL": 12758
+  },
+  "statuses": {
+    "Active service module; individual branch reachability conditional": 2039,
+    "Optional/experimental; caller and environment gate apply": 1964,
+    "Legacy snapshot; runtime reachability unverified": 11645,
+    "Test/benchmark; not service entry point": 7979,
+    "Experimental/training; not service entry point": 1442
+  },
+  "parse_errors": []
+}

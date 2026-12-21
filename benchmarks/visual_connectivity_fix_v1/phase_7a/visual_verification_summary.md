@@ -1,0 +1,3 @@
+# Visual verification summary
+
+The shadow sweep recorded 2,665 visual result fragments across 878 images: 2,464 `uncertain`, 172 `incomplete_segmentation`, 19 `digit_disagreement`, and 10 `decimal_hypotheses_diagnostic`. A visual reading field was populated in 2,483 fragments; 63 reliable digit matches were reported in aggregate. These records are not paired to independently verified digit labels or a complete candidate-level target, so they cannot establish visual precision, recall, or whether incorrect candidates score more strongly than correct ones. The raw fragments and per-result fields are in `visual_verification_metrics.csv`.

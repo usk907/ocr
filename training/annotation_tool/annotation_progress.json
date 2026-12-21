@@ -1,0 +1,15 @@
+{
+  "selected": 103,
+  "approved": 5,
+  "approved_new": 0,
+  "approved_existing_protected": 5,
+  "pending": 98,
+  "rejected": 0,
+  "skipped": 0,
+  "uncertain": 3,
+  "type_hints": {
+    "mechanical": 50,
+    "digital": 53
+  },
+  "updated_at": "2026-12-17T19:14:31+05:30"
+}

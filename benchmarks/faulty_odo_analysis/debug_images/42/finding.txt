@@ -1,0 +1,6 @@
+ODO V 10.jpg  P0  Merged speed markings
+Scale 80 and 100 joined. LCD split as 65 and 165.
+Selected 0_input   Candidate 80100   Returned 80100
+Odometer data extracted successfully.
+parsers/odometer.py 83-93 _is_merged_speedo_ticks and 349-366 parse_odometer
+The four-digit adjacent-tick test misses longer or skipped ticks. Check radial position and neighboring scale labels before ranking.

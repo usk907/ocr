@@ -1,0 +1,6 @@
+ODO V 49.jpg  P3  Digit recognition
+Washed out leading and rolling digits need verification.
+Selected 0_input   Candidate 66551.8   Returned 66551.8
+Odometer extracted with medium confidence. Please verify the reading or retake the photo.
+main.py 111-124 run_ocr
+Character substitutions persist despite token confidence. Compare aligned glyphs across local contrast variants and review disagreements.

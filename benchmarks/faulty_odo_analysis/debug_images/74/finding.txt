@@ -1,0 +1,6 @@
+ODO VIK 036.jpg  P1  Wheel digit and placement
+Tiny end cell misread as 8 and classified whole.
+Selected 5_deskew-25.0   Candidate 715488   Returned 715488
+Odometer extracted with medium confidence. Please verify the reading or retake the photo.
+main.py 111-124 run_ocr and analysis/decimal_wheel.py 352-360 analyze_decimal_wheel
+The small end digit changed across views. Re-read the last cell at original resolution before testing polarity.

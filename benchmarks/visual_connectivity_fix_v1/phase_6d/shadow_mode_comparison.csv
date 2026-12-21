@@ -1,0 +1,2 @@
+image,semantic_equal,reading_off,reading_on,pass_off,pass_on,redo_off,redo_on
+od51.jpg,true,null,null,rotated_180_region,rotated_180_region,true,true

@@ -1,0 +1,3 @@
+source,correct,denominator,rate,unscored_blank,interpretation
+faulty_customer,27,35,0.7714285714285715,8,Decimal character position among nonblank predictions; does not assess visual decimal-wheel classification
+validation128,38,58,0.6551724137931034,6,Decimal character position among nonblank predictions; does not assess visual decimal-wheel classification

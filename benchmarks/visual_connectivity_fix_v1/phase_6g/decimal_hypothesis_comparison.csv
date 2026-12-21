@@ -1,0 +1,9 @@
+image,ocr_hypothesis,whole_hypothesis,fractional_hypothesis,independent_classification,note
+od51.jpg,from runtime OCR,raw digit sequence,terminal digit as tenths,uncertain,Reference label used only for evaluation; no correction
+od13.jpg,from runtime OCR,raw digit sequence,point at detected component,uncertain,Reference label used only for evaluation; no correction
+od70.jpg,from runtime OCR,raw digit sequence,terminal digit as tenths,uncertain,Reference label used only for evaluation; no correction
+ODO V 37.jpg,from runtime OCR,raw digit sequence,terminal digit as tenths,uncertain,Reference label used only for evaluation; no correction
+ODO V 47.jpg,from runtime OCR,raw digit sequence,terminal digit as tenths,uncertain,Reference label used only for evaluation; no correction
+od39.jpg,from runtime OCR,raw digit sequence,point at detected component,uncertain,Reference label used only for evaluation; no correction
+od37.jpg,from runtime OCR,raw digit sequence,terminal digit as tenths,uncertain,Reference label used only for evaluation; no correction
+odo_0415.jpg,from runtime OCR,raw digit sequence,point at detected component,uncertain,Reference label used only for evaluation; no correction

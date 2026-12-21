@@ -1,0 +1,11 @@
+file,image_id,sha256,type_provisional,status,bbox_xyxy,score_uncalibrated,ocr_text,digit_token_hint_not_label,orientation,processing_seconds,coordinate_validation
+od1.jpg,od1,2be5ff403fafa3c7e4f2e2342624fcf1a8d074c414c0c490ec123dce692bee8a,mechanical,uncertain,"[0.0, 415.0, 627.0, 516.0]",0.6082,H0/-161214,161214,0,2.124770599999465,passed_direct_original_and_inverse_rotations
+od32.jpg,od32,04c87c573cad52de3f7d988ff06814dd0fc1ac638f5402aeaf05f9cf3eed1c8f,mechanical,uncertain,"[483.0, 330.0, 551.0, 503.0]",0.6605,517949,517949,1,1.5635041000059573,passed_direct_original_and_inverse_rotations
+ODO V 1.jpg,ODO V 1,09ca23d92843928e1449f446c8b4819da7e3b7805da59c547eee9ad3fcf00c47,mechanical,uncertain,"[262.0, 553.0, 302.0, 661.0]",0.6662,14257,14257,3,1.445823800007929,passed_direct_original_and_inverse_rotations
+ODO V 14.jpg,ODO V 14,a5340fc824d22613c320b36b400a53b74972375033a3b6e5e25708483189f20c,mechanical,uncertain,"[552.0, 657.0, 713.0, 708.0]",0.6699,39009,39009,2,1.5474697000026936,passed_direct_original_and_inverse_rotations
+odo_0056.jpg,odo_0056,843da0756489e8005b862cf4526874c5e36a201f6cb0edbbd2118f36819a0426,mechanical,uncertain,"[394.0, 388.0, 451.0, 522.0]",0.59,7523,7523,1,1.527695999990101,passed_direct_original_and_inverse_rotations
+od15.jpg,od15,0d97825952187462189484b93a8dc95e19d2cae361316c9fc26e867120fb095a,digital,uncertain,"[389.0, 368.0, 553.0, 436.0]",0.4697,8255,8255,1,1.587165200005984,passed_direct_original_and_inverse_rotations
+ODO V 10.jpg,ODO V 10,ad15f32da8b6059f3feb0261a53f26c21abd6e9e1a562aae6bbe83273466b029,digital,uncertain,"[287.0, 239.0, 371.0, 272.0]",0.67,80100,80100,0,1.538305299996864,passed_direct_original_and_inverse_rotations
+ODO V 17.jpg,ODO V 17,248f2a3915b6ef975be54d9ef97ad8bacf5249ae45049e1f224724dc3a4fe252,digital,uncertain,"[761.0, 508.0, 803.0, 626.0]",0.6316,06560,06560,2,1.6726800000033109,passed_direct_original_and_inverse_rotations
+ODO V 6.jpg,ODO V 6,a4fd184e90583d9527fd10e0d5a4bddbd48a2050a763c99bb9b9b23b5e9d18d6,digital,uncertain,"[337.0, 353.0, 430.0, 390.0]",0.5454,227080,227080,1,1.5260282999952324,passed_direct_original_and_inverse_rotations
+ODO VIK 040.jpg,ODO VIK 040,1a0741bbb683e93f472e21b221aadebc967d5b5a25e3da5fc3278c0b97266dca,digital,uncertain,"[266.0, 290.0, 424.0, 453.0]",0.5204,11773k,11773,0,1.3045475000108127,passed_direct_original_and_inverse_rotations

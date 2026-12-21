@@ -1,0 +1,324 @@
+[
+  {
+    "path": "dataset\\faulty_odo\\ODO V 14.jpg",
+    "sha256": "a5340fc824d22613c320b36b400a53b74972375033a3b6e5e25708483189f20c",
+    "expected": "39009.4",
+    "truth_status": "verified",
+    "cohort": "verified_failures"
+  },
+  {
+    "path": "dataset\\faulty_odo\\od1.jpg",
+    "sha256": "2be5ff403fafa3c7e4f2e2342624fcf1a8d074c414c0c490ec123dce692bee8a",
+    "expected": "15121.4",
+    "truth_status": "verified",
+    "cohort": "verified_failures"
+  },
+  {
+    "path": "dataset\\faulty_odo\\ODO V 33.jpg",
+    "sha256": "4db25ab89c33c9b0bb7292f4b3a5fcc77f97554737fd8b7fc81862db754e10a0",
+    "expected": "035916",
+    "truth_status": "provisional",
+    "cohort": "regression_controls"
+  },
+  {
+    "path": "dataset\\faulty_odo\\ODO V 37.jpg",
+    "sha256": "0366a0bf6e89e1b9e3ac2018de58d733284b57ea94df5a4afd3b7c41b8dc5ed4",
+    "expected": "114187",
+    "truth_status": "provisional",
+    "cohort": "regression_controls"
+  },
+  {
+    "path": "dataset\\faulty_odo\\ODO VIK 047.jpg",
+    "sha256": "53bb81fd1da7d58884c917726248e9e253569e4c91ca66a59f02e7da2ccb130c",
+    "expected": "13140",
+    "truth_status": "provisional",
+    "cohort": "regression_controls"
+  },
+  {
+    "path": "dataset\\faulty_odo\\od13.jpg",
+    "sha256": "05ba5108f8906bb81452a3c1843cfb70a9b7ab4d44369c0adca35abe90ce7b79",
+    "expected": "24914",
+    "truth_status": "provisional",
+    "cohort": "regression_controls"
+  },
+  {
+    "path": "dataset\\faulty_odo\\od39.jpg",
+    "sha256": "a83b9e3e88c95fe7cab60b578b442c06bab212c327dabd44e5325ea7a6aa143d",
+    "expected": "104648",
+    "truth_status": "provisional",
+    "cohort": "regression_controls"
+  },
+  {
+    "path": "dataset\\faulty_odo\\od51.jpg",
+    "sha256": "d408e95ddb08fc51b08fcc604df11ac4d2b5854d1b283c8b16bd87531dbfaf87",
+    "expected": "81606.4",
+    "truth_status": "provisional",
+    "cohort": "regression_controls"
+  },
+  {
+    "path": "dataset\\faulty_odo\\od70.jpg",
+    "sha256": "6d50cd92ded7f8587db05715e3f40234ba78c7674e391daebda77a6ee90fc271",
+    "expected": "55261.8",
+    "truth_status": "provisional",
+    "cohort": "regression_controls"
+  },
+  {
+    "path": "dataset\\faulty_odo\\ODO V 1.jpg",
+    "sha256": "09ca23d92843928e1449f446c8b4819da7e3b7805da59c547eee9ad3fcf00c47",
+    "expected": "14257.4",
+    "truth_status": "verified",
+    "cohort": "verified_failures"
+  },
+  {
+    "path": "dataset\\faulty_odo\\ODO V 10.jpg",
+    "sha256": "ad15f32da8b6059f3feb0261a53f26c21abd6e9e1a562aae6bbe83273466b029",
+    "expected": "65165.0",
+    "truth_status": "verified",
+    "cohort": "verified_failures"
+  },
+  {
+    "path": "dataset\\faulty_odo\\ODO V 15.jpg",
+    "sha256": "8735fe39fa3228041d0e96e7fc834e32256f7e338825d613d877016c02c4257f",
+    "expected": "12571.4",
+    "truth_status": "verified",
+    "cohort": "verified_failures"
+  },
+  {
+    "path": "dataset\\faulty_odo\\ODO V 17.jpg",
+    "sha256": "248f2a3915b6ef975be54d9ef97ad8bacf5249ae45049e1f224724dc3a4fe252",
+    "expected": "35904.0",
+    "truth_status": "verified",
+    "cohort": "verified_failures"
+  },
+  {
+    "path": "dataset\\faulty_odo\\ODO V 32.jpg",
+    "sha256": "05798afafa29c84587a35e9f49e2c8117ec40138acd33a51ded051ead9a3a047",
+    "expected": "679.0",
+    "truth_status": "verified",
+    "cohort": "verified_failures"
+  },
+  {
+    "path": "dataset\\faulty_odo\\ODO VIK 015.jpg",
+    "sha256": "ae084f1180da971ff831b438fbf259d0627a7eb452671d8dc8c77a5a95348a3f",
+    "expected": "172159.0",
+    "truth_status": "verified",
+    "cohort": "verified_failures"
+  },
+  {
+    "path": "dataset\\faulty_odo\\ODO VIK 036.jpg",
+    "sha256": "9dbd18e55352bd60c20bf7e0f00b098b3a34c9b0f5c47d722134114816e0964b",
+    "expected": "71548.5",
+    "truth_status": "verified",
+    "cohort": "verified_failures"
+  },
+  {
+    "path": "dataset\\faulty_odo\\ODO VIK 040.jpg",
+    "sha256": "1a0741bbb683e93f472e21b221aadebc967d5b5a25e3da5fc3278c0b97266dca",
+    "expected": "11773.0",
+    "truth_status": "verified",
+    "cohort": "verified_failures"
+  },
+  {
+    "path": "dataset\\faulty_odo\\ODO VIK 08.jpg",
+    "sha256": "6046c51cea2944afe1f2fd6fe4c72e0d2d65fc71494366769c404407a314fb5a",
+    "expected": "56911.1",
+    "truth_status": "verified",
+    "cohort": "verified_failures"
+  },
+  {
+    "path": "dataset\\faulty_odo\\od44.jpg",
+    "sha256": "0b8b54742239e6424a901d97f356831168b3f3f70e0875ea248e7e1ea206f95f",
+    "expected": "90365.7",
+    "truth_status": "verified",
+    "cohort": "verified_failures"
+  },
+  {
+    "path": "dataset\\faulty_odo\\od80.jpg",
+    "sha256": "7739ec4d00537cb374f3b14e3cf50c9a672c4e155982a20353ec51fb82543cd4",
+    "expected": "18455.5",
+    "truth_status": "verified",
+    "cohort": "verified_failures"
+  },
+  {
+    "path": "dataset\\faulty_odo\\od92.jpg",
+    "sha256": "6690f237ff923cf3076353587a4b6d1ca35f4c3880ae224ca318706e38ed9c49",
+    "expected": "35904.0",
+    "truth_status": "verified",
+    "cohort": "verified_failures"
+  },
+  {
+    "path": "dataset\\faulty_odo\\ODO V 31.jpg",
+    "sha256": "e4fd0f5c063dcb978b33d71fa7b648d0798cdabcf78ee34bddb8fe947b47b865",
+    "expected": "20320",
+    "truth_status": "provisional",
+    "cohort": "regression_controls"
+  },
+  {
+    "path": "dataset\\faulty_odo\\ODO V 44.jpg",
+    "sha256": "ea9e7f74342932c9a3a3510794719aeb00ca550449bfbad4e1de823814e284ed",
+    "expected": "36970",
+    "truth_status": "provisional",
+    "cohort": "regression_controls"
+  },
+  {
+    "path": "dataset\\faulty_odo\\ODO V 45.jpg",
+    "sha256": "94b51ae01aa268a9a9812c486e89fa49c616fac551a78fa07fac2d629494d67c",
+    "expected": "13145",
+    "truth_status": "provisional",
+    "cohort": "regression_controls"
+  },
+  {
+    "path": "dataset\\faulty_odo\\ODO V 5.jpg",
+    "sha256": "6770b037a4e774309f74a7a06f4f4f9db7abdc03e3d78121bc559765cd2342a3",
+    "expected": "177127",
+    "truth_status": "provisional",
+    "cohort": "regression_controls"
+  },
+  {
+    "path": "dataset\\faulty_odo\\ODO VIK 012.jpg",
+    "sha256": "fb92bbf58a0fedc670f2d8de23774ac4f1469ba9f63a9fcf910f32fe0bd8caf7",
+    "expected": "24940",
+    "truth_status": "provisional",
+    "cohort": "regression_controls"
+  },
+  {
+    "path": "dataset\\faulty_odo\\ODO VIK 016.jpg",
+    "sha256": "eb990e7720549b8407f666f7e6bc6da6f52b7dfc0a372a364cff1f12c3ae69ae",
+    "expected": "02781.5",
+    "truth_status": "provisional",
+    "cohort": "regression_controls"
+  },
+  {
+    "path": "dataset\\faulty_odo\\ODO VIK 017.jpg",
+    "sha256": "a578236029942f448c34a74ec8873dfeab9a90bcbfac9a63fdb638b69a019f39",
+    "expected": "100372",
+    "truth_status": "provisional",
+    "cohort": "regression_controls"
+  },
+  {
+    "path": "dataset\\train\\train\\odo_0573.jpg",
+    "sha256": "047733d95536b79816bda554a7b0f6b44b0a667afea9d0d0ef37dbfe7b84367d",
+    "expected": null,
+    "truth_status": "unverified",
+    "cohort": "fixed20"
+  },
+  {
+    "path": "dataset\\train\\train\\odo_0033.jpg",
+    "sha256": "d896d553ffe5c280340434cb234ea14e602a9ddf45db7e9366762984635d7e5c",
+    "expected": null,
+    "truth_status": "unverified",
+    "cohort": "fixed20"
+  },
+  {
+    "path": "dataset\\train\\train\\odo_0678.jpg",
+    "sha256": "79c7367479575c4c1d0141e965132922228b94e36fa1aa416d8f93187e9a8ddd",
+    "expected": null,
+    "truth_status": "unverified",
+    "cohort": "fixed20"
+  },
+  {
+    "path": "dataset\\train\\train\\odo_0200.jpg",
+    "sha256": "e3503bfaf506a364662980738958ffade962d219f8da90cca05002b63fae11dd",
+    "expected": null,
+    "truth_status": "unverified",
+    "cohort": "fixed20"
+  },
+  {
+    "path": "dataset\\train\\train\\odo_0169.jpg",
+    "sha256": "cd8e6e7dedac23c45535235dcb95713183251f3edebb93a737b74b405617a256",
+    "expected": null,
+    "truth_status": "unverified",
+    "cohort": "fixed20"
+  },
+  {
+    "path": "dataset\\train\\train\\odo_0147.jpg",
+    "sha256": "3e9346068a3795d9a3c702bab0461f30879b34b242eb733733e995e22bd9062a",
+    "expected": null,
+    "truth_status": "unverified",
+    "cohort": "fixed20"
+  },
+  {
+    "path": "dataset\\train\\train\\odo_0061.jpg",
+    "sha256": "8e4df315bcb5f9f85e54d4a847d1138d5ad3f7f541cb2dff7695854bcb79ee2f",
+    "expected": null,
+    "truth_status": "unverified",
+    "cohort": "fixed20"
+  },
+  {
+    "path": "dataset\\train\\train\\odo_0673.jpg",
+    "sha256": "09d96f4cfaa682004fb1567b064dd2c5463fad4aaa532dfa349d64017ccc249b",
+    "expected": null,
+    "truth_status": "unverified",
+    "cohort": "fixed20"
+  },
+  {
+    "path": "dataset\\train\\train\\odo_0023.jpg",
+    "sha256": "ade38e6660a131abc02461d20d83009e3b33ae3c337c2f8857eded2d181668cb",
+    "expected": null,
+    "truth_status": "unverified",
+    "cohort": "fixed20"
+  },
+  {
+    "path": "dataset\\train\\train\\odo_0611.jpg",
+    "sha256": "6610ab1c1bc90ffa6bdcfa42145f7e29655116e9fa878036cd41a456a56f72ba",
+    "expected": null,
+    "truth_status": "unverified",
+    "cohort": "fixed20"
+  },
+  {
+    "path": "dataset\\train\\train\\odo_0677.jpg",
+    "sha256": "21923fcb17531bd7543871a74a8a3c3934e48ba7accb8ef9c687f51b30eab96f",
+    "expected": null,
+    "truth_status": "unverified",
+    "cohort": "fixed20"
+  },
+  {
+    "path": "dataset\\train\\train\\odo_0477.jpg",
+    "sha256": "fab77df423766028c9e980d816386bda73789aeefc9223d07705bdca761c5e71",
+    "expected": null,
+    "truth_status": "unverified",
+    "cohort": "fixed20"
+  },
+  {
+    "path": "dataset\\train\\train\\odo_0008.jpg",
+    "sha256": "986e302d6d5f61dfa1b27e322d91d15e1c4ed7e1961f92c0711e115cb6ad0f7e",
+    "expected": null,
+    "truth_status": "unverified",
+    "cohort": "fixed20"
+  },
+  {
+    "path": "dataset\\train\\train\\odo_0523.jpg",
+    "sha256": "7d4e5749a379f697f847c1394f2c56595df9887eb80eca15b4d67d80280cb8a5",
+    "expected": null,
+    "truth_status": "unverified",
+    "cohort": "fixed20"
+  },
+  {
+    "path": "dataset\\train\\train\\odo_0351.jpg",
+    "sha256": "434d4b55be5fbd050837bc9caa92af45fb39a8bd031d7fb94aaad4e9cbd52ad3",
+    "expected": null,
+    "truth_status": "unverified",
+    "cohort": "fixed20"
+  },
+  {
+    "path": "dataset\\train\\train\\ODO VIK 028.jpg",
+    "sha256": "1e9a0ffddcf6d550e4a2f4c5e5344375529343029bb30efcd26b24de80af0065",
+    "expected": null,
+    "truth_status": "unverified",
+    "cohort": "fixed20"
+  },
+  {
+    "path": "dataset\\train\\train\\odo_0014.jpg",
+    "sha256": "1e37fe1a3fe4619863359915a08ebca847534072e27dfdb35c61286723e10ab8",
+    "expected": null,
+    "truth_status": "unverified",
+    "cohort": "fixed20"
+  },
+  {
+    "path": "dataset\\train\\train\\odo_0142.jpg",
+    "sha256": "7c772f5ec36f0733f4ea649b0393e5fc3182f997b5ea3112572e035b1a5418e4",
+    "expected": null,
+    "truth_status": "unverified",
+    "cohort": "fixed20"
+  }
+]

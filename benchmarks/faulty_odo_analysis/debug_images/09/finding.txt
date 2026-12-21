@@ -1,0 +1,6 @@
+od22.jpg  P0  Incomplete OCR
+First and last wheels missing. Tenths in transition.
+Selected 0_input   Candidate 8352   Returned 8352
+Odometer data extracted successfully.
+main.py 111-124 run_ocr and 158-166 _is_confident_match
+A partial string can score highly. Check both display edges and retry a padded native-resolution crop before early exit.

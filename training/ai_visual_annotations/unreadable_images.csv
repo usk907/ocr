@@ -1,0 +1,5 @@
+image_id,file,sha256,bbox_xyxy,display_type,readability,annotation_status,approved,visual_review_confidence,visual_review_note
+od11,od11.jpg,a2b679856afeffdf2d5047db7b0be6b5209a036516fb8eba5d881914b8f226c1,null,unknown,unreadable,visual_review_unlocalized,False,low,Display sequence is obscured by glare/angle; no complete digit run can be safely boxed.
+od19,od19.jpg,80132161b03e3f48286c414eead97c2ec8db2c68179783d967014436dd0d2d3f,null,unknown,unreadable,visual_review_unlocalized,False,low,Odometer area is too small in the overview to distinguish total odometer from other dial content.
+od24,od24.jpg,4bfc15d7154d34ff8ef8b6b9ee83301cf4baa72a7aa4a1e0044e62e1800bf2b7,null,unknown,unreadable,visual_review_unlocalized,False,low,LCD area is visible but the actual odometer digit sequence is not confidently separable from other screen content.
+od31,od31.jpg,92f0dac46b6d31ab9c22e5e2761e05a9214ee76d67a45090456ef529b3675b8d,null,unknown,unreadable,visual_review_unlocalized,False,low,Image is fully defocused; no odometer region or reading can be located.

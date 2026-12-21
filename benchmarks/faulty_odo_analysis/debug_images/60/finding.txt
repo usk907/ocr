@@ -1,0 +1,6 @@
+ODO V 48.jpg  P0  Clock or trip interference
+Trip-only screen. Clock 4:22 read as 4222. Total absent.
+Selected 5_deskew0.0   Candidate 4222   Returned 4222
+Odometer data extracted successfully.
+parsers/odometer.py 298-308 and 349-366 parse_odometer
+Nearest-label and digit-length rules admit time fragments. Associate TOTAL and ODO by row, retain separators and distinguish trip-only screens.

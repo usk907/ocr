@@ -1,0 +1,9 @@
+trialName,frameId,orientation,ocrReading,visualReading,family,status,agreement,expectedSimilarity,visualSimilarity,reliableCount,digitCount,agreementCount,decimalVerified,localizationSeconds,verificationSeconds
+rotated_180_region,rotated_180_region_5,3,190918,110800,mechanical,uncertain,0.3333,0.6534,0.7141,0,6,2,False,1e-06,0.089478
+rotated_180_region,rotated_180_region_5,3,190918,808838,digital,uncertain,0.1667,0.5221,0.6039,0,6,1,False,1e-06,0.031518
+rotated_180_region,rotated_180_region_7,3,190918,850007,mechanical,uncertain,0.1667,0.6124,0.6857,0,6,1,False,1e-06,0.024912
+rotated_180_region,rotated_180_region_7,3,190918,843840,digital,uncertain,0.0,0.4,0.5146,0,6,0,False,1e-06,0.021265
+rotated_180_region,rotated_180_region_8,3,90918,20000,mechanical,uncertain,0.2,0.5618,0.6049,0,5,1,False,1e-06,0.021669
+rotated_180_region,rotated_180_region_8,3,90918,83434,digital,uncertain,0.0,0.3339,0.4275,0,5,0,False,1e-06,0.019674
+rotated_180_region,rotated_180_region_9,3,790918,331000,mechanical,uncertain,0.0,0.5836,0.6481,0,6,0,False,1e-06,0.026849
+rotated_180_region,rotated_180_region_9,3,790918,848440,digital,uncertain,0.0,0.392,0.4617,0,6,0,False,1e-06,0.023116

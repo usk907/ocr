@@ -1,0 +1,9 @@
+image,semantic_equal_modes,baseline_equal,seconds_off,seconds_on
+od51.jpg,True,False,2.035,1.912
+od13.jpg,True,False,0.947,1.158
+od70.jpg,True,False,1.742,1.982
+ODO V 37.jpg,True,False,1.226,1.426
+ODO V 47.jpg,True,False,2.533,2.577
+od39.jpg,True,False,1.075,1.233
+od37.jpg,True,False,2.208,2.232
+odo_0415.jpg,True,False,0.744,0.979

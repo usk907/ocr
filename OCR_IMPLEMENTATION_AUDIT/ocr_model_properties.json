@@ -1,0 +1,23 @@
+[
+  {
+    "path": ".venv\\Lib\\site-packages\\rapidocr\\models\\ch_ppocr_mobile_v2.0_cls_mobile.onnx",
+    "properties": {}
+  },
+  {
+    "path": ".venv\\Lib\\site-packages\\rapidocr\\models\\PP-OCRv6_det_small.onnx",
+    "properties": {}
+  },
+  {
+    "path": ".venv\\Lib\\site-packages\\rapidocr\\models\\PP-OCRv6_rec_small.onnx",
+    "properties": {
+      "character": {
+        "lines": 18708,
+        "sha256": "f7aa897ca828a4c7c9e2739c30f9161a33306d532f020bcdb91dcfb664a5507e"
+      }
+    }
+  },
+  {
+    "path": "experiments\\specialized_ocr\\openocr_rec_model.onnx",
+    "properties": {}
+  }
+]

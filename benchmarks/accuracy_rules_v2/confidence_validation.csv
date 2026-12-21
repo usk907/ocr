@@ -1,0 +1,69 @@
+file,truth_status,numerically_correct,blank,automatic_accepted,review_required,confidence
+ODO V 14.jpg,existing_verified_hash_matched,False,False,False,True,0.83
+ODO V 47.jpg,provisional,False,False,False,True,0.79
+od1.jpg,existing_verified_hash_matched,False,False,False,True,0.94
+odo_0139.jpg,provisional,False,False,False,True,0.97
+odo_0166.jpg,provisional,False,False,False,True,0.79
+odo_0168.jpg,provisional,False,False,False,True,0.754
+odo_0171.jpg,provisional,False,True,False,False,
+odo_0217.jpg,provisional,False,False,False,True,0.79
+odo_0275.jpg,provisional,False,True,False,False,
+odo_0309.jpg,provisional,False,False,False,True,0.952
+odo_0674.jpg,provisional,False,False,False,True,0.83
+ODO V 33.jpg,provisional,True,False,False,True,0.83
+ODO V 37.jpg,provisional,True,False,False,True,0.83
+ODO VIK 047.jpg,provisional,True,False,False,True,0.83
+od13.jpg,provisional,True,False,False,True,0.83
+od39.jpg,provisional,True,False,False,True,0.83
+od51.jpg,provisional,True,False,False,True,0.83
+od70.jpg,provisional,True,False,False,True,0.854
+ODO V 1.jpg,existing_verified_hash_matched,False,False,False,True,0.742
+ODO V 10.jpg,existing_verified_hash_matched,False,False,False,True,0.83
+ODO V 15.jpg,existing_verified_hash_matched,False,True,False,False,
+ODO V 17.jpg,existing_verified_hash_matched,False,False,False,True,0.79
+ODO V 22.jpg,provisional,False,False,False,True,0.79
+ODO V 32.jpg,existing_verified_hash_matched,False,True,False,False,
+ODO VIK 015.jpg,existing_verified_hash_matched,False,True,False,False,
+ODO VIK 036.jpg,existing_verified_hash_matched,False,False,False,True,0.79
+ODO VIK 040.jpg,existing_verified_hash_matched,False,False,False,True,0.79
+ODO VIK 08.jpg,existing_verified_hash_matched,False,False,False,True,0.899
+od15.jpg,provisional,False,False,False,True,0.87
+od32.jpg,provisional,False,False,False,True,0.83
+od44.jpg,existing_verified_hash_matched,False,True,False,False,
+od80.jpg,existing_verified_hash_matched,False,True,False,False,
+od92.jpg,existing_verified_hash_matched,False,True,False,False,
+odo_0056.jpg,provisional,False,False,False,True,0.79
+odo_0065.jpg,provisional,False,False,False,True,0.79
+odo_0074.jpg,provisional,False,False,False,True,0.79
+odo_0075.jpg,provisional,False,True,False,False,
+odo_0105.jpg,provisional,False,False,False,True,0.83
+odo_0106.jpg,provisional,False,False,False,True,0.79
+odo_0273.jpg,provisional,False,False,False,True,0.83
+odo_0285.jpg,provisional,False,False,False,True,0.79
+odo_0348.jpg,provisional,False,False,False,True,0.79
+odo_0368.jpg,provisional,False,False,False,True,0.83
+odo_0446.jpg,provisional,False,False,False,True,0.79
+odo_0453.jpg,provisional,False,False,False,True,0.83
+odo_0462.jpg,provisional,False,False,False,True,0.79
+odo_0503.jpg,provisional,False,False,False,True,0.79
+odo_0504.jpg,provisional,False,False,False,True,0.97
+odo_0536.jpg,provisional,False,False,False,True,0.86
+odo_0564.jpg,provisional,False,True,False,False,
+odo_0671.jpg,provisional,False,True,False,False,
+odo_0673.jpg,provisional,False,False,False,True,0.83
+odo_0681.jpg,provisional,False,False,False,True,0.83
+odo_0706.jpg,provisional,False,False,False,True,0.87
+odo_0707.jpg,provisional,False,False,False,True,0.79
+odo_0722.jpg,provisional,False,False,False,True,0.79
+odo_0763.jpg,provisional,False,False,False,True,0.79
+odo_0764.jpg,provisional,False,True,False,False,
+ODO V 6.jpg,provisional,False,False,False,True,0.83
+odo_0160.jpg,provisional,False,False,False,True,0.83
+odo_0557.jpg,provisional,False,False,False,True,0.79
+ODO V 31.jpg,provisional,True,False,False,True,0.891
+ODO V 44.jpg,provisional,True,False,False,True,0.86
+ODO V 45.jpg,provisional,True,False,False,True,0.829
+ODO V 5.jpg,provisional,True,False,False,True,0.83
+ODO VIK 012.jpg,provisional,True,False,False,True,0.812
+ODO VIK 016.jpg,provisional,True,False,True,False,0.97
+ODO VIK 017.jpg,provisional,True,False,False,True,0.83

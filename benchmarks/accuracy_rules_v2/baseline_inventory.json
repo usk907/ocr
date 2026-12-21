@@ -1,0 +1,232 @@
+[
+  {
+    "file": "main.py",
+    "bytes": 19038,
+    "sha256": "3df8f7b6f329cf6de063a14a2cb1a3d461406fa2a2ba0fd39d0d092b08a5ec21",
+    "functions": [
+      "def fetch_image_from_url(url: str, timeout: int = 15) -> bytes:",
+      "def decode_and_resize(image_bytes: bytes, max_width: int = 960, source=None) -> np.ndarray:",
+      "def detect_lighting(img: np.ndarray) -> str:",
+      "def enhance_contrast_and_sharp(img: np.ndarray, clip_limit: float = 2.5) -> np.ndarray:",
+      "def enhance_adaptive(img: np.ndarray, lighting: str) -> np.ndarray:",
+      "def make_center_dial_zoom(img: np.ndarray, lighting: str) -> np.ndarray:",
+      "def run_ocr(img: np.ndarray) -> List[Dict[str, Any]]:",
+      "def run_best_pass(",
+      "def _normalize_extracted_fields(extracted: Dict[str, Any]) -> None:",
+      "def _is_high_confidence_field(item: Any) -> bool:",
+      "def _has_field_conflict(item: Dict[str, Any]) -> bool:",
+      "def _build_extraction_status(doc_type: str, extracted: Dict[str, Any], is_clipped: bool) -> Dict[str, Any]:",
+      "def health():"
+    ]
+  },
+  {
+    "file": "analysis/reliability.py",
+    "bytes": 54108,
+    "sha256": "89a8224d168ff37b24896952223268a384e2b0ac04d8548cff59686005a60237",
+    "functions": [
+      "class Trial:",
+      "def _trial_provenance(frame_id, parent_frame_id, image, orientation,",
+      "def resolve_full_trial_frame(source_image, trial):",
+      "def choose(trials):",
+      "def windows(trial):",
+      "def contrasting_cell(crop):",
+      "def rectify_candidate(frame, candidate, left_pad=0.0, right_pad=0.0, vertical_pad=0.08, return_transform=False):",
+      "def region_trials(trials, oriented, recognize, source=None):",
+      "def recover_unselected_km_window(trials, oriented, recognize):",
+      "def retry_short_drum(best, trials, oriented, recognize):",
+      "def validate(best, trials):",
+      "def experimental_selection(best, trials, oriented, enhance, lighting, recognize):",
+      "def recovered_trial(parent, crop, digits, confidence, trials):",
+      "def read_dashboard(img, ocr, enhance, lighting, recognize, source=None):"
+    ]
+  },
+  {
+    "file": "analysis/dashboard.py",
+    "bytes": 13640,
+    "sha256": "7b0734e34d9e80c25fe05f66cba250937ca6205efc1ec093feb8e1a3441efe25",
+    "functions": [
+      "def _has_invalid_digit_token(text):",
+      "def parse_reading(text):",
+      "def dial_context(raw):",
+      "def geometry(det):",
+      "def distance(a, b):",
+      "def extract(detections, minimum_score=0.90):",
+      "def score_candidate(recognition, passes, labelled=False, unit=False, conflict=False):",
+      "def distance_confidence(candidate, raw, group, analog_context=False):",
+      "def semantic_candidates(groups, raw, pass_meta, image_height=None):"
+    ]
+  },
+  {
+    "file": "analysis/decimal_wheel.py",
+    "bytes": 13926,
+    "sha256": "c4141cd2a7c0a6f1002b414182a22936f5612435b58160c538d377099f4a84d0",
+    "functions": [
+      "def _order_quad_points(box: List[List[float]]) -> np.ndarray:",
+      "def _extract_wheel_core(",
+      "def _cell_stats(cell_gray: np.ndarray, cell_lab: np.ndarray, ref_thresh: float) -> Dict[str, Any]:",
+      "def _check_explicit_tenths_cue(",
+      "def analyze_decimal_wheel("
+    ]
+  },
+  {
+    "file": "analysis/validation.py",
+    "bytes": 29334,
+    "sha256": "de2c25b3e899eafd50c90bccd9cab33ddfed4740579bc48caac536fd8c999072",
+    "functions": [
+      "def normalize_field_name(field):",
+      "def level(score):",
+      "def _is_high_confidence(item):",
+      "def _is_clipped_partial(candidate, other):",
+      "def _has_unclipped_conflict(best, field_candidates):",
+      "def _clean_baseline_confidence(candidate, raw, group, analog_context):",
+      "def refine_candidates(candidates, raw=None, groups=None, overlap=None, dashboard_type=None, image=None):",
+      "def validate(candidates, raw, groups, overlap):",
+      "def confirm(candidates):",
+      "def trip_evidence(raw, candidates, confirmed):",
+      "def _candidate_rank_key(candidate, confirmed=None):",
+      "def deduplicate_candidates(candidates, confirmed=None):",
+      "def finalize(result):",
+      "def format_response(result):"
+    ]
+  },
+  {
+    "file": "analysis/cropped_odometer.py",
+    "bytes": 19476,
+    "sha256": "70be0b920a898dec5d09267e151b5e03bac2d2535a09e7f5a4971ce6b31c0c91",
+    "functions": [
+      "def detect_cropped_display(image, detections):",
+      "def crop_region(image, box, left=0.0, right=0.0, return_transform=False):",
+      "def recognize_variants(crop, recognize):",
+      "def classify_cropped_display(crop):",
+      "def agreed_numeric_reading(",
+      "def extract_decimal_wheel(",
+      "def touches_image_boundary(image, candidate):",
+      "def build_cropped_result(",
+      "def read_cropped_odometer("
+    ]
+  },
+  {
+    "file": "analysis/odometer_localization.py",
+    "bytes": 7892,
+    "sha256": "f6ef1b4326cd409455dbe4ae1a20cd2140a1aeb673c5ff9e1a41362d6d295a73",
+    "functions": [
+      "def transform_points(points, matrix):",
+      "def inverse_transform_points(points, matrix):",
+      "def rotation_matrix(width, height, orientation):",
+      "def normalize_digit_box(box):",
+      "def rectify_window(",
+      "def locate_odometer_windows("
+    ]
+  },
+  {
+    "file": "analysis/digit_segmentation.py",
+    "bytes": 11096,
+    "sha256": "e8accd13395b312834f5d3b438d760d247440ffb60e1ebb8a9d279fb505ea2f6",
+    "functions": [
+      "def normalize_gray(image):",
+      "def create_binary_variants(gray):",
+      "def normalize_digit(image, width=32, height=48):",
+      "def find_digit_boundaries(gray, digit_count):",
+      "def analyze_digit_cell(cell):",
+      "def segment_digits(image, digit_count):",
+      "def normalize_adaptive_digit(glyph):",
+      "def extract_adaptive_glyph(cell, polarity=None):"
+    ]
+  },
+  {
+    "file": "analysis/digit_templates.py",
+    "bytes": 9399,
+    "sha256": "cad006854064ad3243252f3a54da60228be97d8d832f7b4b6801cfa22db634c2",
+    "functions": [
+      "def render_mechanical_digit(",
+      "def render_seven_segment_digit(",
+      "def build_mechanical_templates():",
+      "def build_digital_templates():",
+      "def get_digit_templates(family=\"all\"):",
+      "def template_statistics():",
+      "def load_real_templates(directory=None):",
+      "def eligible_real_templates(source_hash, family, catalog=None):"
+    ]
+  },
+  {
+    "file": "analysis/display_reconstruction.py",
+    "bytes": 10686,
+    "sha256": "6b57559dbcf24765e775daedbe3e4144f3ad15856eb54c94aa21f097ca554f80",
+    "functions": [
+      "def parse_candidate_reading(reading):",
+      "def select_reference_template(",
+      "def render_digit_cell(",
+      "def reconstruct_display(",
+      "def resize_reconstruction(reconstruction, target_image):",
+      "def generate_reconstruction_variants(",
+      "def bend_digit(mask, curvature):",
+      "def reconstruct_segment_digit(digit, geometry):",
+      "def render_adaptive_sequence(cells, masks, display_shape, gray=False):"
+    ]
+  },
+  {
+    "file": "analysis/visual_verification.py",
+    "bytes": 18701,
+    "sha256": "a61dde10431614daec46dea2223a112afeea4f72fb0316d7df0df4373da702da",
+    "functions": [
+      "def prepare_template_bank(family):",
+      "def shifted_variants(image):",
+      "def calculate_template_scores(",
+      "def rank_digit_candidates(",
+      "def verify_digit(",
+      "def restore_decimal_position(",
+      "def verify_odometer_candidate("
+    ]
+  },
+  {
+    "file": "analysis/visual_pipeline.py",
+    "bytes": 11594,
+    "sha256": "e96eaa29bacd2769bc1e9ef8de8bfc69e44ffc601ee1cdc602832ab4bdc73011",
+    "functions": [
+      "def emit_shadow_result(diagnostic):",
+      "def select_diagnostic_candidates(candidates, legacy_key=None):",
+      "def run_visual_shadow_candidates(candidates, legacy_key=None):",
+      "def run_visual_shadow("
+    ]
+  },
+  {
+    "file": "parsers/odometer.py",
+    "bytes": 19649,
+    "sha256": "ba7f90369721ef705999d29f39d9190cf16556f182b073cc8eb59523a84828f0",
+    "functions": [
+      "def confidence_level(score: Optional[float]) -> str:",
+      "def _field(",
+      "def _box_center(box: List[List[float]]) -> Tuple[float, float]:",
+      "def _box_height(box: List[List[float]]) -> float:",
+      "def _distance(c1: Tuple[float, float], c2: Tuple[float, float]) -> float:",
+      "def _clean_number(num_str: str) -> float:",
+      "def _is_plausible_trip(cand: Dict[str, Any]) -> bool:",
+      "def _is_merged_speedo_ticks(digits_only: str) -> bool:",
+      "def _eligible(c, labels, dial, kmh_y, image):",
+      "def _semantic_rank(c, labels):",
+      "def _strip_leading_speedo_tick(digits_only: str) -> Optional[str]:",
+      "def _drum_evidence(image, c, dial, labelled):",
+      "def parse_odometer("
+    ]
+  },
+  {
+    "file": "analog_deskew.py",
+    "bytes": 5865,
+    "sha256": "101fba86c58798162d5b8da6e16d6a2a42be3a8d151f2997df35971b8303e8e5",
+    "functions": [
+      "def rotate_bound(img: np.ndarray, angle_deg: float, return_transform: bool = False):",
+      "def estimate_drum_tilt_angle(dial_crop: np.ndarray) -> Optional[float]:",
+      "def enhance_analog_crop(crop: np.ndarray) -> np.ndarray:",
+      "def _upright_dial_anchor_score(detections: List[Dict[str, Any]], img_h: int) -> int:",
+      "def deskew_and_read_analog("
+    ]
+  },
+  {
+    "file": "analysis/digit_count.py",
+    "bytes": 2909,
+    "sha256": "e2eefafe2f760f2620342dad50a2b94e722254c27296d3c9e0c39710448de92a",
+    "functions": [
+      "def estimate_digit_count(image, minimum=3, maximum=7):"
+    ]
+  }
+]

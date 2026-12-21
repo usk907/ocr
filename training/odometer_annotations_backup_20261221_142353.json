@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "annotations": {
+    "25e9d0423a897bf090b41e68f35a593010502ff136fecada6886b2e88b0f78ea": {
+      "image": "C:\\Users\\kusha\\ocr\\dataset\\train\\train\\odo_0796.jpg",
+      "sha256": "25e9d0423a897bf090b41e68f35a593010502ff136fecada6886b2e88b0f78ea",
+      "width": 612,
+      "height": 816,
+      "bbox_xyxy": [
+        230,
+        333,
+        357,
+        484
+      ],
+      "rotation_degrees": 303,
+      "meter_type": "unknown",
+      "lighting": "unclear",
+      "approved": true,
+      "status": "approved"
+    }
+  }
+}

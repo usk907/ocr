@@ -1,0 +1,6 @@
+ODO V 23.jpg  P3  Orientation and recognition
+Inverted row. Alternate pass has whole digits but rolling end unresolved.
+Selected 0_input   Candidate 1784   Returned 1784
+Odometer extracted with medium confidence. Please verify the reading or retake the photo.
+main.py 182-235 run_best_pass
+Only original and quarter turns are directly tested. Try 180 degrees and local row rectification when anchors disagree.

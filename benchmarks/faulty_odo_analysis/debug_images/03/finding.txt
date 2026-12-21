@@ -1,0 +1,6 @@
+od12 - Copy.jpg  P3  Incomplete OCR
+CW retained whole digits only. Tenths unresolved.
+Selected 1_cw   Candidate 2009   Returned 2009
+Odometer data extracted successfully.
+main.py 111-124 run_ocr and 158-166 _is_confident_match
+A partial string can score highly. Check both display edges and retry a padded native-resolution crop before early exit.

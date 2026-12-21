@@ -1,0 +1,45 @@
+{
+  "archive": "C:\\Users\\kusha\\ocr\\dataset\\train.zip",
+  "archive_sha256": "a8f92ec3cf093560b5264496d5308f5d1ae454d7184840d3b91a563b563cddb7",
+  "image_entries": 878,
+  "unique_byte_hashes": 877,
+  "exact_duplicate_groups": [
+    [
+      "train/od12 - Copy.jpg",
+      "train/od12.jpg"
+    ]
+  ],
+  "invalid_image_headers": [],
+  "benchmark20_manifest": "C:\\Users\\kusha\\ocr\\OdoOCR_Hybrid_Colab\\manifests\\custom_test_20.json",
+  "benchmark20_manifest_sha256": "66cdb712df31b4a873fab685603c60f3deec39a567879e46302e936c1062b5df",
+  "benchmark20_entries": 20,
+  "located_models": [
+    {
+      "path": "C:\\Users\\kusha\\ocr\\.venv\\Lib\\site-packages\\rapidocr\\models\\PP-OCRv6_det_small.onnx",
+      "bytes": 9929594,
+      "sha256": "090f04abcd9d9a7498bc4ebf677e4cb9bdce1fe4197ddb7e529f1ef44e1ff94f"
+    },
+    {
+      "path": "C:\\Users\\kusha\\ocr\\.venv\\Lib\\site-packages\\rapidocr\\models\\PP-OCRv6_rec_small.onnx",
+      "bytes": 21234383,
+      "sha256": "6f327246b50388f3c176ae304bd95767ea6dc0c9ae92153ef8cbe210b3c14884"
+    },
+    {
+      "path": "C:\\Users\\kusha\\ocr\\runs\\odo_detector\\weights\\best.onnx",
+      "bytes": 10663410,
+      "sha256": "aaace1eb63e3fa8739b8f01fe8d002e508a29800bde64d802647757978cbe845"
+    },
+    {
+      "path": "C:\\Users\\kusha\\ocr\\experiments\\specialized_ocr\\openocr_rec_model.onnx",
+      "bytes": 25138527,
+      "sha256": "2cebf56ec416d97a3a656337ae026502fbb95be11400c2ec8df512404f225085"
+    }
+  ],
+  "requested_best_pt": "Not located by initial recursive workspace model discovery; explicit supplied path required",
+  "source_inspected": [
+    "training/annotation_tool/detector_serve.py",
+    "training/manifests/duplicate_groups.json",
+    "OdoOCR_Hybrid_Colab/manifests/custom_test_20.json"
+  ],
+  "note": "No original dataset extracted, modified or used for annotations. OpenOCR experimental artifact is not assumed to be user fine-tuned export."
+}

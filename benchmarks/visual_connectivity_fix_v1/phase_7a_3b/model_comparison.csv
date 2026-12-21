@@ -1,0 +1,8 @@
+model,state,bytes,windows,unique_images,reference_raw_digit_matches,reference_status,init_seconds,inference_ms_mean,inference_ms_max,init_peak_bytes,peak_bytes,threads,reason
+wheels-v1,downloaded_and_executed,2264691,49,29,3,provisional; candidate windows may be clipped or unrelated,0.012741000013193116,1.0288000024845634,2.228199999080971,79278080,91439104,2,
+wheels-v2,downloaded_and_executed,6102872,49,29,2,provisional; candidate windows may be clipped or unrelated,0.022178399987751618,2.8342204103103783,5.148000025656074,85557248,98308096,2,
+wheels-v3,downloaded_and_executed,6102872,49,29,3,provisional; candidate windows may be clipped or unrelated,0.018736900005023926,3.0423959168339416,5.2152000134810805,85630976,98193408,2,
+lcd,downloaded_and_executed,14483509,20,11,0,provisional; candidate windows may be clipped or unrelated,3.3677710000192747,16.62240000005113,84.25089999218471,280145920,290390016,2,
+openocr,downloaded_and_executed,25138527,69,40,16,provisional; candidate windows may be clipped or unrelated,0.08789049999904819,13.95072173993643,15.829999989364296,119173120,119173120,2,
+meter-ocr,investigated_excluded,,,,,,,,,,,,no repository license found; TFLite runtime absent
+Odometer_Reading_Extraction,investigated_excluded,,,,,,,,,,,,weights license unclear; Drive endpoint returned HTML; legacy Keras dependencies absent

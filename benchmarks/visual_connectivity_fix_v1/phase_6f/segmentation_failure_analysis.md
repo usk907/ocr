@@ -1,0 +1,3 @@
+# Segmentation failure analysis
+
+Phase 6E per-digit artifacts show the selected region candidate can have complete geometric segmentation but poor template agreement. In od51 the trace contains an OCR full-frame `816064` hypothesis and selected region reading `190918`; their different physical/crop windows prevent attributing disagreements to segmentation alone. CW six-position crop proposals had low margins and zero reliable digit matches in prior logs. New diagnostic projections/count alternatives are saved under `debug_images/`. Generic OpenCV font templates are a plausible mismatch for photographed mechanical drum fonts. Decimal-wheel placement remains untested. This small selected set does not establish accuracy.

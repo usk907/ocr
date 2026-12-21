@@ -1,0 +1,6 @@
+ODO V 17.jpg  P0  Digit recognition
+Faint LCD lost a digit and changed others.
+Selected 3_adaptive   Candidate 9590   Returned 9590
+Odometer data extracted successfully.
+main.py 111-124 run_ocr
+Character substitutions persist despite token confidence. Compare aligned glyphs across local contrast variants and review disagreements.

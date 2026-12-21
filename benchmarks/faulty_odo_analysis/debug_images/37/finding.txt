@@ -1,0 +1,6 @@
+od92.jpg  P1  Merged speed markings
+Rotated scale 50 and 70 joined. Dim lower LCD missed.
+Selected 2_ccw   Candidate 5070   Returned 5070
+Odometer extracted with medium confidence. Please verify the reading or retake the photo.
+parsers/odometer.py 83-93 _is_merged_speedo_ticks and 349-366 parse_odometer
+The four-digit adjacent-tick test misses longer or skipped ticks. Check radial position and neighboring scale labels before ranking.

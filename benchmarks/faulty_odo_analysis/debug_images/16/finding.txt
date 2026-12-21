@@ -1,0 +1,6 @@
+od41.jpg  P3  Digit recognition
+Upper and lower drum edges overlap. Adaptive leading digit uncertain.
+Selected 3_adaptive   Candidate 25183   Returned 25183
+Odometer extracted with medium confidence. Please verify the reading or retake the photo.
+main.py 111-124 run_ocr
+Character substitutions persist despite token confidence. Compare aligned glyphs across local contrast variants and review disagreements.

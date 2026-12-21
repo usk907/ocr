@@ -1,0 +1,6 @@
+ODO V 14.jpg  P0  Tenths classified whole
+CW recognized all digits but returned ten times distance.
+Selected 1_cw   Candidate 390094   Returned 390094
+Odometer data extracted successfully.
+analysis/decimal_wheel.py 352-360 analyze_decimal_wheel
+Uniform core statistics can miss a contrasting end wheel. Compare expanded cell boundaries and polarity before whole acceptance.

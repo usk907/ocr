@@ -1,0 +1,16 @@
+Source file,Function,Called by,Calls,Input,Output,Execution condition,Integration status,Identified issue
+main.py,analyze_image,FastAPI client,"resolve_image_or_url,decode_and_resize,detect_lighting,run_best_pass,status builder",request upload/URL,JSON dict,POST /analyze,Connected and executed,
+analysis/reliability.py,read_dashboard,main.run_best_pass,"orientation trials,adaptive,deskew,recovery,validate,shadow",BGR ndarray,"detections,fields,pass",odometer parser,Connected; shadow conditional,orientation 0 + full family only
+analysis/visual_pipeline.py,run_visual_shadow,reliability.read_dashboard,"locate_odometer_windows,verify_odometer_candidate",image+detections+reading,diagnostic list,env=1 and valid linked proposal,Conditionally executed,only linked candidates; exceptions swallowed
+analysis/odometer_localization.py,locate_odometer_windows,visual_pipeline,"rectify_window,normalize_digit_box",same-frame detection boxes,proposal crops,valid 3-7 digit numeric detections,Connected conditional,no provenance mapping
+analysis/visual_verification.py,verify_odometer_candidate,visual_pipeline,"segment_digits,templates,reconstruct",localized crop+OCR reading,scores/diagnostics,valid crop,Connected conditional,prediction supplies expected digit count
+analysis/digit_segmentation.py,segment_digits,visual_verification,normalize_digit,"crop,count",cells,candidate digit count,Connected conditional,cannot recover different count
+analysis/digit_templates.py,get_digit_templates,visual_verification/reconstruction,render mechanical/digital template banks,family,cached templates,family request,Connected conditional,synthetic generic fonts
+analysis/display_reconstruction.py,reconstruct_display,visual_verification,get_digit_templates,candidate reading,synthetic ndarray,candidate parse valid,Connected conditional,not used to independently discover reading
+analysis/cropped_odometer.py,read_cropped_odometer,reliability,detect/crop/recognize/classify/validate,image+detections,fields tuple,fallback trigger,Connected conditional,bypasses shadow on early return
+analysis/decimal_wheel.py,analyze_decimal_wheel,parsers.odometer.parse_odometer,wheel evidence,"image,box,detections",status/confidence,eligible 6-digit candidate,Connected conditional,source classifier risk
+analysis/dashboard.py,"geometry,parse_reading",reliability/parser,geometry calculations,detection,tuple/reading,various,Connected,some exported helpers unused by legacy path
+analysis/validation.py,format_response,main v2 API,validation pipeline,result dict,formatted dict,/v2/analyze only,Not used by /analyze,separate v2 route
+analysis/engine.py,DashboardAnalyzer,main registry v2,pipeline detector,image ndarray,result,/v2/analyze,Separate API route,not legacy /analyze
+analog_deskew.py,"estimate_drum_tilt_angle,rotate_bound,enhance_analog_crop",reliability,deskew transforms,crop,image,low confidence fallback,Connected conditional,deskew candidate image not retained on Trial
+server_config.py,verify_api_key,FastAPI dependency,none,header,None,routes,Connected,auth no-op locally

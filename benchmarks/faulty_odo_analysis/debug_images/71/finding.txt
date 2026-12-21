@@ -1,0 +1,6 @@
+ODO VIK 028.jpg  P1  Pass selection
+CW found exact total. Horizontal text vote preferred inverted clock fragment. Redo.
+Selected 0_input   Candidate 21   Returned None
+Odometer reading confidence is too low. Please retake the photo clearly with better lighting and no glare.
+main.py 143-166 _pass_rank and run_best_pass 182-262
+Orientation and confidence can outweigh repeated full readings. Compare same-region coverage and agreement before accepting a shorter or conflicting string.

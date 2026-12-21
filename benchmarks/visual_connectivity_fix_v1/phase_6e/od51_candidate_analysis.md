@@ -1,0 +1,7 @@
+# od51 multi-candidate analysis
+
+The enabled API trace collected 9 eligible candidates; 2 duplicate variants were removed; 3 candidates were skipped by the bound; 8 candidate-family comparisons were returned across 8 candidate-window pairs (see budget CSV). OCR logs include CW `816064`, CCW `7909`, and upside-down alternatives; the legacy winner remains selected by existing `choose()` and final API output remains null/redo. Candidate-level comparisons are in `candidate_comparison.csv`; per-digit scores/margins and alternatives are in `per_digit_comparison.csv`.
+
+The CW 816064 hypothesis remains whole-number classified by the existing decimal wheel classifier, so it does not establish 81606.4. Visual scores are low/uncertain with no reliable digit evidence in previously isolated CW checks. The current generic template bank is not calibrated to this mechanical window. Competing orientation detections can include unrelated dial content; budget skips are enumerated. Similarity is not probability or recognition accuracy.
+
+Diagnostic output includes 8 verification results across 8 candidate-window pairs, 46 per-digit records, 2 duplicate variants and 3 budget skips. The CW `816064` trial is present in OCR evidence but is not the final selected candidate; the region-family selected winner remains `190918` in the trace. The correct six-digit hypothesis was therefore available as a competing OCR trial but no independent visual score established it. Template agreement is weak and all matches are unreliable.

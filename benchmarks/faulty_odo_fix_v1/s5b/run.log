@@ -1,0 +1,17 @@
+[INFO] 2026-12-15 16:37:30,298 [RapidOCR] base.py:23: Using engine_name: onnxruntime
+[INFO] 2026-12-15 16:37:30,382 [RapidOCR] download_file.py:60: File exists and is valid: C:\Users\kusha\ocr\.venv\Lib\site-packages\rapidocr\models\PP-OCRv6_det_small.onnx
+[INFO] 2026-12-15 16:37:30,383 [RapidOCR] main.py:63: Using C:\Users\kusha\ocr\.venv\Lib\site-packages\rapidocr\models\PP-OCRv6_det_small.onnx
+[INFO] 2026-12-15 16:37:30,753 [RapidOCR] base.py:23: Using engine_name: onnxruntime
+[INFO] 2026-12-15 16:37:30,784 [RapidOCR] download_file.py:60: File exists and is valid: C:\Users\kusha\ocr\.venv\Lib\site-packages\rapidocr\models\PP-OCRv6_rec_small.onnx
+[INFO] 2026-12-15 16:37:30,784 [RapidOCR] main.py:63: Using C:\Users\kusha\ocr\.venv\Lib\site-packages\rapidocr\models\PP-OCRv6_rec_small.onnx
+dev 1 43520.9 0.941 247.2 None
+dev 2 41291.3 2.367 322.8 None
+dev 3 104648 1.18 322.8 None
+dev 4 38591.3 2.216 353.3 None
+dev 5 39009.4 1.098 353.3 None
+dev 6 20320 1.357 353.3 None
+dev 7 35916 1.652 353.3 None
+dev 8 13145 1.343 353.3 None
+dev 9 58505.1 2.51 353.3 None
+dev 10 24940 1.86 395.2 None
+dev 11 13140 1.565 395.2 None

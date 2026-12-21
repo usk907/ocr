@@ -1,0 +1,6 @@
+ODO VIK 015.jpg  P0  Deskew angle selection
+Correct digits at +25 lost during angle selection. Selected 02159.
+Selected 7_deskew-12.0   Candidate 2159   Returned 2159
+Odometer data extracted successfully.
+analog_deskew.py 128-150 deskew_and_read_analog
+Angle comparison uses image-free parsing and anchors. Re-evaluate competing angles with raw crops before discarding them.

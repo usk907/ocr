@@ -1,0 +1,6 @@
+ODO V 37.jpg  P0  Incomplete OCR
+Trip retained. First 1 omitted on lower row.
+Selected 0_input   Candidate 14187   Returned 14187
+Odometer data extracted successfully.
+main.py 111-124 run_ocr and 158-166 _is_confident_match
+A partial string can score highly. Check both display edges and retry a padded native-resolution crop before early exit.

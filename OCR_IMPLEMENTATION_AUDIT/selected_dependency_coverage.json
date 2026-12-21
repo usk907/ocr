@@ -1,0 +1,47 @@
+[
+  {
+    "path": ".venv/Lib/site-packages/rapidocr/config.yaml",
+    "lines": 183,
+    "sha256": "9254b799ce02f41f4f1825fae9b800ccd5c49281ab6b3af57cded4d9d0d021ae"
+  },
+  {
+    "path": ".venv/Lib/site-packages/rapidocr/default_models.yaml",
+    "lines": 1593,
+    "sha256": "90e0159dead16c21adbf000014a46043c981ae097f041d92d8b19a52c2f2ed9a"
+  },
+  {
+    "path": ".venv/Lib/site-packages/rapidocr/ch_ppocr_rec/main.py",
+    "lines": 183,
+    "sha256": "4540acd12a614502a22e6aa1264b91383ebaab9e8d1838e1954fc470e7c4cfb8"
+  },
+  {
+    "path": ".venv/Lib/site-packages/rapidocr/ch_ppocr_rec/typings.py",
+    "lines": 78,
+    "sha256": "85ccfce4690fb9a442a99b9a0497d324a1ada0343a88ae7b54e427196d059faa"
+  },
+  {
+    "path": ".venv/Lib/site-packages/rapidocr/ch_ppocr_rec/utils.py",
+    "lines": 197,
+    "sha256": "562d2af5baa584da11609bbf6b8e5d14565f27c108145adc0fdd9045566c8347"
+  },
+  {
+    "path": ".venv/Lib/site-packages/rapidocr/ch_ppocr_rec/__init__.py",
+    "lines": 7,
+    "sha256": "b96427ed3a4dd9652849aab959ee4d7a61e2e1cfc68a8a94caf3aaca9a7fcd9d"
+  },
+  {
+    "path": ".venv/Lib/site-packages/rapidocr/inference_engine/onnxruntime/main.py",
+    "lines": 121,
+    "sha256": "743b23a6c42d29e7aaf276ffcf40f3f5abb60458e6966007dca21306f01cd1ab"
+  },
+  {
+    "path": ".venv/Lib/site-packages/rapidocr/inference_engine/onnxruntime/provider_config.py",
+    "lines": 203,
+    "sha256": "6671aa43d720a3f4093e8eb5a5e89c05a94803aa8bbd04ced2a82246056e06f1"
+  },
+  {
+    "path": ".venv/Lib/site-packages/rapidocr/inference_engine/onnxruntime/__init__.py",
+    "lines": 6,
+    "sha256": "96136f90755258140f4da0878eb07ffdb0394091478aa5174abaa17221653b54"
+  }
+]

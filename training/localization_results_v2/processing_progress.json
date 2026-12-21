@@ -1,0 +1,22 @@
+{
+  "run_id": "pilot10_20261217",
+  "processed_images": 10,
+  "complete": true,
+  "batch_size": 10,
+  "images": [
+    "od1.jpg",
+    "od32.jpg",
+    "ODO V 1.jpg",
+    "ODO V 14.jpg",
+    "odo_0056.jpg",
+    "od15.jpg",
+    "ODO V 10.jpg",
+    "ODO V 17.jpg",
+    "ODO V 6.jpg",
+    "ODO VIK 040.jpg"
+  ],
+  "pilot_gate": "failed_manual_preview_review",
+  "accepted_localizations": 0,
+  "expansion_to_50_started": false,
+  "reason": "Initial 10 previews contain false/partial candidates; review before expanding."
+}

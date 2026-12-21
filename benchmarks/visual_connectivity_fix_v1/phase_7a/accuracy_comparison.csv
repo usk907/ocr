@@ -1,0 +1,108 @@
+image,source,expected,prediction,exact_numeric,exact_raw_digits,digit_count_correct,decimal_placement_correct,cer,blank,redo,review,confidence,level,accepted,accepted_correct,exception
+od1.jpg,faulty_customer,15121.4,161214,False,False,True,False,0.16666666666666666,False,False,False,0.94,high,True,False,False
+od11.jpg,faulty_customer,23892.7,23892.7,True,True,True,True,0.0,False,False,True,0.79,medium,False,False,False
+od13.jpg,faulty_customer,24914,24914,True,True,True,True,0.0,False,False,True,0.83,medium,False,False,False
+od15.jpg,faulty_customer,055528,825550,False,False,True,True,0.6666666666666666,False,False,True,0.87,medium,False,False,False
+od16.jpg,faulty_customer,43520.9,43520.9,True,True,True,True,0.0,False,False,True,0.87,medium,False,False,False
+od32.jpg,faulty_customer,31794.9,114,False,False,False,False,0.6666666666666666,False,False,True,0.83,medium,False,False,False
+od36.jpg,faulty_customer,31593.4,31593.4,True,True,True,True,0.0,False,False,True,0.87,medium,False,False,False
+od37.jpg,faulty_customer,41291.3,41291.3,True,True,True,True,0.0,False,False,True,0.87,medium,False,False,False
+od39.jpg,faulty_customer,104648,104648,True,True,True,True,0.0,False,False,True,0.83,medium,False,False,False
+od44.jpg,faulty_customer,90365.7,,False,False,False,,1.0,True,True,True,,,False,False,False
+od51.jpg,faulty_customer,81606.4,,False,False,False,,1.0,True,True,True,,,False,False,False
+od7.jpg,faulty_customer,60844.8,,False,False,False,,1.0,True,False,True,,,False,False,True
+od70.jpg,faulty_customer,55261.8,55261.8,True,True,True,True,0.0,False,False,True,0.854,medium,False,False,False
+od80.jpg,faulty_customer,18455.5,,False,False,False,,1.0,True,True,True,,,False,False,False
+od86...jpg,faulty_customer,197305,197305,True,True,True,True,0.0,False,False,True,0.79,medium,False,False,False
+od89.jpg,faulty_customer,38591.3,38591.3,True,True,True,True,0.0,False,False,True,0.83,medium,False,False,False
+od92.jpg,faulty_customer,035904,,False,False,False,,1.0,True,True,True,,,False,False,False
+od98.jpg,faulty_customer,100372,100372,True,True,True,True,0.0,False,False,True,0.754,medium,False,False,False
+ODO V 1.jpg,faulty_customer,14257.4,14251.7,False,False,True,True,0.3333333333333333,False,False,True,0.742,medium,False,False,False
+ODO V 10.jpg,faulty_customer,65165,80010,False,False,True,True,1.0,False,False,True,0.83,medium,False,False,False
+ODO V 14.jpg,faulty_customer,39009.4,390094,False,True,True,False,0.0,False,False,True,0.83,medium,False,False,False
+ODO V 15.jpg,faulty_customer,12571.4,,False,False,False,,1.0,True,False,True,,,False,False,False
+ODO V 17.jpg,faulty_customer,035904,6560,False,False,False,True,0.6666666666666666,False,False,True,0.79,medium,False,False,False
+ODO V 22.jpg,faulty_customer,29675.1,429675,False,False,True,False,0.3333333333333333,False,False,True,0.87,medium,False,False,False
+ODO V 31.jpg,faulty_customer,20320,20320,True,True,True,True,0.0,False,False,True,0.891,medium,False,False,False
+ODO V 32.jpg,faulty_customer,679,,False,False,False,,1.0,True,True,True,,,False,False,False
+ODO V 33.jpg,faulty_customer,035916,35916,True,False,False,True,0.16666666666666666,False,False,True,0.87,medium,False,False,False
+ODO V 37.jpg,faulty_customer,114187,114187,True,True,True,True,0.0,False,False,True,0.83,medium,False,False,False
+ODO V 44.jpg,faulty_customer,36970,36970,True,True,True,True,0.0,False,False,True,0.86,medium,False,False,False
+ODO V 45.jpg,faulty_customer,13145,13145,True,True,True,True,0.0,False,False,True,0.829,medium,False,False,False
+ODO V 47.jpg,faulty_customer,58505.1,58505,False,False,False,False,0.16666666666666666,False,False,True,0.79,medium,False,False,False
+ODO V 5.jpg,faulty_customer,177127,177127,True,True,True,True,0.0,False,False,True,0.83,medium,False,False,False
+ODO V 6.jpg,faulty_customer,227080,27080,False,False,False,True,0.16666666666666666,False,False,True,0.83,medium,False,False,False
+ODO VIK 012.jpg,faulty_customer,24940,24940,True,True,True,True,0.0,False,False,True,0.812,medium,False,False,False
+ODO VIK 015.jpg,faulty_customer,172159,,False,False,False,,1.0,True,True,True,,,False,False,False
+ODO VIK 016.jpg,faulty_customer,02781.5,2781.5,True,False,False,False,0.16666666666666666,False,False,False,0.97,high,True,True,False
+ODO VIK 017.jpg,faulty_customer,100372,100372,True,True,True,True,0.0,False,False,True,0.83,medium,False,False,False
+ODO VIK 028.jpg,faulty_customer,54443,54443,True,True,True,True,0.0,False,False,False,0.91,high,True,True,False
+odo vik 033.jpg,faulty_customer,104709,104709,True,True,True,True,0.0,False,False,True,0.86,medium,False,False,False
+ODO VIK 036.jpg,faulty_customer,71548.5,715486,False,False,True,False,0.16666666666666666,False,False,True,0.79,medium,False,False,False
+ODO VIK 040.jpg,faulty_customer,11773,1017,False,False,False,True,0.6,False,False,True,0.79,medium,False,False,False
+ODO VIK 047.jpg,faulty_customer,13140,13140,True,True,True,True,0.0,False,False,True,0.83,medium,False,False,False
+ODO VIK 08.jpg,faulty_customer,56911.1,256911,False,False,True,False,0.3333333333333333,False,False,True,0.899,medium,False,False,False
+odo_0030.jpg,validation128,99462,99462,True,True,True,True,0.0,False,False,False,0.91,high,True,True,False
+odo_0048.jpg,validation128,24222.2,24222.2,True,True,True,True,0.0,False,False,True,0.87,medium,False,False,False
+odo_0054.jpg,validation128,13302.7,13302.7,True,True,True,True,0.0,False,False,False,0.97,high,True,True,False
+odo_0055.jpg,validation128,75196.7,75196.7,True,True,True,True,0.0,False,False,True,0.87,medium,False,False,False
+odo_0056.jpg,validation128,75231.1,75231,False,False,False,False,0.16666666666666666,False,False,True,0.83,medium,False,False,False
+odo_0065.jpg,validation128,62660.5,62660,False,False,False,False,0.16666666666666666,False,False,True,0.79,medium,False,False,False
+odo_0074.jpg,validation128,15921,1592,False,False,False,True,0.2,False,False,True,0.79,medium,False,False,False
+odo_0075.jpg,validation128,16083,,False,False,False,,1.0,True,True,True,,,False,False,False
+odo_0105.jpg,validation128,39132.1,23913.2,False,False,True,True,0.3333333333333333,False,False,True,0.83,medium,False,False,False
+odo_0106.jpg,validation128,39176.2,39176,False,False,False,False,0.16666666666666666,False,False,True,0.79,medium,False,False,False
+odo_0139.jpg,validation128,60452.1,60452,False,False,False,False,0.16666666666666666,False,False,False,0.97,high,True,False,False
+odo_0149.jpg,validation128,19845,19845,True,True,True,True,0.0,False,False,True,0.87,medium,False,False,False
+odo_0159.jpg,validation128,15926.1,159261,False,True,True,False,0.0,False,False,False,0.926,high,True,False,False
+odo_0160.jpg,validation128,15960.1,15960,False,False,False,False,0.16666666666666666,False,False,True,0.79,medium,False,False,False
+odo_0166.jpg,validation128,58645,58649,False,False,True,True,0.2,False,False,True,0.79,medium,False,False,False
+odo_0167.jpg,validation128,58663,58663,True,True,True,True,0.0,False,False,True,0.79,medium,False,False,False
+odo_0168.jpg,validation128,58715,80110,False,False,True,True,0.8,False,False,True,0.754,medium,False,False,False
+odo_0171.jpg,validation128,157622,,False,False,False,,1.0,True,True,True,,,False,False,False
+odo_0217.jpg,validation128,1322,1213,False,False,True,True,0.75,False,False,True,0.79,medium,False,False,False
+odo_0269.jpg,validation128,65173,65173,True,True,True,True,0.0,False,False,True,0.84,medium,False,False,False
+odo_0273.jpg,validation128,88024.7,48802.4,False,False,True,True,0.3333333333333333,False,False,True,0.83,medium,False,False,False
+odo_0275.jpg,validation128,055757,,False,False,False,,1.0,True,True,True,,,False,False,False
+odo_0276.jpg,validation128,055808,55808,True,False,False,True,0.16666666666666666,False,False,True,0.83,medium,False,False,False
+odo_0282.jpg,validation128,89517,89517,True,True,True,True,0.0,False,False,True,0.79,medium,False,False,False
+odo_0283.jpg,validation128,89579,89579,True,True,True,True,0.0,False,False,True,0.86,medium,False,False,False
+odo_0285.jpg,validation128,89651,5968,False,False,False,True,0.6,False,False,True,0.79,medium,False,False,False
+odo_0309.jpg,validation128,44521.1,44521,False,False,False,False,0.16666666666666666,False,False,False,0.952,high,True,False,False
+odo_0348.jpg,validation128,65473.2,65473,False,False,False,False,0.16666666666666666,False,False,True,0.79,medium,False,False,False
+odo_0349.jpg,validation128,65492.6,65492.6,True,True,True,True,0.0,False,False,True,0.79,medium,False,False,False
+odo_0365.jpg,validation128,50572.5,50572.5,True,True,True,True,0.0,False,False,False,0.97,high,True,True,False
+odo_0368.jpg,validation128,32292.4,322924,False,True,True,False,0.0,False,False,True,0.83,medium,False,False,False
+odo_0428.jpg,validation128,99520,99520,True,True,True,True,0.0,False,False,True,0.87,medium,False,False,False
+odo_0445.jpg,validation128,24222.2,24222.2,True,True,True,True,0.0,False,False,False,0.97,high,True,True,False
+odo_0446.jpg,validation128,24272.1,24272,False,False,False,False,0.16666666666666666,False,False,True,0.79,medium,False,False,False
+odo_0447.jpg,validation128,24325.4,24325.4,True,True,True,True,0.0,False,False,False,0.97,high,True,True,False
+odo_0451.jpg,validation128,13302.7,13302.7,True,True,True,True,0.0,False,False,True,0.83,medium,False,False,False
+odo_0453.jpg,validation128,75231.1,7523.1,False,False,False,False,0.16666666666666666,False,False,True,0.83,medium,False,False,False
+odo_0454.jpg,validation128,75260.6,75260.6,True,True,True,True,0.0,False,False,True,0.83,medium,False,False,False
+odo_0462.jpg,validation128,62660.5,62660,False,False,False,False,0.16666666666666666,False,False,True,0.79,medium,False,False,False
+odo_0472.jpg,validation128,15950,15950,True,True,True,True,0.0,False,False,True,0.86,medium,False,False,False
+odo_0503.jpg,validation128,39176.2,39176,False,False,False,False,0.16666666666666666,False,False,True,0.79,medium,False,False,False
+odo_0504.jpg,validation128,39221.1,39221,False,False,False,False,0.16666666666666666,False,False,False,0.97,high,True,False,False
+odo_0536.jpg,validation128,60452.1,60452,False,False,False,False,0.16666666666666666,False,False,True,0.86,medium,False,False,False
+odo_0547.jpg,validation128,20105,20105,True,True,True,True,0.0,False,False,True,0.87,medium,False,False,False
+odo_0557.jpg,validation128,15960.1,5960,False,False,False,False,0.3333333333333333,False,False,True,0.79,medium,False,False,False
+odo_0564.jpg,validation128,58663,,False,False,False,,1.0,True,True,True,,,False,False,False
+odo_0566.jpg,validation128,58729,58729,True,True,True,True,0.0,False,False,True,0.83,medium,False,False,False
+odo_0568.jpg,validation128,68377,68377,True,True,True,True,0.0,False,False,True,0.79,medium,False,False,False
+odo_0569.jpg,validation128,157655,157655,True,True,True,True,0.0,False,False,False,0.94,high,True,True,False
+odo_0615.jpg,validation128,1371,1371,True,True,True,True,0.0,False,False,True,0.79,medium,False,False,False
+odo_0667.jpg,validation128,65259,65259,True,True,True,True,0.0,False,False,True,0.86,medium,False,False,False
+odo_0671.jpg,validation128,88015.3,,False,False,False,,1.0,True,True,True,,,False,False,False
+odo_0672.jpg,validation128,88124.6,88124.6,True,True,True,True,0.0,False,False,True,0.854,medium,False,False,False
+odo_0673.jpg,validation128,055808,808550,False,False,True,True,0.6666666666666666,False,False,True,0.83,medium,False,False,False
+odo_0674.jpg,validation128,055816,81855,False,False,False,True,0.8333333333333334,False,False,True,0.83,medium,False,False,False
+odo_0680.jpg,validation128,89579,89579,True,True,True,True,0.0,False,False,True,0.83,medium,False,False,False
+odo_0681.jpg,validation128,89615,89515,False,False,True,True,0.2,False,False,True,0.83,medium,False,False,False
+odo_0682.jpg,validation128,89647,89647,True,True,True,True,0.0,False,False,True,0.86,medium,False,False,False
+odo_0706.jpg,validation128,44521.1,44521,False,False,False,False,0.16666666666666666,False,False,True,0.87,medium,False,False,False
+odo_0707.jpg,validation128,44580.7,44580,False,False,False,False,0.16666666666666666,False,False,True,0.79,medium,False,False,False
+odo_0722.jpg,validation128,31945.7,31945,False,False,False,False,0.16666666666666666,False,False,True,0.79,medium,False,False,False
+odo_0763.jpg,validation128,50619.6,50619,False,False,False,False,0.16666666666666666,False,False,True,0.79,medium,False,False,False
+odo_0764.jpg,validation128,32259.9,,False,False,False,,1.0,True,True,True,,,False,False,False
+odo_0765.jpg,validation128,32292.4,32292.4,True,True,True,True,0.0,False,False,False,0.97,high,True,True,False

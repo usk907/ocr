@@ -1,0 +1,30 @@
+{
+  "mode": "rapidocr_baseline",
+  "pipeline_policy": "legacy",
+  "dataset_root": "/absolute/local/dataset",
+  "manifest": "manifests/custom_test_20.json",
+  "output": "/absolute/local/results/new_run",
+  "full_dataset": false,
+  "authorize_full_878": false,
+  "rapidocr": {
+    "det_path": "/absolute/local/PP-OCRv6_det_small.onnx",
+    "rec_path": "/absolute/local/PP-OCRv6_rec_small.onnx",
+    "cls_path": "/absolute/local/ch_ppocr_mobile_v2.0_cls_mobile.onnx"
+  },
+  "yolo": {
+    "path": "/absolute/local/trained_yolo26n.pt",
+    "confidence": 0.35,
+    "iou": 0.45,
+    "classes": [
+      0
+    ],
+    "device": "cpu"
+  },
+  "openocr": {
+    "path": "/absolute/local/finetuned_openocr.onnx",
+    "dictionary": "/absolute/local/matching_dict.txt",
+    "height": 48,
+    "min_width": 320,
+    "output_kind": "probabilities"
+  }
+}

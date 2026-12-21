@@ -1,0 +1,6 @@
+ODO VIK 08.jpg  P1  Scale attached to drums
+Scale 2 merged after 40 prefix. Deskew also lost trailing cells.
+Selected 6_deskew25.0   Candidate 25691   Returned 25691
+Odometer extracted with medium confidence. Please verify the reading or retake the photo.
+parsers/odometer.py 96-108 _strip_leading_speedo_tick
+Prefix cleanup misses single scale digits. Re-read the rectangular drum window separately.

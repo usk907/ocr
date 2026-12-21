@@ -1,0 +1,6 @@
+od87.jpg  P3  Unresolved visual reference
+Small tilted drums. Visual estimate needs independent confirmation.
+Selected 0_input   Candidate 64686.4   Returned 64686.4
+Odometer data extracted successfully.
+main.py 111-124 run_ocr
+Obtain a second visual label or recapture before scoring.

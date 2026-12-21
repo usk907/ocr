@@ -1,0 +1,1726 @@
+{
+ "id": 27,
+ "image": "dataset\\faulty_odo\\od70.jpg",
+ "sha256": "6d50cd92ded7f8587db05715e3f40234ba78c7674e391daebda77a6ee90fc271",
+ "width": 612,
+ "height": 816,
+ "passes": [
+  {
+   "angle": null,
+   "detections": [
+    {
+     "text": "80",
+     "confidence": 0.998,
+     "box": [
+      [
+       237.0,
+       364.0
+      ],
+      [
+       290.0,
+       361.0
+      ],
+      [
+       293.0,
+       412.0
+      ],
+      [
+       240.0,
+       415.0
+      ]
+     ]
+    },
+    {
+     "text": "60",
+     "confidence": 1.0,
+     "box": [
+      [
+       133.0,
+       404.0
+      ],
+      [
+       185.0,
+       391.0
+      ],
+      [
+       196.0,
+       437.0
+      ],
+      [
+       144.0,
+       449.0
+      ]
+     ]
+    },
+    {
+     "text": "100",
+     "confidence": 0.999,
+     "box": [
+      [
+       335.0,
+       408.0
+      ],
+      [
+       393.0,
+       400.0
+      ],
+      [
+       399.0,
+       444.0
+      ],
+      [
+       342.0,
+       452.0
+      ]
+     ]
+    },
+    {
+     "text": "3",
+     "confidence": 1.0,
+     "box": [
+      [
+       215.0,
+       434.0
+      ],
+      [
+       233.0,
+       434.0
+      ],
+      [
+       233.0,
+       456.0
+      ],
+      [
+       215.0,
+       456.0
+      ]
+     ]
+    },
+    {
+     "text": "8",
+     "confidence": 0.999,
+     "box": [
+      [
+       308.0,
+       450.0
+      ],
+      [
+       338.0,
+       450.0
+      ],
+      [
+       338.0,
+       481.0
+      ],
+      [
+       308.0,
+       481.0
+      ]
+     ]
+    },
+    {
+     "text": "EC",
+     "confidence": 0.892,
+     "box": [
+      [
+       57.0,
+       495.0
+      ],
+      [
+       76.0,
+       497.0
+      ],
+      [
+       73.0,
+       528.0
+      ],
+      [
+       53.0,
+       526.0
+      ]
+     ]
+    },
+    {
+     "text": "40",
+     "confidence": 1.0,
+     "box": [
+      [
+       90.0,
+       486.0
+      ],
+      [
+       135.0,
+       478.0
+      ],
+      [
+       143.0,
+       518.0
+      ],
+      [
+       98.0,
+       527.0
+      ]
+     ]
+    },
+    {
+     "text": "255261",
+     "confidence": 0.962,
+     "box": [
+      [
+       125.0,
+       480.0
+      ],
+      [
+       306.0,
+       437.0
+      ],
+      [
+       317.0,
+       482.0
+      ],
+      [
+       136.0,
+       526.0
+      ]
+     ]
+    },
+    {
+     "text": "im",
+     "confidence": 0.621,
+     "box": [
+      [
+       316.0,
+       500.0
+      ],
+      [
+       350.0,
+       494.0
+      ],
+      [
+       354.0,
+       517.0
+      ],
+      [
+       320.0,
+       524.0
+      ]
+     ]
+    },
+    {
+     "text": "120",
+     "confidence": 0.976,
+     "box": [
+      [
+       391.0,
+       493.0
+      ],
+      [
+       447.0,
+       485.0
+      ],
+      [
+       454.0,
+       533.0
+      ],
+      [
+       397.0,
+       541.0
+      ]
+     ]
+    },
+    {
+     "text": "20",
+     "confidence": 1.0,
+     "box": [
+      [
+       94.0,
+       579.0
+      ],
+      [
+       141.0,
+       572.0
+      ],
+      [
+       148.0,
+       615.0
+      ],
+      [
+       101.0,
+       623.0
+      ]
+     ]
+    },
+    {
+     "text": "140",
+     "confidence": 0.997,
+     "box": [
+      [
+       378.0,
+       598.0
+      ],
+      [
+       440.0,
+       587.0
+      ],
+      [
+       448.0,
+       634.0
+      ],
+      [
+       386.0,
+       644.0
+      ]
+     ]
+    },
+    {
+     "text": "\u4e09",
+     "confidence": 0.912,
+     "box": [
+      [
+       425.0,
+       633.0
+      ],
+      [
+       456.0,
+       649.0
+      ],
+      [
+       436.0,
+       688.0
+      ],
+      [
+       405.0,
+       672.0
+      ]
+     ]
+    },
+    {
+     "text": "km/h",
+     "confidence": 0.996,
+     "box": [
+      [
+       261.0,
+       679.0
+      ],
+      [
+       333.0,
+       667.0
+      ],
+      [
+       339.0,
+       703.0
+      ],
+      [
+       267.0,
+       715.0
+      ]
+     ]
+    },
+    {
+     "text": "MINDA",
+     "confidence": 0.938,
+     "box": [
+      [
+       297.0,
+       757.0
+      ],
+      [
+       342.0,
+       751.0
+      ],
+      [
+       344.0,
+       768.0
+      ],
+      [
+       299.0,
+       775.0
+      ]
+     ]
+    },
+    {
+     "text": "18742B",
+     "confidence": 0.913,
+     "box": [
+      [
+       337.0,
+       749.0
+      ],
+      [
+       395.0,
+       727.0
+      ],
+      [
+       402.0,
+       747.0
+      ],
+      [
+       345.0,
+       769.0
+      ]
+     ]
+    }
+   ],
+   "wheel": [
+    {
+     "status": "ambiguous",
+     "hasDecimalWheel": false,
+     "decimalConfidence": 0.588,
+     "decimalScore": 0.288,
+     "features": {
+      "refHiFrac": 0.377,
+      "lastHiFrac": 0.211,
+      "hiJump": -0.166,
+      "polarityFlipped": false,
+      "bgJump": -9.7,
+      "p25Jump": -11.0,
+      "p50Jump": -21.5,
+      "p75Jump": -68.0,
+      "chromaDiffAB": 3.0,
+      "stepRatio": 1.8,
+      "dynamicRange": 157.0,
+      "laplacianVar": 1493.3,
+      "isGrayscale": false,
+      "explicitCue": false,
+      "rawSize": [
+       186,
+       47
+      ]
+     },
+     "reason": "uncertain_final_wheel_differentiation"
+    }
+   ],
+   "parsed": {
+    "odometer": {
+     "value": 255261,
+     "confidence": 0.588,
+     "level": "low",
+     "ocrConfidence": 0.962,
+     "decimalPlacementConfidence": 0.588,
+     "decimalStatus": "ambiguous",
+     "requiresReview": true
+    },
+    "trip": null,
+    "unit": {
+     "value": "km",
+     "confidence": null,
+     "level": "default"
+    },
+    "_clipped": false
+   },
+   "candidates": [
+    {
+     "raw": "255261",
+     "value": 255261.0,
+     "digits": 6,
+     "is_decimal": false,
+     "has_unit": false,
+     "from_speedo_merge": false,
+     "suspected_clipped": false,
+     "suspected_overflow": false,
+     "suspected_noisy": false,
+     "box": [
+      [
+       125.0,
+       480.0
+      ],
+      [
+       306.0,
+       437.0
+      ],
+      [
+       317.0,
+       482.0
+      ],
+      [
+       136.0,
+       526.0
+      ]
+     ],
+     "start_frac": 0.0,
+     "decimal_status": "ambiguous",
+     "decimal_confidence": 0.588,
+     "decimal_reason": "uncertain_final_wheel_differentiation",
+     "requires_review": true,
+     "center": [
+      221.0,
+      481.25
+     ],
+     "confidence": 0.962,
+     "from_odo_box": false,
+     "from_trip_box": false,
+     "trip_sub": null,
+     "used": true
+    }
+   ],
+   "pick": {
+    "raw": "255261",
+    "value": 255261.0,
+    "digits": 6,
+    "is_decimal": false,
+    "has_unit": false,
+    "from_speedo_merge": false,
+    "suspected_clipped": false,
+    "suspected_overflow": false,
+    "suspected_noisy": false,
+    "box": [
+     [
+      125.0,
+      480.0
+     ],
+     [
+      306.0,
+      437.0
+     ],
+     [
+      317.0,
+      482.0
+     ],
+     [
+      136.0,
+      526.0
+     ]
+    ],
+    "start_frac": 0.0,
+    "decimal_status": "ambiguous",
+    "decimal_confidence": 0.588,
+    "decimal_reason": "uncertain_final_wheel_differentiation",
+    "requires_review": true,
+    "center": [
+     221.0,
+     481.25
+    ],
+    "confidence": 0.962,
+    "from_odo_box": false,
+    "from_trip_box": false,
+    "trip_sub": null,
+    "used": true
+   },
+   "selected": false,
+   "frame": "0_input",
+   "rank": [
+    1,
+    1,
+    1,
+    1,
+    0.588,
+    1
+   ]
+  },
+  {
+   "angle": null,
+   "detections": [
+    {
+     "text": "EC",
+     "confidence": 0.999,
+     "box": [
+      [
+       291.0,
+       53.0
+      ],
+      [
+       318.0,
+       57.0
+      ],
+      [
+       315.0,
+       77.0
+      ],
+      [
+       288.0,
+       73.0
+      ]
+     ]
+    },
+    {
+     "text": "2",
+     "confidence": 0.774,
+     "box": [
+      [
+       192.0,
+       101.0
+      ],
+      [
+       236.0,
+       92.0
+      ],
+      [
+       246.0,
+       138.0
+      ],
+      [
+       202.0,
+       148.0
+      ]
+     ]
+    },
+    {
+     "text": "2",
+     "confidence": 1.0,
+     "box": [
+      [
+       299.0,
+       149.0
+      ],
+      [
+       321.0,
+       149.0
+      ],
+      [
+       321.0,
+       165.0
+      ],
+      [
+       299.0,
+       165.0
+      ]
+     ]
+    },
+    {
+     "text": "5526",
+     "confidence": 1.0,
+     "box": [
+      [
+       295.0,
+       163.0
+      ],
+      [
+       344.0,
+       151.0
+      ],
+      [
+       374.0,
+       281.0
+      ],
+      [
+       326.0,
+       292.0
+      ]
+     ]
+    },
+    {
+     "text": "08",
+     "confidence": 0.691,
+     "box": [
+      [
+       399.0,
+       241.0
+      ],
+      [
+       443.0,
+       234.0
+      ],
+      [
+       451.0,
+       289.0
+      ],
+      [
+       407.0,
+       296.0
+      ]
+     ]
+    },
+    {
+     "text": "km/h",
+     "confidence": 0.979,
+     "box": [
+      [
+       100.0,
+       267.0
+      ],
+      [
+       136.0,
+       261.0
+      ],
+      [
+       147.0,
+       334.0
+      ],
+      [
+       111.0,
+       339.0
+      ]
+     ]
+    },
+    {
+     "text": "8",
+     "confidence": 0.98,
+     "box": [
+      [
+       331.0,
+       308.0
+      ],
+      [
+       366.0,
+       308.0
+      ],
+      [
+       366.0,
+       338.0
+      ],
+      [
+       331.0,
+       338.0
+      ]
+     ]
+    },
+    {
+     "text": "18742R",
+     "confidence": 0.974,
+     "box": [
+      [
+       65.0,
+       344.0
+      ],
+      [
+       85.0,
+       396.0
+      ],
+      [
+       69.0,
+       403.0
+      ],
+      [
+       48.0,
+       350.0
+      ]
+     ]
+    }
+   ],
+   "parsed": {
+    "odometer": {
+     "value": 5526,
+     "confidence": 1.0,
+     "level": "high",
+     "ocrConfidence": 1.0
+    },
+    "trip": null,
+    "unit": {
+     "value": "km",
+     "confidence": null,
+     "level": "default"
+    },
+    "_clipped": false
+   },
+   "candidates": [
+    {
+     "raw": "5526",
+     "value": 5526.0,
+     "digits": 4,
+     "is_decimal": false,
+     "has_unit": false,
+     "from_speedo_merge": false,
+     "suspected_clipped": false,
+     "suspected_overflow": false,
+     "suspected_noisy": false,
+     "box": [
+      [
+       295.0,
+       163.0
+      ],
+      [
+       344.0,
+       151.0
+      ],
+      [
+       374.0,
+       281.0
+      ],
+      [
+       326.0,
+       292.0
+      ]
+     ],
+     "start_frac": 0.0,
+     "decimal_status": null,
+     "decimal_confidence": null,
+     "decimal_reason": null,
+     "requires_review": false,
+     "center": [
+      334.75,
+      221.75
+     ],
+     "confidence": 1.0,
+     "from_odo_box": false,
+     "from_trip_box": false,
+     "trip_sub": null,
+     "used": true
+    }
+   ],
+   "pick": {
+    "raw": "5526",
+    "value": 5526.0,
+    "digits": 4,
+    "is_decimal": false,
+    "has_unit": false,
+    "from_speedo_merge": false,
+    "suspected_clipped": false,
+    "suspected_overflow": false,
+    "suspected_noisy": false,
+    "box": [
+     [
+      295.0,
+      163.0
+     ],
+     [
+      344.0,
+      151.0
+     ],
+     [
+      374.0,
+      281.0
+     ],
+     [
+      326.0,
+      292.0
+     ]
+    ],
+    "start_frac": 0.0,
+    "decimal_status": null,
+    "decimal_confidence": null,
+    "decimal_reason": null,
+    "requires_review": false,
+    "center": [
+     334.75,
+     221.75
+    ],
+    "confidence": 1.0,
+    "from_odo_box": false,
+    "from_trip_box": false,
+    "trip_sub": null,
+    "used": true
+   },
+   "selected": false,
+   "frame": "1_cw",
+   "rank": [
+    1,
+    0,
+    1,
+    1,
+    1.0,
+    1
+   ]
+  },
+  {
+   "angle": null,
+   "detections": [
+    {
+     "text": "\u4e09",
+     "confidence": 0.608,
+     "box": [
+      [
+       589.0,
+       169.0
+      ],
+      [
+       636.0,
+       164.0
+      ],
+      [
+       642.0,
+       224.0
+      ],
+      [
+       595.0,
+       229.0
+      ]
+     ]
+    },
+    {
+     "text": "T87A8B",
+     "confidence": 0.588,
+     "box": [
+      [
+       748.0,
+       211.0
+      ],
+      [
+       767.0,
+       263.0
+      ],
+      [
+       750.0,
+       270.0
+      ],
+      [
+       730.0,
+       217.0
+      ]
+     ]
+    },
+    {
+     "text": "8O",
+     "confidence": 0.645,
+     "box": [
+      [
+       450.0,
+       272.0
+      ],
+      [
+       482.0,
+       272.0
+      ],
+      [
+       482.0,
+       305.0
+      ],
+      [
+       450.0,
+       305.0
+      ]
+     ]
+    },
+    {
+     "text": "Hmh",
+     "confidence": 0.525,
+     "box": [
+      [
+       666.0,
+       276.0
+      ],
+      [
+       703.0,
+       270.0
+      ],
+      [
+       714.0,
+       343.0
+      ],
+      [
+       677.0,
+       348.0
+      ]
+     ]
+    },
+    {
+     "text": "VCHIW",
+     "confidence": 0.934,
+     "box": [
+      [
+       755.0,
+       271.0
+      ],
+      [
+       769.0,
+       270.0
+      ],
+      [
+       773.0,
+       309.0
+      ],
+      [
+       759.0,
+       311.0
+      ]
+     ]
+    },
+    {
+     "text": "\u4e00",
+     "confidence": 0.569,
+     "box": [
+      [
+       450.0,
+       304.0
+      ],
+      [
+       484.0,
+       304.0
+      ],
+      [
+       484.0,
+       344.0
+      ],
+      [
+       450.0,
+       344.0
+      ]
+     ]
+    },
+    {
+     "text": "0809",
+     "confidence": 0.967,
+     "box": [
+      [
+       352.0,
+       322.0
+      ],
+      [
+       410.0,
+       305.0
+      ],
+      [
+       458.0,
+       469.0
+      ],
+      [
+       401.0,
+       486.0
+      ]
+     ]
+    },
+    {
+     "text": "526",
+     "confidence": 0.764,
+     "box": [
+      [
+       444.0,
+       328.0
+      ],
+      [
+       491.0,
+       318.0
+      ],
+      [
+       519.0,
+       449.0
+      ],
+      [
+       471.0,
+       460.0
+      ]
+     ]
+    },
+    {
+     "text": "2",
+     "confidence": 1.0,
+     "box": [
+      [
+       495.0,
+       446.0
+      ],
+      [
+       517.0,
+       446.0
+      ],
+      [
+       517.0,
+       463.0
+      ],
+      [
+       495.0,
+       463.0
+      ]
+     ]
+    },
+    {
+     "text": "20",
+     "confidence": 0.665,
+     "box": [
+      [
+       537.0,
+       471.0
+      ],
+      [
+       616.0,
+       463.0
+      ],
+      [
+       622.0,
+       512.0
+      ],
+      [
+       542.0,
+       521.0
+      ]
+     ]
+    },
+    {
+     "text": "EC",
+     "confidence": 0.954,
+     "box": [
+      [
+       498.0,
+       537.0
+      ],
+      [
+       526.0,
+       537.0
+      ],
+      [
+       526.0,
+       556.0
+      ],
+      [
+       498.0,
+       556.0
+      ]
+     ]
+    }
+   ],
+   "parsed": {
+    "odometer": {
+     "value": 809,
+     "confidence": 0.967,
+     "level": "high",
+     "ocrConfidence": 0.967
+    },
+    "trip": null,
+    "unit": {
+     "value": "km",
+     "confidence": null,
+     "level": "default"
+    },
+    "_clipped": false
+   },
+   "candidates": [
+    {
+     "raw": "0809",
+     "value": 809.0,
+     "digits": 4,
+     "is_decimal": false,
+     "has_unit": false,
+     "from_speedo_merge": false,
+     "suspected_clipped": false,
+     "suspected_overflow": false,
+     "suspected_noisy": false,
+     "box": [
+      [
+       352.0,
+       322.0
+      ],
+      [
+       410.0,
+       305.0
+      ],
+      [
+       458.0,
+       469.0
+      ],
+      [
+       401.0,
+       486.0
+      ]
+     ],
+     "start_frac": 0.0,
+     "decimal_status": null,
+     "decimal_confidence": null,
+     "decimal_reason": null,
+     "requires_review": false,
+     "center": [
+      405.25,
+      395.5
+     ],
+     "confidence": 0.967,
+     "from_odo_box": false,
+     "from_trip_box": false,
+     "trip_sub": null,
+     "used": true
+    },
+    {
+     "raw": "526",
+     "value": 526.0,
+     "digits": 3,
+     "is_decimal": false,
+     "has_unit": false,
+     "from_speedo_merge": false,
+     "suspected_clipped": false,
+     "suspected_overflow": false,
+     "suspected_noisy": false,
+     "box": [
+      [
+       444.0,
+       328.0
+      ],
+      [
+       491.0,
+       318.0
+      ],
+      [
+       519.0,
+       449.0
+      ],
+      [
+       471.0,
+       460.0
+      ]
+     ],
+     "start_frac": 0.0,
+     "decimal_status": null,
+     "decimal_confidence": null,
+     "decimal_reason": null,
+     "requires_review": false,
+     "center": [
+      481.25,
+      388.75
+     ],
+     "confidence": 0.764,
+     "from_odo_box": false,
+     "from_trip_box": false,
+     "trip_sub": null,
+     "used": false
+    }
+   ],
+   "pick": {
+    "raw": "0809",
+    "value": 809.0,
+    "digits": 4,
+    "is_decimal": false,
+    "has_unit": false,
+    "from_speedo_merge": false,
+    "suspected_clipped": false,
+    "suspected_overflow": false,
+    "suspected_noisy": false,
+    "box": [
+     [
+      352.0,
+      322.0
+     ],
+     [
+      410.0,
+      305.0
+     ],
+     [
+      458.0,
+      469.0
+     ],
+     [
+      401.0,
+      486.0
+     ]
+    ],
+    "start_frac": 0.0,
+    "decimal_status": null,
+    "decimal_confidence": null,
+    "decimal_reason": null,
+    "requires_review": false,
+    "center": [
+     405.25,
+     395.5
+    ],
+    "confidence": 0.967,
+    "from_odo_box": false,
+    "from_trip_box": false,
+    "trip_sub": null,
+    "used": true
+   },
+   "selected": false,
+   "frame": "2_ccw",
+   "rank": [
+    1,
+    0,
+    1,
+    0,
+    0.967,
+    0
+   ]
+  },
+  {
+   "angle": null,
+   "detections": [
+    {
+     "text": "80",
+     "confidence": 0.999,
+     "box": [
+      [
+       238.0,
+       364.0
+      ],
+      [
+       290.0,
+       361.0
+      ],
+      [
+       293.0,
+       412.0
+      ],
+      [
+       241.0,
+       415.0
+      ]
+     ]
+    },
+    {
+     "text": "60",
+     "confidence": 1.0,
+     "box": [
+      [
+       131.0,
+       403.0
+      ],
+      [
+       185.0,
+       390.0
+      ],
+      [
+       197.0,
+       438.0
+      ],
+      [
+       143.0,
+       451.0
+      ]
+     ]
+    },
+    {
+     "text": "100",
+     "confidence": 0.999,
+     "box": [
+      [
+       334.0,
+       409.0
+      ],
+      [
+       392.0,
+       398.0
+      ],
+      [
+       400.0,
+       442.0
+      ],
+      [
+       343.0,
+       453.0
+      ]
+     ]
+    },
+    {
+     "text": "NNOY",
+     "confidence": 0.845,
+     "box": [
+      [
+       74.0,
+       439.0
+      ],
+      [
+       94.0,
+       445.0
+      ],
+      [
+       78.0,
+       493.0
+      ],
+      [
+       58.0,
+       487.0
+      ]
+     ]
+    },
+    {
+     "text": "8",
+     "confidence": 0.998,
+     "box": [
+      [
+       304.0,
+       448.0
+      ],
+      [
+       338.0,
+       448.0
+      ],
+      [
+       338.0,
+       482.0
+      ],
+      [
+       304.0,
+       482.0
+      ]
+     ]
+    },
+    {
+     "text": "40",
+     "confidence": 0.999,
+     "box": [
+      [
+       91.0,
+       486.0
+      ],
+      [
+       142.0,
+       475.0
+      ],
+      [
+       151.0,
+       516.0
+      ],
+      [
+       99.0,
+       527.0
+      ]
+     ]
+    },
+    {
+     "text": "255261",
+     "confidence": 0.97,
+     "box": [
+      [
+       123.0,
+       480.0
+      ],
+      [
+       308.0,
+       437.0
+      ],
+      [
+       319.0,
+       482.0
+      ],
+      [
+       134.0,
+       526.0
+      ]
+     ]
+    },
+    {
+     "text": "im",
+     "confidence": 0.774,
+     "box": [
+      [
+       316.0,
+       500.0
+      ],
+      [
+       350.0,
+       493.0
+      ],
+      [
+       355.0,
+       516.0
+      ],
+      [
+       320.0,
+       523.0
+      ]
+     ]
+    },
+    {
+     "text": "120",
+     "confidence": 0.992,
+     "box": [
+      [
+       392.0,
+       496.0
+      ],
+      [
+       447.0,
+       486.0
+      ],
+      [
+       455.0,
+       530.0
+      ],
+      [
+       400.0,
+       540.0
+      ]
+     ]
+    },
+    {
+     "text": "20",
+     "confidence": 1.0,
+     "box": [
+      [
+       95.0,
+       579.0
+      ],
+      [
+       141.0,
+       573.0
+      ],
+      [
+       147.0,
+       616.0
+      ],
+      [
+       101.0,
+       622.0
+      ]
+     ]
+    },
+    {
+     "text": "140",
+     "confidence": 0.997,
+     "box": [
+      [
+       378.0,
+       599.0
+      ],
+      [
+       440.0,
+       587.0
+      ],
+      [
+       449.0,
+       633.0
+      ],
+      [
+       387.0,
+       645.0
+      ]
+     ]
+    },
+    {
+     "text": "km/h",
+     "confidence": 0.992,
+     "box": [
+      [
+       261.0,
+       677.0
+      ],
+      [
+       334.0,
+       666.0
+      ],
+      [
+       340.0,
+       705.0
+      ],
+      [
+       267.0,
+       716.0
+      ]
+     ]
+    }
+   ],
+   "wheel": [
+    {
+     "status": "whole",
+     "hasDecimalWheel": false,
+     "decimalConfidence": 0.958,
+     "decimalScore": 0.0,
+     "features": {
+      "refHiFrac": 0.349,
+      "lastHiFrac": 0.281,
+      "hiJump": -0.068,
+      "polarityFlipped": false,
+      "bgJump": -8.6,
+      "p25Jump": -9.0,
+      "p50Jump": -15.0,
+      "p75Jump": -30.8,
+      "chromaDiffAB": 3.1,
+      "stepRatio": 0.6,
+      "dynamicRange": 158.0,
+      "laplacianVar": 1546.0,
+      "isGrayscale": false,
+      "explicitCue": false,
+      "rawSize": [
+       190,
+       47
+      ]
+     },
+     "reason": "uniform_whole_km_wheels"
+    }
+   ],
+   "parsed": {
+    "odometer": {
+     "value": 255261,
+     "confidence": 0.958,
+     "level": "high",
+     "ocrConfidence": 0.97,
+     "decimalPlacementConfidence": 0.958,
+     "decimalStatus": "whole",
+     "requiresReview": false
+    },
+    "trip": null,
+    "unit": {
+     "value": "km",
+     "confidence": null,
+     "level": "default",
+     "requiresReview": true
+    }
+   },
+   "candidates": [
+    {
+     "raw": "255261",
+     "value": 255261.0,
+     "digits": 6,
+     "is_decimal": false,
+     "has_unit": false,
+     "from_speedo_merge": false,
+     "suspected_clipped": false,
+     "suspected_overflow": false,
+     "suspected_noisy": false,
+     "box": [
+      [
+       123.0,
+       480.0
+      ],
+      [
+       308.0,
+       437.0
+      ],
+      [
+       319.0,
+       482.0
+      ],
+      [
+       134.0,
+       526.0
+      ]
+     ],
+     "start_frac": 0.0,
+     "decimal_status": "whole",
+     "decimal_confidence": 0.958,
+     "decimal_reason": "uniform_whole_km_wheels",
+     "requires_review": false,
+     "center": [
+      221.0,
+      481.25
+     ],
+     "confidence": 0.97,
+     "from_odo_box": false,
+     "from_trip_box": false,
+     "trip_sub": null,
+     "used": true
+    }
+   ],
+   "pick": {
+    "raw": "255261",
+    "value": 255261.0,
+    "digits": 6,
+    "is_decimal": false,
+    "has_unit": false,
+    "from_speedo_merge": false,
+    "suspected_clipped": false,
+    "suspected_overflow": false,
+    "suspected_noisy": false,
+    "box": [
+     [
+      123.0,
+      480.0
+     ],
+     [
+      308.0,
+      437.0
+     ],
+     [
+      319.0,
+      482.0
+     ],
+     [
+      134.0,
+      526.0
+     ]
+    ],
+    "start_frac": 0.0,
+    "decimal_status": "whole",
+    "decimal_confidence": 0.958,
+    "decimal_reason": "uniform_whole_km_wheels",
+    "requires_review": false,
+    "center": [
+     221.0,
+     481.25
+    ],
+    "confidence": 0.97,
+    "from_odo_box": false,
+    "from_trip_box": false,
+    "trip_sub": null,
+    "used": true
+   },
+   "selected": true,
+   "frame": "3_adaptive",
+   "rank": [
+    1,
+    1,
+    1,
+    1,
+    0.958,
+    1
+   ]
+  }
+ ],
+ "error": null,
+ "result": {
+  "extractedData": {
+   "odometer": {
+    "value": 255261,
+    "confidence": 0.958,
+    "level": "high",
+    "ocrConfidence": 0.97,
+    "decimalPlacementConfidence": 0.958,
+    "decimalStatus": "whole",
+    "requiresReview": false
+   },
+   "trip": null,
+   "unit": {
+    "value": "km",
+    "confidence": null,
+    "level": "default",
+    "requiresReview": true
+   }
+  },
+  "status": "success",
+  "redoRequired": false,
+  "message": "Odometer data extracted successfully.",
+  "image": "od70.jpg",
+  "candidateParameters": [
+   {
+    "value": 255261,
+    "confidence": 0.958,
+    "level": "high",
+    "ocrConfidence": 0.97,
+    "decimalPlacementConfidence": 0.958,
+    "decimalStatus": "whole",
+    "requiresReview": false,
+    "field": "odometer"
+   }
+  ],
+  "docType": "odometer",
+  "lighting": "day",
+  "passUsed": "original_day_glare",
+  "processingTimeSec": 1.405,
+  "allDetectedData": [
+   {
+    "text": "80",
+    "confidence": 0.999,
+    "level": "high"
+   },
+   {
+    "text": "60",
+    "confidence": 1.0,
+    "level": "high"
+   },
+   {
+    "text": "100",
+    "confidence": 0.999,
+    "level": "high"
+   },
+   {
+    "text": "NNOY",
+    "confidence": 0.845,
+    "level": "medium"
+   },
+   {
+    "text": "8",
+    "confidence": 0.998,
+    "level": "high"
+   },
+   {
+    "text": "40",
+    "confidence": 0.999,
+    "level": "high"
+   },
+   {
+    "text": "255261",
+    "confidence": 0.97,
+    "level": "high"
+   },
+   {
+    "text": "im",
+    "confidence": 0.774,
+    "level": "medium"
+   },
+   {
+    "text": "120",
+    "confidence": 0.992,
+    "level": "high"
+   },
+   {
+    "text": "20",
+    "confidence": 1.0,
+    "level": "high"
+   },
+   {
+    "text": "140",
+    "confidence": 0.997,
+    "level": "high"
+   },
+   {
+    "text": "km/h",
+    "confidence": 0.992,
+    "level": "high"
+   }
+  ]
+ },
+ "aligned": true
+}

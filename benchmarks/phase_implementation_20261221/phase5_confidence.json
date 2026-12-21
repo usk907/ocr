@@ -1,0 +1,200 @@
+{
+  "/analyze": {
+    "verified_images": 14,
+    "scored_candidates": 8,
+    "correct_scored_candidates": 0,
+    "incorrect_scored_candidates": 8,
+    "empirical_bins": [
+      {
+        "range_start": 0.7,
+        "count": 4,
+        "mean_score": 0.778,
+        "observed_accuracy": 0.0
+      },
+      {
+        "range_start": 0.8,
+        "count": 3,
+        "mean_score": 0.8530000000000001,
+        "observed_accuracy": 0.0
+      },
+      {
+        "range_start": 0.9,
+        "count": 1,
+        "mean_score": 0.94,
+        "observed_accuracy": 0.0
+      }
+    ],
+    "confidence_threshold_sweep": [
+      {
+        "minimum_heuristic_score": 0.5,
+        "candidates": 8,
+        "errors": 8,
+        "coverage": 0.5714285714285714,
+        "error_rate": 1.0,
+        "upper_95_percent_error_bound": 1.0
+      },
+      {
+        "minimum_heuristic_score": 0.65,
+        "candidates": 8,
+        "errors": 8,
+        "coverage": 0.5714285714285714,
+        "error_rate": 1.0,
+        "upper_95_percent_error_bound": 1.0
+      },
+      {
+        "minimum_heuristic_score": 0.7,
+        "candidates": 8,
+        "errors": 8,
+        "coverage": 0.5714285714285714,
+        "error_rate": 1.0,
+        "upper_95_percent_error_bound": 1.0
+      },
+      {
+        "minimum_heuristic_score": 0.8,
+        "candidates": 4,
+        "errors": 4,
+        "coverage": 0.2857142857142857,
+        "error_rate": 1.0,
+        "upper_95_percent_error_bound": 1.0
+      },
+      {
+        "minimum_heuristic_score": 0.85,
+        "candidates": 2,
+        "errors": 2,
+        "coverage": 0.14285714285714285,
+        "error_rate": 1.0,
+        "upper_95_percent_error_bound": 1.0
+      },
+      {
+        "minimum_heuristic_score": 0.9,
+        "candidates": 1,
+        "errors": 1,
+        "coverage": 0.07142857142857142,
+        "error_rate": 1.0,
+        "upper_95_percent_error_bound": 1.0
+      },
+      {
+        "minimum_heuristic_score": 0.95,
+        "candidates": 0,
+        "errors": 0,
+        "coverage": 0.0,
+        "error_rate": null,
+        "upper_95_percent_error_bound": null
+      },
+      {
+        "minimum_heuristic_score": 0.97,
+        "candidates": 0,
+        "errors": 0,
+        "coverage": 0.0,
+        "error_rate": null,
+        "upper_95_percent_error_bound": null
+      },
+      {
+        "minimum_heuristic_score": 0.99,
+        "candidates": 0,
+        "errors": 0,
+        "coverage": 0.0,
+        "error_rate": null,
+        "upper_95_percent_error_bound": null
+      }
+    ],
+    "automatic_accepts": 0,
+    "wrong_automatic_accepts": 0,
+    "enough_examples_for_exploratory_fit": false,
+    "production_calibration_ready": false,
+    "reason": "Selected failure cohort. Require verified positives, negatives and a disjoint prospective calibration/test set."
+  },
+  "/v2/analyze": {
+    "verified_images": 2,
+    "scored_candidates": 2,
+    "correct_scored_candidates": 0,
+    "incorrect_scored_candidates": 2,
+    "empirical_bins": [
+      {
+        "range_start": 0.9,
+        "count": 2,
+        "mean_score": 0.92,
+        "observed_accuracy": 0.0
+      }
+    ],
+    "confidence_threshold_sweep": [
+      {
+        "minimum_heuristic_score": 0.5,
+        "candidates": 2,
+        "errors": 2,
+        "coverage": 1.0,
+        "error_rate": 1.0,
+        "upper_95_percent_error_bound": 1.0
+      },
+      {
+        "minimum_heuristic_score": 0.65,
+        "candidates": 2,
+        "errors": 2,
+        "coverage": 1.0,
+        "error_rate": 1.0,
+        "upper_95_percent_error_bound": 1.0
+      },
+      {
+        "minimum_heuristic_score": 0.7,
+        "candidates": 2,
+        "errors": 2,
+        "coverage": 1.0,
+        "error_rate": 1.0,
+        "upper_95_percent_error_bound": 1.0
+      },
+      {
+        "minimum_heuristic_score": 0.8,
+        "candidates": 2,
+        "errors": 2,
+        "coverage": 1.0,
+        "error_rate": 1.0,
+        "upper_95_percent_error_bound": 1.0
+      },
+      {
+        "minimum_heuristic_score": 0.85,
+        "candidates": 2,
+        "errors": 2,
+        "coverage": 1.0,
+        "error_rate": 1.0,
+        "upper_95_percent_error_bound": 1.0
+      },
+      {
+        "minimum_heuristic_score": 0.9,
+        "candidates": 2,
+        "errors": 2,
+        "coverage": 1.0,
+        "error_rate": 1.0,
+        "upper_95_percent_error_bound": 1.0
+      },
+      {
+        "minimum_heuristic_score": 0.95,
+        "candidates": 0,
+        "errors": 0,
+        "coverage": 0.0,
+        "error_rate": null,
+        "upper_95_percent_error_bound": null
+      },
+      {
+        "minimum_heuristic_score": 0.97,
+        "candidates": 0,
+        "errors": 0,
+        "coverage": 0.0,
+        "error_rate": null,
+        "upper_95_percent_error_bound": null
+      },
+      {
+        "minimum_heuristic_score": 0.99,
+        "candidates": 0,
+        "errors": 0,
+        "coverage": 0.0,
+        "error_rate": null,
+        "upper_95_percent_error_bound": null
+      }
+    ],
+    "automatic_accepts": 0,
+    "wrong_automatic_accepts": 0,
+    "enough_examples_for_exploratory_fit": false,
+    "production_calibration_ready": false,
+    "reason": "Selected failure cohort. Require verified positives, negatives and a disjoint prospective calibration/test set."
+  }
+}

@@ -1,0 +1,18 @@
+Changed runtime file: analysis/digit_count.py
+Added tests: tests/test_evidence_v2.py
+Backup: baseline_source/
+No dependencies, models, Java, AWS, server configuration, training annotations or deployment modified.
+[
+  {
+    "file": "analysis/digit_count.py",
+    "sha256": "a929c6264a1a18dd6b7225ab0f8dce98b9eccb365dde5b88665761e8ad5d9e3d"
+  },
+  {
+    "file": "tests/test_evidence_v2.py",
+    "sha256": "2a7a6fabccaca5b228e95505752d94cfedcdbc9cc4d123e7e9a513675a621a67"
+  },
+  {
+    "file": "rollback/analysis/digit_count.py",
+    "sha256": "e2eefafe2f760f2620342dad50a2b94e722254c27296d3c9e0c39710448de92a"
+  }
+]

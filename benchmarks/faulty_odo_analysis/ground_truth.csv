@@ -1,0 +1,83 @@
+id,image,sha256,width,height,readability,type,expected,visual_transcription,manual_verification,notes
+1,dataset\faulty_odo\od1.jpg,2be5ff403fafa3c7e4f2e2342624fcf1a8d074c414c0c490ec123dce692bee8a,765,1020,Clearly readable,Mechanical with decimal wheel,15121.4,15121.4,False,soft focus
+2,dataset\faulty_odo\od11.jpg,a2b679856afeffdf2d5047db7b0be6b5209a036516fb8eba5d881914b8f226c1,1000,750,Clearly readable,Mechanical with decimal wheel,23892.7,23892.7,False,inverted tilted
+3,dataset\faulty_odo\od12 - Copy.jpg,3aa51a8057f9b8bb04c9740ca9dc26c2d7b95a664f61853d3d243a34706211be,816,612,Partially readable,Mechanical with decimal wheel,,02009.?,True,sideways blur
+4,dataset\faulty_odo\od12.jpg,3aa51a8057f9b8bb04c9740ca9dc26c2d7b95a664f61853d3d243a34706211be,816,612,Partially readable,Mechanical with decimal wheel,,02009.?,True,sideways blur
+5,dataset\faulty_odo\od13.jpg,05ba5108f8906bb81452a3c1843cfb70a9b7ab4d44369c0adca35abe90ce7b79,612,816,Clearly readable,Digital integer,24914,24914,False,washed LCD
+6,dataset\faulty_odo\od15.jpg,0d97825952187462189484b93a8dc95e19d2cae361316c9fc26e867120fb095a,1024,768,Clearly readable,Digital integer,055528,055528,False,inverted reflection
+7,dataset\faulty_odo\od16.jpg,232edddae7b139b03ab5aeb82a7ef0112ab25d511370400ebd595f8e0b292c4e,612,816,Clearly readable,Mechanical with decimal wheel,43520.9,43520.9,False,tilted
+8,dataset\faulty_odo\od19.jpg,80132161b03e3f48286c414eead97c2ec8db2c68179783d967014436dd0d2d3f,765,1020,Unreadable,Unknown,,?,True,distant dial
+9,dataset\faulty_odo\od22.jpg,8d8d95f47e52191b54ceba706dba581f4e081defbb08bf0aabbbd91a9a195b12,768,1020,Partially readable,Mechanical with decimal wheel,,78352.?,True,rolling 1/2
+10,dataset\faulty_odo\od24.jpg,4bfc15d7154d34ff8ef8b6b9ee83301cf4baa72a7aa4a1e0044e62e1800bf2b7,1020,765,Partially readable,Digital integer,,1955?,True,inverted glare
+11,dataset\faulty_odo\od31.jpg,92f0dac46b6d31ab9c22e5e2761e05a9214ee76d67a45090456ef529b3675b8d,1024,768,Unreadable,Unknown,,?,True,featureless
+12,dataset\faulty_odo\od32.jpg,04c87c573cad52de3f7d988ff06814dd0fc1ac638f5402aeaf05f9cf3eed1c8f,1000,750,Clearly readable,Mechanical with decimal wheel,31794.9,31794.9,False,sideways dual rows
+13,dataset\faulty_odo\od36.jpg,e87d6f179fccfe1f99af172084883cf3431dc447236efc039a6801f5c3d2bcda,768,1024,Clearly readable,Mechanical with decimal wheel,31593.4,31593.4,False,scratched
+14,dataset\faulty_odo\od37.jpg,4dbffe41e4cf4bf3b0e65fde4d590622ba11de0b96887182a8d19e15a866b1ef,612,816,Clearly readable,Mechanical with decimal wheel,41291.3,41291.3,False,sideways small
+15,dataset\faulty_odo\od39.jpg,a83b9e3e88c95fe7cab60b578b442c06bab212c327dabd44e5325ea7a6aa143d,612,816,Clearly readable,Digital integer,104648,104648,False,sideways
+16,dataset\faulty_odo\od41.jpg,c9b3fb04efc8324f387cbcb1c9c4b7932c06fc80446d3df6254c24740c2b827e,612,816,Partially readable,Mechanical with decimal wheel,,?5783.4,True,cut off drums
+17,dataset\faulty_odo\od42.jpg,80801a57deffe8351065a0b2b1dd25d529f2ccda2d01eaf6d1378b03ef9f872b,1024,768,Unreadable,Unknown,,?,True,defocused LCD
+18,dataset\faulty_odo\od43.jpg,8c179dac726e134d368a6a77a88166821e183f738ad8a59c4d7bb12e98f56210,612,816,Partially readable,Mechanical with decimal wheel,,71502.?,True,sideways tiny
+19,dataset\faulty_odo\od44.jpg,0b8b54742239e6424a901d97f356831168b3f3f70e0875ea248e7e1ea206f95f,768,1020,Clearly readable,Mechanical with decimal wheel,90365.7,90365.7,False,sideways
+20,dataset\faulty_odo\od50.jpg,ac48dbd3543fd184a5202e640b35db6bff9d0917cc26523ce449a2758a6483c6,960,1280,Partially readable,Mechanical with decimal wheel,,?07??.?,True,needle blur
+21,dataset\faulty_odo\od51.jpg,d408e95ddb08fc51b08fcc604df11ac4d2b5854d1b283c8b16bd87531dbfaf87,612,816,Clearly readable,Mechanical with decimal wheel,81606.4,81606.4,False,upright
+22,dataset\faulty_odo\od63.jpg,bb6308de34eff3f73904aba3ab5f9baf0e496a645677f011117833639cce5c2f,612,816,Partially readable,Mechanical with decimal wheel,,05977.6,True,scratches check sevens
+23,dataset\faulty_odo\od65.jpg,923e2146e3df3e3f95bac45d3e17a8ad7fd7fd1d6fa750f9cab6a88dd62f89f2,1000,750,Partially readable,Digital integer,,177062,True,left glare trip 422.2
+24,dataset\faulty_odo\od68.jpg,59ca09f685ab7e5811532740ed81a3432c1375afc3fe23482d468ac46261d615,1020,765,Partially readable,Digital integer,,19589,True,oblique LCD
+25,dataset\faulty_odo\od69.jpg,4ccee68e4be4138e823a394a29daf63c8978df4fa131949afe46b6e015afd2fa,762,1016,Partially readable,Digital integer,,651?7,True,dim blur
+26,dataset\faulty_odo\od7.jpg,660f9dfd24c4a5e418778a62671c09b17db46036f7b20dce355702f2988b725f,1024,768,Clearly readable,Mechanical with decimal wheel,60844.8,60844.8,False,close crop
+27,dataset\faulty_odo\od70.jpg,6d50cd92ded7f8587db05715e3f40234ba78c7674e391daebda77a6ee90fc271,612,816,Clearly readable,Mechanical with decimal wheel,55261.8,55261.8,False,adjacent scale
+28,dataset\faulty_odo\od78.jpg,bb1d1dcb50f02a5dad2351460a42913b658f9ac48ac75cceeda80d9cda4577c1,612,816,Partially readable,Mechanical with decimal wheel,,59977.7,True,small rolling wheel
+29,dataset\faulty_odo\od8.jpg,231a156e8a3bb52a619f6c04fb84c83b084a019f8f067daf3d9c371649a2f3db,768,1024,Partially readable,Mechanical with decimal wheel,,56868.?,True,glare rolling
+30,dataset\faulty_odo\od80.jpg,7739ec4d00537cb374f3b14e3cf50c9a672c4e155982a20353ec51fb82543cd4,612,816,Clearly readable,Mechanical with decimal wheel,18455.5,18455.5,False,low drums
+31,dataset\faulty_odo\od84.jpg,5c8bcc8adaee939ccdc49fa09877500dab5189a7b6e88adfa9f819ffaa2e28f6,612,816,Partially readable,Digital decimal,,3839.3,True,check trip B indicator
+32,dataset\faulty_odo\od86...jpg,2cca9acd849714bdad4ec5568c5e1b796d3fb17c0a268008cb2ccb40fe91ee02,612,816,Clearly readable,Digital integer,197305,197305,False,tilted
+33,dataset\faulty_odo\od87.jpg,8c0055708664e949fb9be83aa32303f763350570f0b0028b212fc68949a4cb24,768,1024,Partially readable,Mechanical with decimal wheel,,64686.4,True,tiny check middle
+34,dataset\faulty_odo\od89.jpg,2a862d3b2b750096338feb9e06e68453116f9a30837f6fb1c59a00efe2094542,765,1020,Clearly readable,Mechanical with decimal wheel,38591.3,38591.3,False,right glare
+35,dataset\faulty_odo\od9.jpg,ca0360f9999335a69e0fb77614bb6ff2027520af262303178177460e05088dd3,765,1020,Partially readable,Mechanical with decimal wheel,,4?7??.?,True,distant haze
+36,dataset\faulty_odo\od91.jpg,a76a27c3528cc41ecf4ae62c90e3d6f7d7205ea73c44f5bdb2ddbc0a6fc8113f,1024,768,Partially readable,Unknown,,6?5,True,glare clock 11:31
+37,dataset\faulty_odo\od92.jpg,6690f237ff923cf3076353587a4b6d1ca35f4c3880ae224ca318706e38ed9c49,1020,765,Clearly readable,Digital integer,035904,035904,False,faint right edge
+38,dataset\faulty_odo\od97.jpg,f6daa4a365ef24bf187ef48ac5bf3652582f0b398b47a6d60804281886e8443c,612,816,Partially readable,Digital integer,,114176,True,dusty trip 915.9
+39,dataset\faulty_odo\od98.jpg,79d6ea57e984a952a151a0c9154024bd5fffeaedbcd5c8a7b8be9d3b4ab73eca,1024,768,Clearly readable,Digital integer,100372,100372,False,inverted glare
+40,dataset\faulty_odo\od99.jpg,79fcf64a6b4b0dfd2d1c472ddca602d65cde203b4d2be4007e255ee27ab963fb,612,816,Unreadable,Unknown,,?,True,distant tiny LCD
+41,dataset\faulty_odo\ODO V 1.jpg,09ca23d92843928e1449f446c8b4819da7e3b7805da59c547eee9ad3fcf00c47,750,1000,Clearly readable,Mechanical with decimal wheel,14257.4,14257.4,False,left reflection
+42,dataset\faulty_odo\ODO V 10.jpg,ad15f32da8b6059f3feb0261a53f26c21abd6e9e1a562aae6bbe83273466b029,762,1016,Clearly readable,Digital integer,65165,65165,False,small LCD
+43,dataset\faulty_odo\ODO V 11.jpg,ffdde76700030fbe675478fc7ecf368a9fff443a97eb00a7532a1e33f3af9017,612,816,Partially readable,Mechanical with decimal wheel,,55270.?,True,rolling 3/4
+44,dataset\faulty_odo\ODO V 14.jpg,a5340fc824d22613c320b36b400a53b74972375033a3b6e5e25708483189f20c,1024,768,Clearly readable,Mechanical with decimal wheel,39009.4,39009.4,False,sideways
+45,dataset\faulty_odo\ODO V 15.jpg,8735fe39fa3228041d0e96e7fc834e32256f7e338825d613d877016c02c4257f,600,800,Clearly readable,Mechanical with decimal wheel,12571.4,12571.4,False,tilted
+46,dataset\faulty_odo\ODO V 17.jpg,248f2a3915b6ef975be54d9ef97ad8bacf5249ae45049e1f224724dc3a4fe252,1020,765,Clearly readable,Digital integer,035904,035904,False,dim
+47,dataset\faulty_odo\ODO V 21.jpg,80af3175fbbdb18ae9cf3313c15e016e639c9edbe93c25f079b7763deca5d6e3,612,816,Partially readable,Mechanical with decimal wheel,,18504.3,True,glare wheel
+48,dataset\faulty_odo\ODO V 22.jpg,c7a8ae102f20df1373a8e7775600179ebffdea1b1cf9344917250c3937e5c21f,765,1020,Clearly readable,Mechanical with decimal wheel,29675.1,29675.1,False,adjacent 2
+49,dataset\faulty_odo\ODO V 23.jpg,5a68efa11b6c742c5e55fc83b653ec3c8e399e70969cc0601b33c91ed9a611ad,1024,768,Partially readable,Mechanical with decimal wheel,,17384.?,True,inverted rolling 2/3
+50,dataset\faulty_odo\ODO V 29.jpg,36904ca4210325c44b5ab7609aa70d78183e6c144f6a1af19d8b09e58f9d4aaa,612,816,Partially readable,Mechanical with decimal wheel,,63730.?,True,tiny tilted
+51,dataset\faulty_odo\ODO V 3.jpg,dc97d9e798bdc671fc30953844b53d502e3df27801d3e964541e01ec51057580,612,816,Partially readable,Mechanical with decimal wheel,,05997.?,True,scratches
+52,dataset\faulty_odo\ODO V 31.jpg,e4fd0f5c063dcb978b33d71fa7b648d0798cdabcf78ee34bddb8fe947b47b865,912,684,Clearly readable,Digital integer,20320,20320,False,overexposed
+53,dataset\faulty_odo\ODO V 32.jpg,05798afafa29c84587a35e9f49e2c8117ec40138acd33a51ded051ead9a3a047,1024,768,Clearly readable,Digital integer,679,679,False,total above clock
+54,dataset\faulty_odo\ODO V 33.jpg,4db25ab89c33c9b0bb7292f4b3a5fcc77f97554737fd8b7fc81862db754e10a0,1020,765,Clearly readable,Digital integer,035916,035916,False,inverted
+55,dataset\faulty_odo\ODO V 37.jpg,0366a0bf6e89e1b9e3ac2018de58d733284b57ea94df5a4afd3b7c41b8dc5ed4,612,816,Clearly readable,Digital integer,114187,114187,False,trip 966.9
+56,dataset\faulty_odo\ODO V 38.jpg,1379eed435fe3f408605cde0526202691ea73e410f1b95477be44b181f1fade3,1024,768,Partially readable,Digital integer,,100412,True,sideways reflection
+57,dataset\faulty_odo\ODO V 44.jpg,ea9e7f74342932c9a3a3510794719aeb00ca550449bfbad4e1de823814e284ed,744,992,Clearly readable,Digital integer,36970,36970,False,fading right
+58,dataset\faulty_odo\ODO V 45.jpg,94b51ae01aa268a9a9812c486e89fa49c616fac551a78fa07fac2d629494d67c,1024,768,Clearly readable,Digital integer,13145,13145,False,inverted total
+59,dataset\faulty_odo\ODO V 47.jpg,05f4a4dd4c2dde8c5fc0642fc6f029c11f0aef04f23259cba57f316e8c4d42c6,612,816,Clearly readable,Mechanical with decimal wheel,58505.1,58505.1,False,sideways
+60,dataset\faulty_odo\ODO V 48.jpg,c134599bfb49894bf3d55936689087b25fa5e56fb8c108bf65968e6986c9df76,612,816,Unreadable,Unknown,,?,True,trip only 65.1 clock 4:22
+61,dataset\faulty_odo\ODO V 49.jpg,13b84754facc011451427ff4a984446de2b6a5c4905ad3af336708aa541e072f,1024,768,Partially readable,Mechanical with decimal wheel,,?6551.3,True,heavy reflection
+62,dataset\faulty_odo\ODO V 5.jpg,6770b037a4e774309f74a7a06f4f4f9db7abdc03e3d78121bc559765cd2342a3,1000,750,Clearly readable,Digital integer,177127,177127,False,sideways trip 487.2
+63,dataset\faulty_odo\ODO V 6.jpg,a4fd184e90583d9527fd10e0d5a4bddbd48a2050a763c99bb9b9b23b5e9d18d6,780,1040,Clearly readable,Digital integer,227080,227080,False,night trip 30.9
+64,dataset\faulty_odo\ODO V 9.jpg,c8a8e66488527a457f1c8ed2f31886aff24cd1e8e4d89cfe9fb42883d6f89562,1020,765,Partially readable,Digital integer,,1962?,True,sideways faint
+65,dataset\faulty_odo\ODO VIK 012.jpg,fb92bbf58a0fedc670f2d8de23774ac4f1469ba9f63a9fcf910f32fe0bd8caf7,612,816,Clearly readable,Digital integer,24940,24940,False,tilted
+66,dataset\faulty_odo\ODO VIK 015.jpg,ae084f1180da971ff831b438fbf259d0627a7eb452671d8dc8c77a5a95348a3f,765,1020,Clearly readable,Digital integer,172159,172159,False,sideways red LCD
+67,dataset\faulty_odo\ODO VIK 016.jpg,eb990e7720549b8407f666f7e6bc6da6f52b7dfc0a372a364cff1f12c3ae69ae,768,1024,Clearly readable,Mechanical with decimal wheel,02781.5,02781.5,False,sideways
+68,dataset\faulty_odo\ODO VIK 017.jpg,a578236029942f448c34a74ec8873dfeab9a90bcbfac9a63fdb638b69a019f39,1024,768,Clearly readable,Digital integer,100372,100372,False,inverted
+69,dataset\faulty_odo\ODO VIK 018.jpg,a35b47e989fe204128445a40173d6d3eea563e2bc3e38d52433a3402340ccb3c,768,1020,Partially readable,Mechanical with decimal wheel,,78399.?,True,rolling 6/7
+70,dataset\faulty_odo\ODO VIK 022.jpg,5161df4a2800beef8b853aef9b7d98530d0e2b1019c6fc873b9ee34ee76a3710,1024,768,Partially readable,Mechanical with decimal wheel,,34591.?,True,blurred tenths
+71,dataset\faulty_odo\ODO VIK 028.jpg,1e9a0ffddcf6d550e4a2f4c5e5344375529343029bb30efcd26b24de80af0065,1024,768,Clearly readable,Digital integer,54443,54443,False,inverted clock
+72,dataset\faulty_odo\ODO VIK 032.jpg,3f5d76d218a1c6d137704ec59df68575e501d0fd286b575c37d69c87aaff7dca,1020,765,Partially readable,Mechanical with decimal wheel,,41749.2,True,inverted oblique
+73,dataset\faulty_odo\odo vik 033.jpg,3c575215906846eb41b3f6b6b730bd6a05b535d2c76785b10eb69d4061c66b79,612,816,Clearly readable,Digital integer,104709,104709,False,glare edges
+74,dataset\faulty_odo\ODO VIK 036.jpg,9dbd18e55352bd60c20bf7e0f00b098b3a34c9b0f5c47d722134114816e0964b,612,816,Clearly readable,Mechanical with decimal wheel,71548.5,71548.5,False,small tilted
+75,dataset\faulty_odo\ODO VIK 037.jpg,7dffa7908ca8cfa4ffa5e3e4ddf309b2934a5a634b9683a6fb97b918b7f46940,768,1020,Partially readable,Mechanical with decimal wheel,,9042?.9,True,rolling units
+76,dataset\faulty_odo\ODO VIK 039.jpg,4d49c03d3148857809d851294af3e4eb88274702fdb543db261bba2cda037c05,612,816,Partially readable,Mechanical with decimal wheel,,62314.?,True,rolling 7/8
+77,dataset\faulty_odo\ODO VIK 040.jpg,1a0741bbb683e93f472e21b221aadebc967d5b5a25e3da5fc3278c0b97266dca,612,816,Clearly readable,Digital integer,11773,11773,False,angled clock
+78,dataset\faulty_odo\ODO VIK 041.jpg,bdc93052ed53d9fd952dd5582394f85ea6324e3e6d5e48ed2015ec3cb488edd1,1024,768,Partially readable,Mechanical with decimal wheel,,17367.6,True,inverted rolling
+79,dataset\faulty_odo\ODO VIK 043.jpg,07774b85f69904b6a32edb3f53d8f8e42d5b08c011c4d8c20a5b08b556dd77f0,960,1280,Partially readable,Mechanical with decimal wheel,,80788.?,True,tiny tilted
+80,dataset\faulty_odo\ODO VIK 047.jpg,53bb81fd1da7d58884c917726248e9e253569e4c91ca66a59f02e7da2ccb130c,1024,768,Clearly readable,Digital integer,13140,13140,False,inverted total
+81,dataset\faulty_odo\ODO VIK 06.jpg,15a27f16cff62b0d6217fffc03a1a5ee3a276102e62bb7e669e6176b3ed37195,768,1024,Partially readable,Digital integer,,??2??,True,missing segments
+82,dataset\faulty_odo\ODO VIK 08.jpg,6046c51cea2944afe1f2fd6fe4c72e0d2d65fc71494366769c404407a314fb5a,768,1024,Clearly readable,Mechanical with decimal wheel,56911.1,56911.1,False,dusty

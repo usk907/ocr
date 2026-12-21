@@ -1,0 +1,5 @@
+
+Algorithm : SHA256
+Hash      : 65024BA8A501284F37BD1AA5759B461D60A28344B3DA4318AC115DE6A75CBFE3
+Path      : C:\Users\kusha\ocr\analysis\reliability.py
+

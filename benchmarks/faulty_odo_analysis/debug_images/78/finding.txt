@@ -1,0 +1,6 @@
+ODO VIK 041.jpg  P3  Orientation and recognition
+Tilted inverted dial. Deskew result inconsistent with visible drums.
+Selected 6_deskew-25.0   Candidate 1220   Returned 1220
+Odometer extracted with medium confidence. Please verify the reading or retake the photo.
+main.py 182-235 run_best_pass
+Only original and quarter turns are directly tested. Try 180 degrees and local row rectification when anchors disagree.

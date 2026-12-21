@@ -1,0 +1,6 @@
+od8.jpg  P0  Scale attached to drums
+Scale 2 likely joined to whole drums under glare.
+Selected 0_input   Candidate 25686.8   Returned 25686.8
+Odometer data extracted successfully.
+parsers/odometer.py 96-108 _strip_leading_speedo_tick
+Prefix cleanup misses single scale digits. Re-read the rectangular drum window separately.

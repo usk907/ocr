@@ -1,0 +1,54 @@
+{
+  "results": [
+    {
+      "model": "openocr",
+      "path": "dataset\\raw_images\\odo_0673.jpg",
+      "window": "benchmarks\\visual_connectivity_fix_v1\\phase_7a_3b\\manual_digital\\odo_0673.jpg",
+      "kind": "saved_automatic_window",
+      "prediction": "808550",
+      "reference": "808550",
+      "reference_status": "manual visual crop transcription; substring only for odo_0217",
+      "raw_digit_proxy_match": true,
+      "rapid_sequence": "808550",
+      "inference_ms": 17.5020000024233,
+      "complete_display_ms": 18.78389998455532
+    },
+    {
+      "model": "openocr",
+      "path": "dataset\\faulty_odo\\od15.jpg",
+      "window": "benchmarks\\visual_connectivity_fix_v1\\phase_7a_3b\\manual_digital\\od15.jpg",
+      "kind": "saved_automatic_window",
+      "prediction": "825550",
+      "reference": "825550",
+      "reference_status": "manual visual crop transcription; substring only for odo_0217",
+      "raw_digit_proxy_match": true,
+      "rapid_sequence": "825550",
+      "inference_ms": 16.074699989985675,
+      "complete_display_ms": 17.36460000392981
+    },
+    {
+      "model": "openocr",
+      "path": "dataset\\raw_images\\odo_0217.jpg",
+      "window": "benchmarks\\visual_connectivity_fix_v1\\phase_7a_3b\\manual_digital\\odo_0217.jpg",
+      "kind": "saved_automatic_window",
+      "prediction": "322",
+      "reference": "322",
+      "reference_status": "manual visual crop transcription; substring only for odo_0217",
+      "raw_digit_proxy_match": true,
+      "rapid_sequence": "1213",
+      "inference_ms": 15.00430001760833,
+      "complete_display_ms": 16.09930000267923
+    }
+  ],
+  "digits": [],
+  "performance": {
+    "model": "openocr",
+    "init_seconds": 0.11458950000815094,
+    "inference_ms_mean": 16.19366667000577,
+    "inference_ms_max": 17.5020000024233,
+    "init_peak_bytes": 339431424,
+    "peak_bytes": 339431424,
+    "windows": 3,
+    "threads": 2
+  }
+}

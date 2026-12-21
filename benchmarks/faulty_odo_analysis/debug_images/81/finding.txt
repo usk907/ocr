@@ -1,0 +1,6 @@
+ODO VIK 06.jpg  P3  Unresolved visual reference
+Incomplete lit segments produce competing sequences. Verify manually.
+Selected 3_adaptive   Candidate 75252   Returned 75252
+Odometer extracted with medium confidence. Please verify the reading or retake the photo.
+main.py 111-124 run_ocr
+Obtain a second visual label or recapture before scoring.

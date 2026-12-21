@@ -1,0 +1,4 @@
+Release status: BLOCKED / NOT READY
+Feature defaults: OCR_ADDITIONAL_RECOVERY=0; OCR_ADDITIONAL_RECOVERY_SHADOW=0
+Reason: 0/22 verified exact readings with enabled recovery; latency increased.
+No AWS deployment, Java modification, or training project modification.

@@ -1,0 +1,6 @@
+ODO V 32.jpg  P1  Clock or trip interference
+Three-digit TOTAL detected but lacks attached unit. Clock misread as 1540.
+Selected 7_deskew-12.0   Candidate 1540   Returned 1540
+Odometer extracted with medium confidence. Please verify the reading or retake the photo.
+parsers/odometer.py 298-308 and 349-366 parse_odometer
+Nearest-label and digit-length rules admit time fragments. Associate TOTAL and ODO by row, retain separators and distinguish trip-only screens.

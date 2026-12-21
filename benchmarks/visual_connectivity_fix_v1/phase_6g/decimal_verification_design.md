@@ -1,0 +1,3 @@
+# Decimal verification design
+
+Mechanical path measures terminal wheel luminance/chroma against preceding wheel cells, inter-wheel edge evidence and crude extent completeness; a contrasting wheel is only a candidate and `supported` remains false absent validated scale-mark evidence. Digital path thresholds both polarities and evaluates small compact lower-baseline connected components between display margins. Candidate points remain ambiguous because dust, glare and fragments can mimic them. Raw digits and OCR punctuation are preserved separately. Hypotheses are emitted but never selected. Debug imagery requires `OCR_VISUAL_DEBUG_DIR`.

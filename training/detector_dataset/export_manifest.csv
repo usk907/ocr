@@ -1,0 +1,43 @@
+file,sha256,group_id,correlation_group_id,split_group,split,class_id,class_name,width,height,bbox_xyxy,annotation_source,approved_by_human
+od1.jpg,2be5ff403fafa3c7e4f2e2342624fcf1a8d074c414c0c490ec123dce692bee8a,visgrp_0001,,visgrp_0001,val,0,mechanical,765,1020,"[157.12, 405.15, 663.95, 528.48]",human,True
+od32.jpg,04c87c573cad52de3f7d988ff06814dd0fc1ac638f5402aeaf05f9cf3eed1c8f,visgrp_0011,,visgrp_0011,val,0,mechanical,1000,750,"[483.0, 330.0, 551.0, 503.0]",human,True
+ODO V 1.jpg,09ca23d92843928e1449f446c8b4819da7e3b7805da59c547eee9ad3fcf00c47,visgrp_0040,,visgrp_0040,test,0,mechanical,750,1000,"[282.9, 445.6, 459.97, 512.08]",human,True
+ODO V 14.jpg,a5340fc824d22613c320b36b400a53b74972375033a3b6e5e25708483189f20c,visgrp_0043,,visgrp_0043,train,0,mechanical,1024,768,"[307.84, 282.16, 382.89, 460.24]",human,True
+odo_0056.jpg,843da0756489e8005b862cf4526874c5e36a201f6cb0edbbd2118f36819a0426,visgrp_0137,,visgrp_0137,train,0,mechanical,1024,768,"[394.0, 326.68, 470.66, 522.0]",human,True
+odo_0706.jpg,198b1864a657eb5c6f9e4dee5392c9a4773c336ad627505f4238e0679a87cec7,visgrp_0786,corr_same_vehicle_001,corr_same_vehicle_001,train,0,mechanical,765,1020,"[282.14, 423.73, 435.88, 474.42]",human,True
+odo_0309.jpg,9ca4bdd4258f2920a52f581c0d89a936d76840b013158aa582c1bcb6424707da,visgrp_0390,corr_same_vehicle_001,corr_same_vehicle_001,train,0,mechanical,765,1020,"[292.27, 403.46, 456.15, 465.97]",human,True
+odo_0453.jpg,a58230700db5a8742f208f0d16cd129514cbed9f1b8ac8df6af4df7aaf24f214,visgrp_0534,,visgrp_0534,train,0,mechanical,1024,768,"[222.61, 359.75, 284.94, 527.66]",human,True
+ODO V 22.jpg,c7a8ae102f20df1373a8e7775600179ebffdea1b1cf9344917250c3937e5c21f,visgrp_0047,,visgrp_0047,train,0,mechanical,765,1020,"[255.11, 307.16, 516.97, 410.22]",human,True
+odo_0273.jpg,be8e3a18a69ea2f6ab8d589622139ce818b5a80b3345644f0a9a26d37fe4891b,visgrp_0354,,visgrp_0354,train,0,mechanical,765,1020,"[327.75, 352.78, 464.6, 413.6]",human,True
+odo_0764.jpg,b5e9fef163c97f0d8a6ac705c25de972c0cfa8ed138ae37d54de9d2b33630dc3,visgrp_0844,,visgrp_0844,train,0,mechanical,768,1024,"[240.52, 309.96, 381.3, 479.56]",human,True
+odo_0368.jpg,41ff1967dd9b004ace91c28510bb9767571490d4cf36c2e3ef5bef9eb00f9b87,visgrp_0449,,visgrp_0449,test,0,mechanical,768,1024,"[276.46, 388.4, 381.61, 574.97]",human,True
+od44.jpg,0b8b54742239e6424a901d97f356831168b3f3f70e0875ea248e7e1ea206f95f,visgrp_0018,,visgrp_0018,train,0,mechanical,768,1020,"[229.76, 320.68, 278.76, 467.66]",human,True
+ODO VIK 08.jpg,6046c51cea2944afe1f2fd6fe4c72e0d2d65fc71494366769c404407a314fb5a,visgrp_0081,,visgrp_0081,train,0,mechanical,768,1024,"[361.26, 427.09, 498.64, 481.36]",human,True
+od80.jpg,7739ec4d00537cb374f3b14e3cf50c9a672c4e155982a20353ec51fb82543cd4,visgrp_0029,,visgrp_0029,train,0,mechanical,612,816,"[202.73, 184.91, 471.69, 303.85]",human,True
+odo_0446.jpg,ecb90ac95ffecc9951a1c3ed3a7a0cc66a5b5f2ce0b579116763874595537718,visgrp_0527,,visgrp_0527,val,0,mechanical,612,816,"[283.83, 428.19, 497.37, 614.7]",human,True
+ODO VIK 036.jpg,9dbd18e55352bd60c20bf7e0f00b098b3a34c9b0f5c47d722134114816e0964b,visgrp_0073,,visgrp_0073,train,0,mechanical,612,816,"[254.1, 418.41, 331.6, 454.4]",human,True
+odo_0503.jpg,1a0715d143dfe2c0fa1508a19dee473d49419101e6db9d59d3383f6d214f5b8e,visgrp_0584,,visgrp_0584,train,0,mechanical,765,1020,"[233.14, 432.18, 511.9, 557.2]",human,True
+odo_0106.jpg,378ea150112d0b47aa0342682abe2177366f47d2a3c1e192a7109af26eb2efc1,visgrp_0187,,visgrp_0187,train,0,mechanical,765,1020,"[251.73, 401.77, 522.04, 521.72]",human,True
+odo_0722.jpg,022646c3ba8fc9d9048be8a0db2a684c6296c5469cb9cd1667304c03bfd112df,visgrp_0802,,visgrp_0802,train,0,mechanical,1000,750,"[526.71, 377.41, 643.48, 514.05]",human,True
+od51.jpg,d408e95ddb08fc51b08fcc604df11ac4d2b5854d1b283c8b16bd87531dbfaf87,visgrp_0020,,visgrp_0020,test,0,mechanical,612,816,"[174.35, 352.5, 328.43, 397.1]",human,True
+odo_0139.jpg,f62d869f5510462c811862d00358330db8c4683c7dcfd8eafd9ee4b38ec75fdf,visgrp_0220,,visgrp_0220,train,0,mechanical,612,816,"[212.19, 367.37, 328.43, 418.73]",human,True
+ODO V 47.jpg,05f4a4dd4c2dde8c5fc0642fc6f029c11f0aef04f23259cba57f316e8c4d42c6,visgrp_0058,,visgrp_0058,test,0,mechanical,612,816,"[343.29, 253.84, 421.68, 503.88]",human,True
+odo_0160.jpg,3946f8cea4f619ba19d50cf2ca8af98db41f31f97b4b1fe60556f693f961337d,visgrp_0241,,visgrp_0241,train,0,mechanical,750,1000,"[367.7, 388.92, 443.89, 561.18]",human,True
+odo_0065.jpg,e3d7b0d7cc131681855f80c6260f2423c07f9931197660e93889a8fb2b4ce0f2,visgrp_0146,,visgrp_0146,test,0,mechanical,612,816,"[183.81, 251.14, 366.27, 314.66]",human,True
+odo_0536.jpg,f4e107c1d4c731c1fff39bc4cdc5a1b6e572bd86a365888121598a7e3c4e6c5f,visgrp_0617,,visgrp_0617,train,0,mechanical,612,816,"[247.33, 390.35, 374.38, 430.89]",human,True
+odo_0763.jpg,3a55a6bbc55419cad643f92f6a32e026bbc72fb459bd1e0eeadcc092b8694cce,visgrp_0843,,visgrp_0843,train,0,mechanical,612,816,"[258.15, 320.06, 409.52, 372.78]",human,True
+odo_0557.jpg,c6b002ad3f3ee5942c1ad0337197e53bd4305d2e823e8a5ce441affe35486133,visgrp_0638,,visgrp_0638,train,0,mechanical,750,1000,"[375.98, 436.96, 430.64, 587.68]",human,True
+odo_0462.jpg,a63fddf9e4e5e31d60643a2e3f6ec887c6c2595c2dc4b20e9c2b81484203e714,visgrp_0543,,visgrp_0543,train,0,mechanical,612,816,"[193.27, 356.56, 404.11, 426.84]",human,True
+odo_0105.jpg,ac6a86b7c2f4e6a0b1725ce14ec3d50a7da4de92372c245249485adad63698f4,visgrp_0186,,visgrp_0186,val,0,mechanical,765,1020,"[305.79, 433.87, 537.24, 526.79]",human,True
+ODO V 15.jpg,8735fe39fa3228041d0e96e7fc834e32256f7e338825d613d877016c02c4257f,visgrp_0044,,visgrp_0044,train,0,mechanical,600,800,"[230.31, 352.13, 324.39, 564.14]",human,True
+odo_0504.jpg,40429ea2bb904fbc53038556c20da919b54dbb92de38c01f88f97a1103b9a0d6,visgrp_0585,,visgrp_0585,train,0,mechanical,765,1020,"[288.89, 523.41, 511.9, 623.09]",human,True
+odo_0707.jpg,017fda1b542c2772401d3835c370cf5c938f81fd818ccc0a566ef7ec2c904373,visgrp_0787,,visgrp_0787,train,0,mechanical,765,1020,"[190.59, 443.9, 278.44, 619.6]",human,True
+odo_0781.jpg,b32c938ce995bb71e28b3b7a07ee879d8b469a7618b31ad4aff2c52d71046814,visgrp_0861,,visgrp_0861,val,0,mechanical,960,1280,"[303.17, 608.07, 725.07, 917.6]",human,True
+odo_0428.jpg,e9cb2b03d3905aa28d1ef159d7e00016a398ed9f08d21f488718ceb19e89f32d,visgrp_0509,,visgrp_0509,train,1,digital,864,1152,"[332.01, 369.81, 538.08, 455.67]",human,True
+odo_0326.jpg,8ad6cb9b523e55332903cce62d0b874dedaeeb0df6ebcb277a0fde9eedafa111,visgrp_0407,,visgrp_0407,train,1,digital,1156,867,"[525.59, 299.86, 574.41, 433.41]",human,True
+odo_0328.jpg,d3f3d3c1a173e300333a39c3904b3e51b6adabc442ea4adf0b364abe5369afe5,visgrp_0409,,visgrp_0409,train,1,digital,1156,867,"[555.26, 370.45, 580.55, 448.68]",human,True
+odo_0725.jpg,bb279c4d103d35444fea5518f2f2d92666abf20a22b2ce30ad7efea2ad3b3bfd,visgrp_0805,,visgrp_0805,train,1,digital,1156,867,"[629.81, 416.44, 653.34, 506.74]",human,True
+odo_0777.jpg,87be47460b85572661757b41b7ddcfd2ca850b1e04c79e8b7d40a60dc9f93a6f,visgrp_0857,,visgrp_0857,train,0,mechanical,960,1280,"[239.57, 661.07, 640.27, 976.96]",human,True
+odo_0346.jpg,cba96600c21dc59c15b459d6225b5273c3153540e0ddc99e2a53879a302aa4fc,visgrp_0427,,visgrp_0427,val,1,digital,1024,768,"[661.47, 282.16, 758.14, 317.77]",human,True
+odo_0744.jpg,a6a4b8f23f2f5540d30747474abaa18752e19d024695a728fae76ba461e6f968,visgrp_0824,,visgrp_0824,test,1,digital,1024,768,"[661.47, 330.49, 772.13, 367.38]",human,True
+odo_0646.jpg,250bac227a8ff453651488a112b632cad8a45bb2960af18ea569b432fa85a645,visgrp_0726,,visgrp_0726,train,1,digital,1020,765,"[119.11, 301.33, 274.96, 504.06]",human,True

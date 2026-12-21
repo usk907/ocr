@@ -1,0 +1,8 @@
+path,status,memory_behavior,notes
+full/orientations,connected,source frame on demand,validated in 6C
+adaptive,connected,frame reconstructed only with shadow enabled,enhance callback exact
+deskew,connected conditional,processed crop retained only when shadow enabled,exact rotate affine and center crop metadata
+region,connected conditional,crops retained only when shadow enabled,selected region direct-window verification
+KM-anchor,connected conditional,crop retained only when shadow enabled,synthetic crop box marked conceptually crop-local
+short-drum polarity,connected conditional,crop retained only when shadow enabled,local frame direct verification
+cropped recovery,connected conditional,diagnostics crop only when requested,verifies before existing return

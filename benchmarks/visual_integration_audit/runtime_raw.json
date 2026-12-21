@@ -1,0 +1,382 @@
+[
+  {
+    "image": "odo1.jfif",
+    "mode": "0",
+    "missing": true
+  },
+  {
+    "image": "odo_0415.jpg",
+    "mode": "0",
+    "path": "dataset\\raw_images\\odo_0415.jpg",
+    "status": 200,
+    "time": 1.354,
+    "reading": {
+      "value": 27722.4,
+      "confidence": 0.937,
+      "level": "high",
+      "ocrConfidence": 0.937,
+      "decimalPlacementConfidence": 0.94,
+      "decimalStatus": "decimal",
+      "requiresReview": false
+    },
+    "passUsed": "rotated_90_cw",
+    "redo": false,
+    "visualLogs": false
+  },
+  {
+    "image": "od13.jpg",
+    "mode": "0",
+    "path": "dataset\\faulty_odo\\od13.jpg",
+    "status": 200,
+    "time": 1.039,
+    "reading": {
+      "value": 24914,
+      "confidence": 0.83,
+      "level": "medium",
+      "ocrConfidence": 0.983,
+      "requiresReview": true
+    },
+    "passUsed": "original_region",
+    "redo": false,
+    "visualLogs": false
+  },
+  {
+    "image": "od51.jpg",
+    "mode": "0",
+    "path": "dataset\\faulty_odo\\od51.jpg",
+    "status": 200,
+    "time": 1.759,
+    "reading": null,
+    "passUsed": "rotated_180_region",
+    "redo": true,
+    "visualLogs": false
+  },
+  {
+    "image": "od70.jpg",
+    "mode": "0",
+    "path": "dataset\\faulty_odo\\od70.jpg",
+    "status": 200,
+    "time": 1.907,
+    "reading": {
+      "value": 55261.8,
+      "confidence": 0.854,
+      "level": "medium",
+      "ocrConfidence": 0.922,
+      "decimalPlacementConfidence": 0.854,
+      "decimalStatus": "decimal",
+      "requiresReview": true
+    },
+    "passUsed": "original_region",
+    "redo": false,
+    "visualLogs": false
+  },
+  {
+    "image": "od7.webp",
+    "mode": "0",
+    "missing": true
+  },
+  {
+    "image": "ODO V 37.jpg",
+    "mode": "0",
+    "path": "dataset\\faulty_odo\\ODO V 37.jpg",
+    "status": 200,
+    "time": 1.266,
+    "reading": {
+      "value": 114187,
+      "confidence": 0.83,
+      "level": "medium",
+      "ocrConfidence": 0.965,
+      "requiresReview": true
+    },
+    "passUsed": "original_region",
+    "redo": false,
+    "visualLogs": false
+  },
+  {
+    "image": "ODO V 47.jpg",
+    "mode": "0",
+    "path": "dataset\\faulty_odo\\ODO V 47.jpg",
+    "status": 200,
+    "time": 2.668,
+    "reading": {
+      "value": 58505,
+      "confidence": 0.79,
+      "level": "medium",
+      "ocrConfidence": 1.0,
+      "requiresReview": true
+    },
+    "passUsed": "rotated_90_ccw_km_anchor",
+    "redo": false,
+    "visualLogs": false
+  },
+  {
+    "image": "od39.jpg",
+    "mode": "0",
+    "path": "dataset\\faulty_odo\\od39.jpg",
+    "status": 200,
+    "time": 1.148,
+    "reading": {
+      "value": 104648,
+      "confidence": 0.83,
+      "level": "medium",
+      "ocrConfidence": 0.999,
+      "requiresReview": true
+    },
+    "passUsed": "rotated_180",
+    "redo": false,
+    "visualLogs": false
+  },
+  {
+    "image": "od37.jpg",
+    "mode": "0",
+    "path": "dataset\\faulty_odo\\od37.jpg",
+    "status": 200,
+    "time": 2.348,
+    "reading": {
+      "value": 41291.3,
+      "confidence": 0.87,
+      "level": "medium",
+      "ocrConfidence": 0.92,
+      "decimalPlacementConfidence": 0.97,
+      "decimalStatus": "decimal",
+      "requiresReview": true
+    },
+    "passUsed": "rotated_90_cw_polarity",
+    "redo": false,
+    "visualLogs": false
+  },
+  {
+    "image": "reconstructed_digital_decimal.png",
+    "mode": "0",
+    "path": "reconstructed_digital_decimal.png",
+    "status": 200,
+    "time": 4.502,
+    "reading": null,
+    "passUsed": "rotated_90_cw",
+    "redo": true,
+    "visualLogs": false
+  },
+  {
+    "image": "reconstructed_digital_integer.png",
+    "mode": "0",
+    "path": "reconstructed_digital_integer.png",
+    "status": 200,
+    "time": 3.619,
+    "reading": null,
+    "passUsed": "rotated_90_cw",
+    "redo": true,
+    "visualLogs": false
+  },
+  {
+    "image": "reconstructed_mechanical_decimal.png",
+    "mode": "0",
+    "path": "reconstructed_mechanical_decimal.png",
+    "status": 200,
+    "time": 3.848,
+    "reading": null,
+    "passUsed": "original_region",
+    "redo": true,
+    "visualLogs": false
+  },
+  {
+    "image": "reconstructed_mechanical_integer.png",
+    "mode": "0",
+    "path": "reconstructed_mechanical_integer.png",
+    "status": 200,
+    "time": 3.95,
+    "reading": null,
+    "passUsed": "original_region",
+    "redo": true,
+    "visualLogs": false
+  },
+  {
+    "image": "odo1.jfif",
+    "mode": "1",
+    "missing": true
+  },
+  {
+    "image": "odo_0415.jpg",
+    "mode": "1",
+    "path": "dataset\\raw_images\\odo_0415.jpg",
+    "status": 200,
+    "time": 0.838,
+    "reading": {
+      "value": 27722.4,
+      "confidence": 0.937,
+      "level": "high",
+      "ocrConfidence": 0.937,
+      "decimalPlacementConfidence": 0.94,
+      "decimalStatus": "decimal",
+      "requiresReview": false
+    },
+    "passUsed": "rotated_90_cw",
+    "redo": false,
+    "visualLogs": false
+  },
+  {
+    "image": "od13.jpg",
+    "mode": "1",
+    "path": "dataset\\faulty_odo\\od13.jpg",
+    "status": 200,
+    "time": 1.071,
+    "reading": {
+      "value": 24914,
+      "confidence": 0.83,
+      "level": "medium",
+      "ocrConfidence": 0.983,
+      "requiresReview": true
+    },
+    "passUsed": "original_region",
+    "redo": false,
+    "visualLogs": false
+  },
+  {
+    "image": "od51.jpg",
+    "mode": "1",
+    "path": "dataset\\faulty_odo\\od51.jpg",
+    "status": 200,
+    "time": 1.744,
+    "reading": null,
+    "passUsed": "rotated_180_region",
+    "redo": true,
+    "visualLogs": false
+  },
+  {
+    "image": "od70.jpg",
+    "mode": "1",
+    "path": "dataset\\faulty_odo\\od70.jpg",
+    "status": 200,
+    "time": 1.963,
+    "reading": {
+      "value": 55261.8,
+      "confidence": 0.854,
+      "level": "medium",
+      "ocrConfidence": 0.922,
+      "decimalPlacementConfidence": 0.854,
+      "decimalStatus": "decimal",
+      "requiresReview": true
+    },
+    "passUsed": "original_region",
+    "redo": false,
+    "visualLogs": false
+  },
+  {
+    "image": "od7.webp",
+    "mode": "1",
+    "missing": true
+  },
+  {
+    "image": "ODO V 37.jpg",
+    "mode": "1",
+    "path": "dataset\\faulty_odo\\ODO V 37.jpg",
+    "status": 200,
+    "time": 1.324,
+    "reading": {
+      "value": 114187,
+      "confidence": 0.83,
+      "level": "medium",
+      "ocrConfidence": 0.965,
+      "requiresReview": true
+    },
+    "passUsed": "original_region",
+    "redo": false,
+    "visualLogs": false
+  },
+  {
+    "image": "ODO V 47.jpg",
+    "mode": "1",
+    "path": "dataset\\faulty_odo\\ODO V 47.jpg",
+    "status": 200,
+    "time": 2.666,
+    "reading": {
+      "value": 58505,
+      "confidence": 0.79,
+      "level": "medium",
+      "ocrConfidence": 1.0,
+      "requiresReview": true
+    },
+    "passUsed": "rotated_90_ccw_km_anchor",
+    "redo": false,
+    "visualLogs": false
+  },
+  {
+    "image": "od39.jpg",
+    "mode": "1",
+    "path": "dataset\\faulty_odo\\od39.jpg",
+    "status": 200,
+    "time": 1.164,
+    "reading": {
+      "value": 104648,
+      "confidence": 0.83,
+      "level": "medium",
+      "ocrConfidence": 0.999,
+      "requiresReview": true
+    },
+    "passUsed": "rotated_180",
+    "redo": false,
+    "visualLogs": false
+  },
+  {
+    "image": "od37.jpg",
+    "mode": "1",
+    "path": "dataset\\faulty_odo\\od37.jpg",
+    "status": 200,
+    "time": 2.325,
+    "reading": {
+      "value": 41291.3,
+      "confidence": 0.87,
+      "level": "medium",
+      "ocrConfidence": 0.92,
+      "decimalPlacementConfidence": 0.97,
+      "decimalStatus": "decimal",
+      "requiresReview": true
+    },
+    "passUsed": "rotated_90_cw_polarity",
+    "redo": false,
+    "visualLogs": false
+  },
+  {
+    "image": "reconstructed_digital_decimal.png",
+    "mode": "1",
+    "path": "reconstructed_digital_decimal.png",
+    "status": 200,
+    "time": 4.299,
+    "reading": null,
+    "passUsed": "rotated_90_cw",
+    "redo": true,
+    "visualLogs": false
+  },
+  {
+    "image": "reconstructed_digital_integer.png",
+    "mode": "1",
+    "path": "reconstructed_digital_integer.png",
+    "status": 200,
+    "time": 3.667,
+    "reading": null,
+    "passUsed": "rotated_90_cw",
+    "redo": true,
+    "visualLogs": false
+  },
+  {
+    "image": "reconstructed_mechanical_decimal.png",
+    "mode": "1",
+    "path": "reconstructed_mechanical_decimal.png",
+    "status": 200,
+    "time": 3.979,
+    "reading": null,
+    "passUsed": "original_region",
+    "redo": true,
+    "visualLogs": false
+  },
+  {
+    "image": "reconstructed_mechanical_integer.png",
+    "mode": "1",
+    "path": "reconstructed_mechanical_integer.png",
+    "status": 200,
+    "time": 3.864,
+    "reading": null,
+    "passUsed": "original_region",
+    "redo": true,
+    "visualLogs": false
+  }
+]

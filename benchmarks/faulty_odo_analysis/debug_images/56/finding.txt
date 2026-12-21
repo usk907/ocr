@@ -1,0 +1,6 @@
+ODO V 38.jpg  P3  Orientation and recognition
+Sideways reflection. No dependable full digital reading.
+Selected 7_deskew25.0   Candidate 5005   Returned None
+Odometer reading confidence is too low. Please retake the photo clearly with better lighting and no glare.
+main.py 182-235 run_best_pass
+Only original and quarter turns are directly tested. Try 180 degrees and local row rectification when anchors disagree.

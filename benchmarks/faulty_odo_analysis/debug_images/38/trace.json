@@ -1,0 +1,1064 @@
+{
+ "id": 38,
+ "image": "dataset\\faulty_odo\\od97.jpg",
+ "sha256": "f6daa4a365ef24bf187ef48ac5bf3652582f0b398b47a6d60804281886e8443c",
+ "width": 612,
+ "height": 816,
+ "passes": [
+  {
+   "angle": null,
+   "detections": [
+    {
+     "text": "9159",
+     "confidence": 0.659,
+     "box": [
+      [
+       152.0,
+       191.0
+      ],
+      [
+       480.0,
+       111.0
+      ],
+      [
+       522.0,
+       281.0
+      ],
+      [
+       194.0,
+       361.0
+      ]
+     ]
+    }
+   ],
+   "parsed": {
+    "odometer": {
+     "value": 9159,
+     "confidence": 0.659,
+     "level": "low",
+     "ocrConfidence": 0.659,
+     "requiresReview": true
+    },
+    "trip": null,
+    "unit": {
+     "value": "km",
+     "confidence": null,
+     "level": "default",
+     "requiresReview": true
+    },
+    "_clipped": false
+   },
+   "candidates": [
+    {
+     "raw": "9159",
+     "value": 9159.0,
+     "digits": 4,
+     "is_decimal": false,
+     "has_unit": false,
+     "from_speedo_merge": false,
+     "suspected_clipped": false,
+     "suspected_overflow": false,
+     "suspected_noisy": false,
+     "box": [
+      [
+       152.0,
+       191.0
+      ],
+      [
+       480.0,
+       111.0
+      ],
+      [
+       522.0,
+       281.0
+      ],
+      [
+       194.0,
+       361.0
+      ]
+     ],
+     "start_frac": 0.0,
+     "decimal_status": null,
+     "decimal_confidence": null,
+     "decimal_reason": null,
+     "requires_review": false,
+     "center": [
+      337.0,
+      236.0
+     ],
+     "confidence": 0.659,
+     "from_odo_box": false,
+     "from_trip_box": false,
+     "trip_sub": null,
+     "used": true
+    }
+   ],
+   "pick": {
+    "raw": "9159",
+    "value": 9159.0,
+    "digits": 4,
+    "is_decimal": false,
+    "has_unit": false,
+    "from_speedo_merge": false,
+    "suspected_clipped": false,
+    "suspected_overflow": false,
+    "suspected_noisy": false,
+    "box": [
+     [
+      152.0,
+      191.0
+     ],
+     [
+      480.0,
+      111.0
+     ],
+     [
+      522.0,
+      281.0
+     ],
+     [
+      194.0,
+      361.0
+     ]
+    ],
+    "start_frac": 0.0,
+    "decimal_status": null,
+    "decimal_confidence": null,
+    "decimal_reason": null,
+    "requires_review": false,
+    "center": [
+     337.0,
+     236.0
+    ],
+    "confidence": 0.659,
+    "from_odo_box": false,
+    "from_trip_box": false,
+    "trip_sub": null,
+    "used": true
+   },
+   "selected": true,
+   "frame": "0_input",
+   "rank": [
+    1,
+    1,
+    1,
+    1,
+    0.659,
+    0
+   ]
+  },
+  {
+   "angle": null,
+   "detections": [
+    {
+     "text": "915.9",
+     "confidence": 0.987,
+     "box": [
+      [
+       533.0,
+       207.0
+      ],
+      [
+       610.0,
+       191.0
+      ],
+      [
+       659.0,
+       433.0
+      ],
+      [
+       581.0,
+       449.0
+      ]
+     ]
+    }
+   ],
+   "parsed": {
+    "odometer": null,
+    "trip": {
+     "value": 915.9,
+     "confidence": 0.987,
+     "level": "high",
+     "ocrConfidence": 0.987
+    },
+    "unit": {
+     "value": "km",
+     "confidence": null,
+     "level": "default"
+    },
+    "_clipped": false
+   },
+   "candidates": [
+    {
+     "raw": "915.9",
+     "value": 915.9,
+     "digits": 3,
+     "is_decimal": true,
+     "has_unit": false,
+     "from_speedo_merge": false,
+     "suspected_clipped": false,
+     "suspected_overflow": false,
+     "suspected_noisy": false,
+     "box": [
+      [
+       533.0,
+       207.0
+      ],
+      [
+       610.0,
+       191.0
+      ],
+      [
+       659.0,
+       433.0
+      ],
+      [
+       581.0,
+       449.0
+      ]
+     ],
+     "start_frac": 0.0,
+     "decimal_status": null,
+     "decimal_confidence": null,
+     "decimal_reason": null,
+     "requires_review": false,
+     "center": [
+      595.75,
+      320.0
+     ],
+     "confidence": 0.987,
+     "from_odo_box": false,
+     "from_trip_box": false,
+     "trip_sub": null,
+     "used": false
+    }
+   ],
+   "pick": null,
+   "selected": false,
+   "frame": "1_cw",
+   "rank": [
+    0,
+    0,
+    1,
+    0,
+    0.0,
+    0
+   ]
+  },
+  {
+   "angle": null,
+   "detections": [
+    {
+     "text": "1",
+     "confidence": 0.52,
+     "box": [
+      [
+       535.0,
+       0.0
+      ],
+      [
+       767.0,
+       0.0
+      ],
+      [
+       767.0,
+       208.0
+      ],
+      [
+       535.0,
+       208.0
+      ]
+     ]
+    },
+    {
+     "text": "5516",
+     "confidence": 0.857,
+     "box": [
+      [
+       143.0,
+       120.0
+      ],
+      [
+       285.0,
+       109.0
+      ],
+      [
+       308.0,
+       414.0
+      ],
+      [
+       166.0,
+       425.0
+      ]
+     ]
+    },
+    {
+     "text": "ON",
+     "confidence": 0.911,
+     "box": [
+      [
+       752.0,
+       573.0
+      ],
+      [
+       812.0,
+       552.0
+      ],
+      [
+       815.0,
+       590.0
+      ],
+      [
+       765.0,
+       611.0
+      ]
+     ]
+    }
+   ],
+   "parsed": {
+    "odometer": {
+     "value": 5516,
+     "confidence": 0.857,
+     "level": "medium",
+     "ocrConfidence": 0.857
+    },
+    "trip": null,
+    "unit": {
+     "value": "km",
+     "confidence": null,
+     "level": "default"
+    },
+    "_clipped": false
+   },
+   "candidates": [
+    {
+     "raw": "5516",
+     "value": 5516.0,
+     "digits": 4,
+     "is_decimal": false,
+     "has_unit": false,
+     "from_speedo_merge": false,
+     "suspected_clipped": false,
+     "suspected_overflow": false,
+     "suspected_noisy": false,
+     "box": [
+      [
+       143.0,
+       120.0
+      ],
+      [
+       285.0,
+       109.0
+      ],
+      [
+       308.0,
+       414.0
+      ],
+      [
+       166.0,
+       425.0
+      ]
+     ],
+     "start_frac": 0.0,
+     "decimal_status": null,
+     "decimal_confidence": null,
+     "decimal_reason": null,
+     "requires_review": false,
+     "center": [
+      225.5,
+      267.0
+     ],
+     "confidence": 0.857,
+     "from_odo_box": false,
+     "from_trip_box": false,
+     "trip_sub": null,
+     "used": true
+    }
+   ],
+   "pick": {
+    "raw": "5516",
+    "value": 5516.0,
+    "digits": 4,
+    "is_decimal": false,
+    "has_unit": false,
+    "from_speedo_merge": false,
+    "suspected_clipped": false,
+    "suspected_overflow": false,
+    "suspected_noisy": false,
+    "box": [
+     [
+      143.0,
+      120.0
+     ],
+     [
+      285.0,
+      109.0
+     ],
+     [
+      308.0,
+      414.0
+     ],
+     [
+      166.0,
+      425.0
+     ]
+    ],
+    "start_frac": 0.0,
+    "decimal_status": null,
+    "decimal_confidence": null,
+    "decimal_reason": null,
+    "requires_review": false,
+    "center": [
+     225.5,
+     267.0
+    ],
+    "confidence": 0.857,
+    "from_odo_box": false,
+    "from_trip_box": false,
+    "trip_sub": null,
+    "used": true
+   },
+   "selected": false,
+   "frame": "2_ccw",
+   "rank": [
+    1,
+    0,
+    1,
+    1,
+    0.857,
+    0
+   ]
+  },
+  {
+   "angle": null,
+   "detections": [
+    {
+     "text": "915.9.",
+     "confidence": 0.784,
+     "box": [
+      [
+       145.0,
+       193.0
+      ],
+      [
+       511.0,
+       109.0
+      ],
+      [
+       550.0,
+       275.0
+      ],
+      [
+       183.0,
+       359.0
+      ]
+     ]
+    }
+   ],
+   "parsed": {
+    "odometer": null,
+    "trip": {
+     "value": 915.9,
+     "confidence": 0.784,
+     "level": "medium",
+     "ocrConfidence": 0.784
+    },
+    "unit": {
+     "value": "km",
+     "confidence": null,
+     "level": "default"
+    },
+    "_clipped": false
+   },
+   "candidates": [
+    {
+     "raw": "915.9",
+     "value": 915.9,
+     "digits": 3,
+     "is_decimal": true,
+     "has_unit": false,
+     "from_speedo_merge": false,
+     "suspected_clipped": false,
+     "suspected_overflow": false,
+     "suspected_noisy": false,
+     "box": [
+      [
+       145.0,
+       193.0
+      ],
+      [
+       511.0,
+       109.0
+      ],
+      [
+       550.0,
+       275.0
+      ],
+      [
+       183.0,
+       359.0
+      ]
+     ],
+     "start_frac": 0.0,
+     "decimal_status": null,
+     "decimal_confidence": null,
+     "decimal_reason": null,
+     "requires_review": false,
+     "center": [
+      347.25,
+      234.0
+     ],
+     "confidence": 0.784,
+     "from_odo_box": false,
+     "from_trip_box": false,
+     "trip_sub": null,
+     "used": false
+    }
+   ],
+   "pick": null,
+   "selected": false,
+   "frame": "3_adaptive",
+   "rank": [
+    0,
+    1,
+    1,
+    0,
+    0.0,
+    0
+   ]
+  },
+  {
+   "angle": -8.3,
+   "detections": [
+    {
+     "text": "915.9km",
+     "confidence": 0.837,
+     "box": [
+      [
+       253.0,
+       140.0
+      ],
+      [
+       835.0,
+       112.0
+      ],
+      [
+       847.0,
+       350.0
+      ],
+      [
+       264.0,
+       379.0
+      ]
+     ]
+    }
+   ],
+   "parsed": {
+    "odometer": null,
+    "trip": {
+     "value": 915.9,
+     "confidence": 0.837,
+     "level": "medium",
+     "ocrConfidence": 0.837
+    },
+    "unit": {
+     "value": "km",
+     "confidence": 0.837,
+     "level": "medium"
+    },
+    "_clipped": false
+   },
+   "candidates": [
+    {
+     "raw": "915.9",
+     "value": 915.9,
+     "digits": 3,
+     "is_decimal": true,
+     "has_unit": true,
+     "from_speedo_merge": false,
+     "suspected_clipped": false,
+     "suspected_overflow": false,
+     "suspected_noisy": false,
+     "box": [
+      [
+       253.0,
+       140.0
+      ],
+      [
+       835.0,
+       112.0
+      ],
+      [
+       847.0,
+       350.0
+      ],
+      [
+       264.0,
+       379.0
+      ]
+     ],
+     "start_frac": 0.0,
+     "decimal_status": null,
+     "decimal_confidence": null,
+     "decimal_reason": null,
+     "requires_review": false,
+     "center": [
+      549.75,
+      245.25
+     ],
+     "confidence": 0.837,
+     "from_odo_box": false,
+     "from_trip_box": false,
+     "trip_sub": null,
+     "used": false
+    }
+   ],
+   "pick": null,
+   "selected": false,
+   "frame": "4_deskew-8.3",
+   "angleRank": [
+    0,
+    0,
+    0
+   ],
+   "angleParse": {
+    "odometer": null,
+    "trip": {
+     "value": 915.9,
+     "confidence": 0.837,
+     "level": "medium",
+     "ocrConfidence": 0.837
+    },
+    "unit": {
+     "value": "km",
+     "confidence": 0.837,
+     "level": "medium"
+    },
+    "_clipped": false
+   },
+   "angleWinner": true,
+   "rank": [
+    0,
+    1,
+    1,
+    0,
+    0.0,
+    1
+   ]
+  },
+  {
+   "angle": 0.0,
+   "detections": [
+    {
+     "text": "915.9k",
+     "confidence": 0.873,
+     "box": [
+      [
+       128.0,
+       117.0
+      ],
+      [
+       698.0,
+       13.0
+      ],
+      [
+       742.0,
+       248.0
+      ],
+      [
+       173.0,
+       353.0
+      ]
+     ]
+    }
+   ],
+   "parsed": {
+    "odometer": null,
+    "trip": null,
+    "unit": {
+     "value": "km",
+     "confidence": null,
+     "level": "default"
+    },
+    "_clipped": false
+   },
+   "candidates": [
+    {
+     "raw": "915",
+     "value": 915.0,
+     "digits": 3,
+     "is_decimal": false,
+     "has_unit": false,
+     "from_speedo_merge": false,
+     "suspected_clipped": false,
+     "suspected_overflow": false,
+     "suspected_noisy": true,
+     "box": [
+      [
+       128.0,
+       117.0
+      ],
+      [
+       698.0,
+       13.0
+      ],
+      [
+       742.0,
+       248.0
+      ],
+      [
+       173.0,
+       353.0
+      ]
+     ],
+     "start_frac": 0.0,
+     "decimal_status": null,
+     "decimal_confidence": null,
+     "decimal_reason": null,
+     "requires_review": false,
+     "center": [
+      435.25,
+      182.75
+     ],
+     "confidence": 0.873,
+     "from_odo_box": false,
+     "from_trip_box": false,
+     "trip_sub": null,
+     "used": false
+    }
+   ],
+   "pick": null,
+   "selected": false,
+   "frame": "5_deskew0.0",
+   "angleRank": [
+    0,
+    0,
+    0
+   ],
+   "angleParse": {
+    "odometer": null,
+    "trip": null,
+    "unit": {
+     "value": "km",
+     "confidence": null,
+     "level": "default"
+    },
+    "_clipped": false
+   }
+  },
+  {
+   "angle": -25.0,
+   "detections": [],
+   "parsed": {
+    "odometer": null,
+    "trip": null,
+    "unit": {
+     "value": "km",
+     "confidence": null,
+     "level": "default"
+    },
+    "_clipped": false
+   },
+   "candidates": [],
+   "pick": null,
+   "selected": false,
+   "frame": "6_deskew-25.0",
+   "angleRank": [
+    0,
+    0,
+    0
+   ],
+   "angleParse": {
+    "odometer": null,
+    "trip": null,
+    "unit": {
+     "value": "km",
+     "confidence": null,
+     "level": "default"
+    },
+    "_clipped": false
+   }
+  },
+  {
+   "angle": 25.0,
+   "detections": [
+    {
+     "text": "915.9km",
+     "confidence": 0.948,
+     "box": [
+      [
+       182.0,
+       357.0
+      ],
+      [
+       642.0,
+       65.0
+      ],
+      [
+       739.0,
+       215.0
+      ],
+      [
+       280.0,
+       508.0
+      ]
+     ]
+    }
+   ],
+   "parsed": {
+    "odometer": null,
+    "trip": {
+     "value": 915.9,
+     "confidence": 0.948,
+     "level": "high",
+     "ocrConfidence": 0.948
+    },
+    "unit": {
+     "value": "km",
+     "confidence": 0.948,
+     "level": "high"
+    },
+    "_clipped": false
+   },
+   "candidates": [
+    {
+     "raw": "915.9",
+     "value": 915.9,
+     "digits": 3,
+     "is_decimal": true,
+     "has_unit": true,
+     "from_speedo_merge": false,
+     "suspected_clipped": false,
+     "suspected_overflow": false,
+     "suspected_noisy": false,
+     "box": [
+      [
+       182.0,
+       357.0
+      ],
+      [
+       642.0,
+       65.0
+      ],
+      [
+       739.0,
+       215.0
+      ],
+      [
+       280.0,
+       508.0
+      ]
+     ],
+     "start_frac": 0.0,
+     "decimal_status": null,
+     "decimal_confidence": null,
+     "decimal_reason": null,
+     "requires_review": false,
+     "center": [
+      460.75,
+      286.25
+     ],
+     "confidence": 0.948,
+     "from_odo_box": false,
+     "from_trip_box": false,
+     "trip_sub": null,
+     "used": false
+    }
+   ],
+   "pick": null,
+   "selected": false,
+   "frame": "7_deskew25.0",
+   "angleRank": [
+    0,
+    0,
+    0
+   ],
+   "angleParse": {
+    "odometer": null,
+    "trip": {
+     "value": 915.9,
+     "confidence": 0.948,
+     "level": "high",
+     "ocrConfidence": 0.948
+    },
+    "unit": {
+     "value": "km",
+     "confidence": 0.948,
+     "level": "high"
+    },
+    "_clipped": false
+   }
+  },
+  {
+   "angle": 12.0,
+   "detections": [
+    {
+     "text": "915.9km",
+     "confidence": 0.898,
+     "box": [
+      [
+       160.0,
+       234.0
+      ],
+      [
+       686.0,
+       49.0
+      ],
+      [
+       750.0,
+       228.0
+      ],
+      [
+       224.0,
+       413.0
+      ]
+     ]
+    },
+    {
+     "text": "EGET",
+     "confidence": 0.785,
+     "box": [
+      [
+       196.0,
+       1054.0
+      ],
+      [
+       314.0,
+       1000.0
+      ],
+      [
+       335.0,
+       1048.0
+      ],
+      [
+       217.0,
+       1101.0
+      ]
+     ]
+    }
+   ],
+   "parsed": {
+    "odometer": null,
+    "trip": {
+     "value": 915.9,
+     "confidence": 0.898,
+     "level": "medium",
+     "ocrConfidence": 0.898
+    },
+    "unit": {
+     "value": "km",
+     "confidence": 0.898,
+     "level": "medium"
+    },
+    "_clipped": false
+   },
+   "candidates": [
+    {
+     "raw": "915.9",
+     "value": 915.9,
+     "digits": 3,
+     "is_decimal": true,
+     "has_unit": true,
+     "from_speedo_merge": false,
+     "suspected_clipped": false,
+     "suspected_overflow": false,
+     "suspected_noisy": false,
+     "box": [
+      [
+       160.0,
+       234.0
+      ],
+      [
+       686.0,
+       49.0
+      ],
+      [
+       750.0,
+       228.0
+      ],
+      [
+       224.0,
+       413.0
+      ]
+     ],
+     "start_frac": 0.0,
+     "decimal_status": null,
+     "decimal_confidence": null,
+     "decimal_reason": null,
+     "requires_review": false,
+     "center": [
+      455.0,
+      231.0
+     ],
+     "confidence": 0.898,
+     "from_odo_box": false,
+     "from_trip_box": false,
+     "trip_sub": null,
+     "used": false
+    }
+   ],
+   "pick": null,
+   "selected": false,
+   "frame": "8_deskew12.0",
+   "angleRank": [
+    0,
+    0,
+    0
+   ],
+   "angleParse": {
+    "odometer": null,
+    "trip": {
+     "value": 915.9,
+     "confidence": 0.898,
+     "level": "medium",
+     "ocrConfidence": 0.898
+    },
+    "unit": {
+     "value": "km",
+     "confidence": 0.898,
+     "level": "medium"
+    },
+    "_clipped": false
+   }
+  }
+ ],
+ "error": null,
+ "result": {
+  "extractedData": {
+   "odometer": null,
+   "trip": null,
+   "unit": {
+    "value": "km",
+    "confidence": null,
+    "level": "default",
+    "requiresReview": true
+   }
+  },
+  "status": "redo",
+  "redoRequired": true,
+  "message": "Odometer reading confidence is too low. Please retake the photo clearly with better lighting and no glare.",
+  "image": "od97.jpg",
+  "candidateParameters": [
+   {
+    "value": 9159,
+    "confidence": 0.659,
+    "level": "low",
+    "ocrConfidence": 0.659,
+    "requiresReview": true,
+    "field": "odometer"
+   }
+  ],
+  "docType": "odometer",
+  "lighting": "day",
+  "passUsed": "original",
+  "processingTimeSec": 2.805,
+  "allDetectedData": [
+   {
+    "text": "9159",
+    "confidence": 0.659,
+    "level": "low"
+   }
+  ]
+ },
+ "aligned": true
+}

@@ -1,0 +1,10 @@
+{
+  "templateLoadSeconds": 0.09122910001315176,
+  "templateWarmSeconds": 7.999769877642393e-07,
+  "templates": 64,
+  "enrolledSources": 45,
+  "residentTemplateArrayBytes": 290076,
+  "beforeRequestsPeakBytes": 120725504,
+  "targetedPeakBytes": 521252864,
+  "finalPeakBytes": 521252864
+}

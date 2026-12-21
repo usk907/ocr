@@ -1,0 +1,43 @@
+image,verified,display_type,failure_category,baseline_extracted,expected_numeric,notes
+od1.jpg,True,mechanical_decimal,incorrect_reading,161214,15121.4,5 misread as 6 (161214) and tenths /10 missed
+od1.jpg,True,mechanical_decimal,incorrect_decimal_placement,161214,15121.4,5 misread as 6 (161214) and tenths /10 missed
+od24.jpg,False,digital_integer,incorrect_reading,19355,,5th digit occluded by glare; baseline accepted 19355
+od24.jpg,False,digital_integer,false_high_confidence_risk,19355,,5th digit occluded by glare; baseline accepted 19355
+od44.jpg,True,mechanical_decimal,incorrect_decimal_placement,,90365.7,Baseline candidate 290365 merged gear tick 2 and missed /10
+od44.jpg,True,mechanical_decimal,unmerged_tick_redo,,90365.7,Baseline candidate 290365 merged gear tick 2 and missed /10
+od63.jpg,True,mechanical_decimal,missing_reading,,5977.6,Scratches over 77 caused OCR to drop reading (None/redo)
+od65.jpg,True,digital_integer,missing_leading_digits,77062,177062.0,Baseline read 77062 (missing leading 1) with status=success
+od68.jpg,True,digital_integer,missing_reading,,19589.0,Upside-down oblique Hero LCD; baseline returned None/redo
+od8.jpg,False,mechanical_decimal,incorrect_reading,25686.8,,Baseline merged left tick 2 (25686.8) with status=success
+od8.jpg,False,mechanical_decimal,speedo_merge,25686.8,,Baseline merged left tick 2 (25686.8) with status=success
+od80.jpg,True,mechanical_decimal,incorrect_decimal_placement,,18455.5,Baseline candidate 184555 missed /10 and fell into redo
+od84.jpg,False,digital_trip_only,trip_only_no_odometer,,,"Dashboard displays TRIP B 3839.3 and clock 10:23, no total ODO"
+od92.jpg,True,digital_integer,missing_reading,,35904.0,Very low-contrast sunken Suzuki LCD; baseline returned None/redo
+od97.jpg,True,digital_integer,incorrect_reading,5516,114176.0,Dusty LCD 114176 read as 5516 on 180-deg region pass
+ODO V 1.jpg,True,mechanical_decimal,incorrect_trailing_digits,14251.7,14257.4,"Baseline read 14251.7 (7->1, rolling 4->7)"
+ODO V 10.jpg,True,digital_integer,incorrect_reading,80010,65165.0,Small car LCD 65165 misread upside-down as 80010
+ODO V 14.jpg,True,mechanical_decimal,incorrect_decimal_placement,390094,39009.4,90-deg sideways mechanical wheel read 390094; /10 missed
+ODO V 15.jpg,True,mechanical_decimal,missing_reading,,12571.4,Tilted drum read upside-down as trip=1.25 leaving odo=None
+ODO V 15.jpg,True,mechanical_decimal,trip_misclassified,,12571.4,Tilted drum read upside-down as trip=1.25 leaving odo=None
+ODO V 17.jpg,True,digital_integer,incorrect_reading,6560,35904.0,Low-contrast 035904 misread on 180-deg adaptive pass as 6560
+ODO V 21.jpg,True,mechanical_decimal,missing_leading_digits,8504,18504.3,Baseline read 8504 (dropped leading 1 and tenths wheel)
+ODO V 21.jpg,True,mechanical_decimal,incorrect_decimal_placement,8504,18504.3,Baseline read 8504 (dropped leading 1 and tenths wheel)
+ODO V 29.jpg,False,mechanical_decimal,unreadable_or_degraded,,,Tiny tilted dial behind dirt; baseline returned None/redo
+ODO V 3.jpg,False,mechanical_decimal,unreadable_or_degraded,,,Right tenths wheel darkened/blurred beyond verification; baseline None/redo
+ODO V 32.jpg,True,digital_integer,missing_reading,,679.0,3-digit TOTAL 679 below threshold / occluded by cellophane glare; baseline None
+ODO V 38.jpg,True,digital_integer,missing_reading,,100412.0,Oblique sideways Hero LCD 100412; baseline returned None/redo
+ODO V 48.jpg,False,digital_trip_only,clock_mistaken_for_odometer,4222,,Clock 4:22 read rotated 90 CW as odometer 4222 (status=success)
+ODO V 49.jpg,False,mechanical_decimal,incorrect_decimal_placement,,,Leading digit heavily washed in glare; baseline candidate 665516
+ODO V 49.jpg,False,mechanical_decimal,glare_left,,,Leading digit heavily washed in glare; baseline candidate 665516
+ODO V 9.jpg,True,digital_integer,incorrect_reading,92961,19626.0,Sideways 19626 read upside-down as 92961 (status=success)
+ODO VIK 015.jpg,True,digital_integer,missing_reading,,172159.0,90-deg sideways orange/red LCD 172159; baseline returned None/redo
+ODO VIK 032.jpg,True,mechanical_decimal,incorrect_decimal_placement,477492,47749.2,Inverted mechanical 47749.2 read as integer 477492
+ODO VIK 036.jpg,True,mechanical_decimal,incorrect_decimal_placement,715486,71548.5,Read 715486 (5->6 and missed /10)
+ODO VIK 036.jpg,True,mechanical_decimal,incorrect_trailing_digits,715486,71548.5,Read 715486 (5->6 and missed /10)
+ODO VIK 040.jpg,True,digital_integer,candidate_ranking_failure,1017,11773.0,Clock 10:17 PM picked as 1017 over ODO 11773
+ODO VIK 040.jpg,True,digital_integer,clock_mistaken_for_odometer,1017,11773.0,Clock 10:17 PM picked as 1017 over ODO 11773
+ODO VIK 043.jpg,False,mechanical_decimal,unreadable_or_degraded,,,Tenths wheel too small/blurred; baseline returned None/redo
+ODO VIK 06.jpg,False,digital_integer,unreadable_or_degraded,126252,,Dead LCD segments prevent visual verification; baseline None/redo
+ODO VIK 08.jpg,True,mechanical_decimal,incorrect_reading,256911,56911.1,Baseline read 256911 (merged tick 2 and missed /10)
+ODO VIK 08.jpg,True,mechanical_decimal,incorrect_decimal_placement,256911,56911.1,Baseline read 256911 (merged tick 2 and missed /10)
+ODO VIK 08.jpg,True,mechanical_decimal,speedo_merge,256911,56911.1,Baseline read 256911 (merged tick 2 and missed /10)

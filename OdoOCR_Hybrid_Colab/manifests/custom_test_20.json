@@ -1,0 +1,108 @@
+{
+    "dataset": "train.zip",
+    "dataset_image_count": 878,
+    "sample_count": 20,
+    "random_seed": 42,
+    "images": [
+        {
+            "index": 1,
+            "filename": "odo_0573.jpg",
+            "relative_path": "train/odo_0573.jpg"
+        },
+        {
+            "index": 2,
+            "filename": "odo_0033.jpg",
+            "relative_path": "train/odo_0033.jpg"
+        },
+        {
+            "index": 3,
+            "filename": "ODO VIK 015.jpg",
+            "relative_path": "train/ODO VIK 015.jpg"
+        },
+        {
+            "index": 4,
+            "filename": "odo_0678.jpg",
+            "relative_path": "train/odo_0678.jpg"
+        },
+        {
+            "index": 5,
+            "filename": "odo_0200.jpg",
+            "relative_path": "train/odo_0200.jpg"
+        },
+        {
+            "index": 6,
+            "filename": "odo_0169.jpg",
+            "relative_path": "train/odo_0169.jpg"
+        },
+        {
+            "index": 7,
+            "filename": "odo_0147.jpg",
+            "relative_path": "train/odo_0147.jpg"
+        },
+        {
+            "index": 8,
+            "filename": "odo_0061.jpg",
+            "relative_path": "train/odo_0061.jpg"
+        },
+        {
+            "index": 9,
+            "filename": "odo_0673.jpg",
+            "relative_path": "train/odo_0673.jpg"
+        },
+        {
+            "index": 10,
+            "filename": "odo_0023.jpg",
+            "relative_path": "train/odo_0023.jpg"
+        },
+        {
+            "index": 11,
+            "filename": "odo_0611.jpg",
+            "relative_path": "train/odo_0611.jpg"
+        },
+        {
+            "index": 12,
+            "filename": "odo_0677.jpg",
+            "relative_path": "train/odo_0677.jpg"
+        },
+        {
+            "index": 13,
+            "filename": "odo_0477.jpg",
+            "relative_path": "train/odo_0477.jpg"
+        },
+        {
+            "index": 14,
+            "filename": "odo_0008.jpg",
+            "relative_path": "train/odo_0008.jpg"
+        },
+        {
+            "index": 15,
+            "filename": "odo_0523.jpg",
+            "relative_path": "train/odo_0523.jpg"
+        },
+        {
+            "index": 16,
+            "filename": "odo_0351.jpg",
+            "relative_path": "train/odo_0351.jpg"
+        },
+        {
+            "index": 17,
+            "filename": "ODO VIK 036.jpg",
+            "relative_path": "train/ODO VIK 036.jpg"
+        },
+        {
+            "index": 18,
+            "filename": "ODO VIK 028.jpg",
+            "relative_path": "train/ODO VIK 028.jpg"
+        },
+        {
+            "index": 19,
+            "filename": "odo_0014.jpg",
+            "relative_path": "train/odo_0014.jpg"
+        },
+        {
+            "index": 20,
+            "filename": "odo_0142.jpg",
+            "relative_path": "train/odo_0142.jpg"
+        }
+    ]
+}

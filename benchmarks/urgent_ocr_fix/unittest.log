@@ -1,0 +1,296 @@
+C:\Users\kusha\ocr\.venv\Lib\site-packages\fastapi\testclient.py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.
+  from starlette.testclient import TestClient as TestClient  # noqa
+test_ambiguous_rotations (test_acceptance.AcceptanceTests.test_ambiguous_rotations) ... ok
+test_analog_deskew_wired_with_central_fallback_and_yolo_crop (test_acceptance.AcceptanceTests.test_analog_deskew_wired_with_central_fallback_and_yolo_crop) ... ok
+test_analog_dial_69128_suppresses_clipped_9128_and_promotes_to_success (test_acceptance.AcceptanceTests.test_analog_dial_69128_suppresses_clipped_9128_and_promotes_to_success) ... ok
+test_analog_dial_93312_prunes_weak_noise_933312_and_promotes_to_success (test_acceptance.AcceptanceTests.test_analog_dial_93312_prunes_weak_noise_933312_and_promotes_to_success) ... ok
+test_both_distances_precision (test_acceptance.AcceptanceTests.test_both_distances_precision) ... ok
+test_comma_digits_and_varying_label_unit (test_acceptance.AcceptanceTests.test_comma_digits_and_varying_label_unit) ... ok
+test_different_displays_ambiguous (test_acceptance.AcceptanceTests.test_different_displays_ambiguous) ... ok
+test_digital_distance_unit (test_acceptance.AcceptanceTests.test_digital_distance_unit) ... ok
+test_display_detection_alone_does_not_prove_identity_or_orientation (test_acceptance.AcceptanceTests.test_display_detection_alone_does_not_prove_identity_or_orientation) ... ok
+test_displayed_unreadable_trip_preserves_odometer (test_acceptance.AcceptanceTests.test_displayed_unreadable_trip_preserves_odometer) ... ok
+test_duplicate_odometer_candidates_collapsed_after_conflict_check (test_acceptance.AcceptanceTests.test_duplicate_odometer_candidates_collapsed_after_conflict_check) ... ok
+test_high_confidence_clipped_partial_does_not_block_success (test_acceptance.AcceptanceTests.test_high_confidence_clipped_partial_does_not_block_success) ... ok
+test_high_confidence_odometer_skips_redo_even_with_unreadable_trip_and_no_unit (test_acceptance.AcceptanceTests.test_high_confidence_odometer_skips_redo_even_with_unreadable_trip_and_no_unit) ... ok
+test_high_confidence_tripA_and_tripB_skip_redo_without_odometer (test_acceptance.AcceptanceTests.test_high_confidence_tripA_and_tripB_skip_redo_without_odometer) ... ok
+test_high_confidence_unclipped_digit_conflict_keeps_redo (test_acceptance.AcceptanceTests.test_high_confidence_unclipped_digit_conflict_keeps_redo) ... ok
+test_incompatible_units (test_acceptance.AcceptanceTests.test_incompatible_units) ... ok
+test_labelled_and_no_optional_parameters (test_acceptance.AcceptanceTests.test_labelled_and_no_optional_parameters) ... ok
+test_longest_not_automatically_selected (test_acceptance.AcceptanceTests.test_longest_not_automatically_selected) ... ok
+test_mechanical_dial_context (test_acceptance.AcceptanceTests.test_mechanical_dial_context) ... ok
+test_missing_odometer_retains_trip (test_acceptance.AcceptanceTests.test_missing_odometer_retains_trip) ... ok
+test_no_trip_evidence_is_not_asserted_absence (test_acceptance.AcceptanceTests.test_no_trip_evidence_is_not_asserted_absence) ... ok
+test_phone_9838792835_and_keychain_zone_ignored_and_duplicates_collapsed (test_acceptance.AcceptanceTests.test_phone_9838792835_and_keychain_zone_ignored_and_duplicates_collapsed) ... ok
+test_public_response_clean_and_deduplicated (test_acceptance.AcceptanceTests.test_public_response_clean_and_deduplicated) ... ok
+test_rotated_input_is_supported (test_acceptance.AcceptanceTests.test_rotated_input_is_supported) ... ok
+test_rpm_not_odometer (test_acceptance.AcceptanceTests.test_rpm_not_odometer) ... ok
+test_same_orientation_partial_unresolved (test_acceptance.AcceptanceTests.test_same_orientation_partial_unresolved) ... ok
+test_separate_label (test_acceptance.AcceptanceTests.test_separate_label) ... ok
+test_uncertain_trip (test_acceptance.AcceptanceTests.test_uncertain_trip) ... ok
+test_unlabelled_without_yolo (test_acceptance.AcceptanceTests.test_unlabelled_without_yolo) ... ok
+test_wrong_rotation_higher_recognition_and_partial (test_acceptance.AcceptanceTests.test_wrong_rotation_higher_recognition_and_partial) ... ok
+test_adaptive_gate_does_not_change_legacy_diagnostic_fields (test_adaptive_reconstruction.AdaptivePipelineTests.test_adaptive_gate_does_not_change_legacy_diagnostic_fields) ... ok
+test_processing_budget_is_per_request_and_cache_only_hits_remain_available (test_adaptive_reconstruction.AdaptivePipelineTests.test_processing_budget_is_per_request_and_cache_only_hits_remain_available) ... ok
+test_provenance_identity_is_request_local_and_in_cache_key (test_adaptive_reconstruction.AdaptivePipelineTests.test_provenance_identity_is_request_local_and_in_cache_key) ... ok
+test_visual_competition_is_independent_of_ocr_text_and_cached (test_adaptive_reconstruction.AdaptivePipelineTests.test_visual_competition_is_independent_of_ocr_text_and_cached) ... ok
+test_curvature_is_bounded_and_keeps_input (test_adaptive_reconstruction.AdaptiveShapeTests.test_curvature_is_bounded_and_keeps_input) ... ok
+test_inverted_cells_yield_same_mask (test_adaptive_reconstruction.AdaptiveShapeTests.test_inverted_cells_yield_same_mask) ... ok
+test_metrics_distinguish_correct_competing_digit (test_adaptive_reconstruction.AdaptiveShapeTests.test_metrics_distinguish_correct_competing_digit) ... ok
+test_normalization_preserves_aspect_holes_and_small_disjoint_components (test_adaptive_reconstruction.AdaptiveShapeTests.test_normalization_preserves_aspect_holes_and_small_disjoint_components) ... ok
+test_seven_segment_geometry_requires_component_evidence (test_adaptive_reconstruction.AdaptiveShapeTests.test_seven_segment_geometry_requires_component_evidence) ... ok
+test_transition_reports_competing_consecutive_hypotheses (test_adaptive_reconstruction.AdaptiveShapeTests.test_transition_reports_competing_consecutive_hypotheses) ... ok
+test_enrollment_excludes_same_cohort_in_shipped_catalog (test_adaptive_reconstruction.TemplateCatalogTests.test_enrollment_excludes_same_cohort_in_shipped_catalog) ... ok
+test_real_catalog_crops_masks_and_provenance (test_adaptive_reconstruction.TemplateCatalogTests.test_real_catalog_crops_masks_and_provenance) ... ok
+test_same_source_related_and_unknown_are_excluded (test_adaptive_reconstruction.TemplateCatalogTests.test_same_source_related_and_unknown_are_excluded) ... ok
+test_json_validation_errors (test_api.APITests.test_json_validation_errors) ... ok
+test_legacy_health (test_api.APITests.test_legacy_health) ... ok
+test_legacy_response_compatibility (test_api.APITests.test_legacy_response_compatibility) ... ok
+test_multipart_dispatch (test_api.APITests.test_multipart_dispatch) ... ok
+test_neither_or_both_image_and_url_returns_400 (test_api.APITests.test_neither_or_both_image_and_url_returns_400) ... ok
+test_v1_high_confidence_conflict_keeps_redo (test_api.APITests.test_v1_high_confidence_conflict_keeps_redo) ... ok
+test_v1_high_confidence_tripA_and_tripB_skip_redo (test_api.APITests.test_v1_high_confidence_tripA_and_tripB_skip_redo) ... ok
+test_v1_json_url_body_and_aliases (test_api.APITests.test_v1_json_url_body_and_aliases) ... ok
+test_v1_multipart_image_url_preserved (test_api.APITests.test_v1_multipart_image_url_preserved) ... ok
+test_v2_form_data_url_returns_imageUrl (test_api.APITests.test_v2_form_data_url_returns_imageUrl) ... ok
+test_v2_json_url_body_and_aliases (test_api.APITests.test_v2_json_url_body_and_aliases) ... ok
+test_v2_public_normalizes_tripA_and_tripB (test_api.APITests.test_v2_public_normalizes_tripA_and_tripB) ... ok
+test_validation (test_api.APITests.test_validation) ... ok
+test_empty (test_best_effort.TestPolicy.test_empty) ... ok
+test_high_confidence_candidate_promotion_and_normalization (test_best_effort.TestPolicy.test_high_confidence_candidate_promotion_and_normalization) ... ok
+test_pipeline (test_best_effort.TestPolicy.test_pipeline) ... ok
+test_redo_preserves (test_best_effort.TestPolicy.test_redo_preserves) ... ok
+test_success_optional_missing (test_best_effort.TestPolicy.test_success_optional_missing) ... ok
+test_chain (test_coordinate_localization.CoordinateTests.test_chain) ... ok
+test_identity_and_rotations_asymmetric_landmark (test_coordinate_localization.CoordinateTests.test_identity_and_rotations_asymmetric_landmark) ... ok
+[OCR-LOCALIZATION] text=12345 left=0.0 right=0.0 shape=(96, 288, 3)
+[OCR-LOCALIZATION] text=12345 left=0.1 right=0.1 shape=(96, 345, 3)
+[OCR-LOCALIZATION] text=12345 left=0.0 right=0.2 shape=(96, 345, 3)
+test_missing_metadata_legacy_and_bounds (test_coordinate_localization.CoordinateTests.test_missing_metadata_legacy_and_bounds) ... ok
+test_resize_crop_affine_perspective (test_coordinate_localization.CoordinateTests.test_resize_crop_affine_perspective) ... ok
+test_vertical_box_and_invalid_boxes (test_coordinate_localization.CoordinateTests.test_vertical_box_and_invalid_boxes) ... ok
+test_agreement_conflict_and_partial (test_dashboard.DashboardTests.test_agreement_conflict_and_partial) ... ok
+test_ambiguous_labels (test_dashboard.DashboardTests.test_ambiguous_labels) ... ok
+test_attached_units_and_commas (test_dashboard.DashboardTests.test_attached_units_and_commas) ... ok
+test_inline_values_never_swapped (test_dashboard.DashboardTests.test_inline_values_never_swapped) ... ok
+test_low_confidence (test_dashboard.DashboardTests.test_low_confidence) ... ok
+test_no_default_tenths (test_dashboard.DashboardTests.test_no_default_tenths) ... ok
+test_no_unlabelled_guesses (test_dashboard.DashboardTests.test_no_unlabelled_guesses) ... ok
+test_registry_rejects_unknown (test_dashboard.DashboardTests.test_registry_rejects_unknown) ... ok
+test_reject_artifacts (test_dashboard.DashboardTests.test_reject_artifacts) ... ok
+test_separate_label_attached_unit (test_dashboard.DashboardTests.test_separate_label_attached_unit) ... ok
+test_unit_association (test_dashboard.DashboardTests.test_unit_association) ... ok
+test_vertical_and_horizontal (test_dashboard.DashboardTests.test_vertical_and_horizontal) ... ok
+test_zero_trip_and_unit_not_invented (test_dashboard.DashboardTests.test_zero_trip_and_unit_not_invented) ... ok
+test_contrasting_final_wheel_not_conclusive (test_decimal_verification.DecimalVerificationTests.test_contrasting_final_wheel_not_conclusive) ... ok
+test_digital_point_candidate_is_ambiguous (test_decimal_verification.DecimalVerificationTests.test_digital_point_candidate_is_ambiguous) ... ok
+test_missing_low_resolution_uncertain (test_decimal_verification.DecimalVerificationTests.test_missing_low_resolution_uncertain) ... ok
+[OCR-SEGMENTATION] digits=6 boundaries=[0, 43, 93, 143, 193, 252, 300] valid=6/6 coverage=1.000
+[OCR-SEGMENTATION] digits=3 boundaries=[0, 87, 185, 300] valid=3/3 coverage=1.000
+[OCR-SEGMENTATION] digits=5 boundaries=[0, 52, 124, 181, 235, 300] valid=5/5 coverage=1.000
+[OCR-VISUAL] ocr=123456 visual=012345 family=mechanical agreement=0.000 expectedSimilarity=0.676 visualSimilarity=0.909 status=digit_disagreement
+test_original_reading_unchanged (test_decimal_verification.DecimalVerificationTests.test_original_reading_unchanged) ... ok
+test_uniform_mechanical_not_decimal_by_count (test_decimal_verification.DecimalVerificationTests.test_uniform_mechanical_not_decimal_by_count) ... ok
+test_ambiguous_decimal_wheel_never_high_confidence_and_triggers_redo (test_decimal_wheel.DecimalWheelTests.test_ambiguous_decimal_wheel_never_high_confidence_and_triggers_redo) ... ok
+test_digital_integer_and_decimal_preserved (test_decimal_wheel.DecimalWheelTests.test_digital_integer_and_decimal_preserved) ... ok
+test_leading_zeros_whole_number_confirmed (test_decimal_wheel.DecimalWheelTests.test_leading_zeros_whole_number_confirmed) ... ok
+test_mechanical_with_decimal_wheel_divides_by_10 (test_decimal_wheel.DecimalWheelTests.test_mechanical_with_decimal_wheel_divides_by_10) ... ok
+test_mechanical_without_decimal_wheel_preserves_integer (test_decimal_wheel.DecimalWheelTests.test_mechanical_without_decimal_wheel_preserves_integer) ... ok
+test_real_reference_dataset_image_0415_visual_decimal (test_decimal_wheel.DecimalWheelTests.test_real_reference_dataset_image_0415_visual_decimal) ... [INFO] 2026-12-16 15:15:00,434 [RapidOCR] base.py:23: Using engine_name: onnxruntime
+[INFO] 2026-12-16 15:15:00,477 [RapidOCR] download_file.py:60: File exists and is valid: C:\Users\kusha\ocr\.venv\Lib\site-packages\rapidocr\models\PP-OCRv6_det_small.onnx
+[INFO] 2026-12-16 15:15:00,478 [RapidOCR] main.py:63: Using C:\Users\kusha\ocr\.venv\Lib\site-packages\rapidocr\models\PP-OCRv6_det_small.onnx
+[INFO] 2026-12-16 15:15:00,840 [RapidOCR] base.py:23: Using engine_name: onnxruntime
+[INFO] 2026-12-16 15:15:00,867 [RapidOCR] download_file.py:60: File exists and is valid: C:\Users\kusha\ocr\.venv\Lib\site-packages\rapidocr\models\PP-OCRv6_rec_small.onnx
+[INFO] 2026-12-16 15:15:00,867 [RapidOCR] main.py:63: Using C:\Users\kusha\ocr\.venv\Lib\site-packages\rapidocr\models\PP-OCRv6_rec_small.onnx
+
+[OCR-PASS] name=original orientation=0 shape=(720, 960, 3) detections=16
+[OCR-DETECTION] pass=original text=0 confidence=0.822 box=[[269.0, 0.0], [353.0, 0.0], [353.0, 56.0], [269.0, 56.0]]
+[OCR-DETECTION] pass=original text=10 confidence=0.861 box=[[423.0, 0.0], [508.0, 0.0], [508.0, 63.0], [423.0, 63.0]]
+[OCR-DETECTION] pass=original text=1 confidence=0.939 box=[[584.0, 0.0], [669.0, 0.0], [669.0, 96.0], [584.0, 96.0]]
+[OCR-DETECTION] pass=original text=08 confidence=0.836 box=[[143.0, 14.0], [224.0, 16.0], [220.0, 151.0], [139.0, 148.0]]
+[OCR-DETECTION] pass=original text=120 confidence=0.879 box=[[713.0, 39.0], [797.0, 39.0], [797.0, 207.0], [713.0, 207.0]]
+[OCR-DETECTION] pass=original text=ymm confidence=0.592 box=[[783.0, 81.0], [856.0, 88.0], [839.0, 260.0], [766.0, 253.0]]
+[OCR-DETECTION] pass=original text=P confidence=0.693 box=[[44.0, 133.0], [134.0, 133.0], [134.0, 266.0], [44.0, 266.0]]
+[OCR-DETECTION] pass=original text=4 confidence=0.984 box=[[228.0, 135.0], [307.0, 135.0], [307.0, 199.0], [228.0, 199.0]]
+[OCR-DETECTION] pass=original text=9 confidence=0.872 box=[[437.0, 125.0], [508.0, 125.0], [508.0, 206.0], [437.0, 206.0]]
+[OCR-DETECTION] pass=original text=272 confidence=0.796 box=[[203.0, 177.0], [327.0, 178.0], [324.0, 572.0], [199.0, 570.0]]
+[OCR-DETECTION] pass=original text=09 confidence=0.999 box=[[15.0, 262.0], [104.0, 262.0], [104.0, 400.0], [15.0, 400.0]]
+[OCR-DETECTION] pass=original text=50 confidence=0.86 box=[[46.0, 404.0], [139.0, 404.0], [139.0, 545.0], [46.0, 545.0]]
+[OCR-DETECTION] pass=original text=5 confidence=0.606 box=[[431.0, 477.0], [505.0, 477.0], [505.0, 552.0], [431.0, 552.0]]
+[OCR-DETECTION] pass=original text=0 confidence=0.674 box=[[262.0, 615.0], [354.0, 615.0], [354.0, 719.0], [262.0, 719.0]]
+[OCR-DETECTION] pass=original text=0 confidence=0.586 box=[[408.0, 646.0], [495.0, 646.0], [495.0, 719.0], [408.0, 719.0]]
+[OCR-DETECTION] pass=original text=10 confidence=0.732 box=[[577.0, 639.0], [653.0, 639.0], [653.0, 719.0], [577.0, 719.0]]
+[OCR-PARSED] pass=original odometer=None dial=True labels=[]
+[OCR-ELIGIBLE] pass=original candidates=[]
+[OCR-PICK] pass=original candidate=None
+
+[OCR-PASS] name=rotated_90_cw orientation=1 shape=(960, 720, 3) detections=16
+[OCR-DETECTION] pass=rotated_90_cw text=60 confidence=1.0 box=[[322.0, 19.0], [459.0, 22.0], [458.0, 93.0], [320.0, 91.0]]
+[OCR-DETECTION] pass=rotated_90_cw text=70 confidence=0.998 box=[[454.0, 44.0], [586.0, 51.0], [582.0, 132.0], [450.0, 126.0]]
+[OCR-DETECTION] pass=rotated_90_cw text=50 confidence=1.0 box=[[180.0, 55.0], [311.0, 55.0], [311.0, 131.0], [180.0, 131.0]]
+[OCR-DETECTION] pass=rotated_90_cw text=40 confidence=1.0 box=[[53.0, 144.0], [180.0, 147.0], [179.0, 218.0], [51.0, 215.0]]
+[OCR-DETECTION] pass=rotated_90_cw text=80 confidence=0.999 box=[[570.0, 138.0], [706.0, 141.0], [704.0, 221.0], [568.0, 218.0]]
+[OCR-DETECTION] pass=rotated_90_cw text=277224 confidence=0.937 box=[[144.0, 207.0], [630.0, 196.0], [633.0, 317.0], [147.0, 328.0]]
+[OCR-DETECTION] pass=rotated_90_cw text=30 confidence=0.999 box=[[0.0, 268.0], [100.0, 268.0], [100.0, 345.0], [0.0, 345.0]]
+[OCR-DETECTION] pass=rotated_90_cw text=9 confidence=0.996 box=[[655.0, 278.0], [719.0, 278.0], [719.0, 345.0], [655.0, 345.0]]
+[OCR-DETECTION] pass=rotated_90_cw text=km confidence=0.996 box=[[525.0, 307.0], [609.0, 307.0], [609.0, 348.0], [525.0, 348.0]]
+[OCR-DETECTION] pass=rotated_90_cw text=0 confidence=0.583 box=[[0.0, 407.0], [73.0, 407.0], [73.0, 492.0], [0.0, 492.0]]
+[OCR-DETECTION] pass=rotated_90_cw text=10 confidence=0.962 box=[[505.0, 421.0], [719.0, 421.0], [719.0, 514.0], [505.0, 514.0]]
+[OCR-DETECTION] pass=rotated_90_cw text=G confidence=0.809 box=[[164.0, 431.0], [241.0, 431.0], [241.0, 495.0], [164.0, 495.0]]
+[OCR-DETECTION] pass=rotated_90_cw text=10 confidence=0.996 box=[[0.0, 574.0], [85.0, 574.0], [85.0, 656.0], [0.0, 656.0]]
+[OCR-DETECTION] pass=rotated_90_cw text=11 confidence=0.992 box=[[624.0, 586.0], [719.0, 586.0], [719.0, 667.0], [624.0, 667.0]]
+[OCR-DETECTION] pass=rotated_90_cw text=120 confidence=1.0 box=[[514.0, 714.0], [688.0, 714.0], [688.0, 795.0], [514.0, 795.0]]
+[OCR-DETECTION] pass=rotated_90_cw text=km/h confidence=0.994 box=[[469.0, 776.0], [630.0, 779.0], [629.0, 838.0], [467.0, 835.0]]
+[OCR-PARSED] pass=rotated_90_cw odometer={'value': 27722.4, 'confidence': 0.937, 'level': 'high', 'ocrConfidence': 0.937, 'decimalPlacementConfidence': 0.94, 'decimalStatus': 'decimal', 'requiresReview': False} dial=True labels=[]
+[OCR-ELIGIBLE] pass=rotated_90_cw candidates=[{'raw': '277224', 'value': 27722.4, 'digits': 6, 'is_decimal': True, 'has_unit': False, 'from_speedo_merge': False, 'suspected_clipped': False, 'suspected_overflow': False, 'suspected_noisy': False, 'box': [[144.0, 207.0], [630.0, 196.0], [633.0, 317.0], [147.0, 328.0]], 'start_frac': 0.0, 'decimal_status': 'decimal', 'decimal_confidence': 0.94, 'decimal_reason': 'visual_decimal_wheel_detected', 'requires_review': False, 'center': (388.5, 262.0), 'confidence': 0.937, 'from_odo_box': False, 'from_trip_box': False, 'trip_sub': None, 'used': True, 'analog_tenths': True}]
+[OCR-PICK] pass=rotated_90_cw candidate={'raw': '277224', 'value': 27722.4, 'digits': 6, 'is_decimal': True, 'has_unit': False, 'from_speedo_merge': False, 'suspected_clipped': False, 'suspected_overflow': False, 'suspected_noisy': False, 'box': [[144.0, 207.0], [630.0, 196.0], [633.0, 317.0], [147.0, 328.0]], 'start_frac': 0.0, 'decimal_status': 'decimal', 'decimal_confidence': 0.94, 'decimal_reason': 'visual_decimal_wheel_detected', 'requires_review': False, 'center': (388.5, 262.0), 'confidence': 0.937, 'from_odo_box': False, 'from_trip_box': False, 'trip_sub': None, 'used': True, 'analog_tenths': True}
+[OCR-RANK] pass=rotated_90_cw value=27722.4 family=full strength=1.617 rank=1.617 recovered_prefix=False
+[OCR-WINNER] value=27722.4 pass=rotated_90_cw
+[OCR-RANK] pass=rotated_90_cw value=27722.4 family=full strength=1.617 rank=1.617 recovered_prefix=False
+[OCR-WINNER] value=27722.4 pass=rotated_90_cw
+[OCR-RECOVERY] value=27722.4 level=high strength=1.617 short=False conflict=False trigger=True
+[OCR-RANK] pass=rotated_90_cw value=27722.4 family=full strength=1.617 rank=1.617 recovered_prefix=False
+[OCR-WINNER] value=27722.4 pass=rotated_90_cw
+[OCR-CROP-PRIORITY] pass=rotated_90_cw value=27722.4 strength=1.617
+[OCR-CROP-PRIORITY] pass=original value=None strength=-1.000
+[OCR-WINDOW] pass=rotated_90_cw raw=277224 width=489.00 height=132.00 ratio=3.705 dial=True box=[[144.0, 207.0], [630.0, 196.0], [633.0, 317.0], [147.0, 328.0]]
+[OCR-PROPOSALS] count=2
+[OCR-REGION] pass=rotated_90_cw original=277224 recognized=277224 confidence=0.951
+[OCR-REGION] pass=rotated_90_cw original=277224 recognized=277224 confidence=0.998
+[OCR-REGION] pass=rotated_90_cw original=277224 recognized=277224 confidence=0.960
+[OCR-REGION] pass=rotated_90_cw original=277224 recognized=277224 confidence=0.957
+[OCR-RANK] pass=rotated_90_cw value=27722.4 family=full strength=1.617 rank=1.847 recovered_prefix=False
+[OCR-RANK] pass=rotated_90_cw_region value=27722.4 family=region strength=1.781 rank=2.011 recovered_prefix=False
+[OCR-RANK] pass=rotated_90_cw_region value=27722.4 family=region strength=1.828 rank=2.058 recovered_prefix=False
+[OCR-RANK] pass=rotated_90_cw_region value=277224 family=region strength=1.600 rank=1.600 recovered_prefix=False
+[OCR-RANK] pass=rotated_90_cw_region value=277224 family=region strength=1.597 rank=1.597 recovered_prefix=False
+[OCR-WINNER] value=27722.4 pass=rotated_90_cw_region
+[OCR-RANK] pass=rotated_90_cw value=27722.4 family=full strength=1.617 rank=1.847 recovered_prefix=False
+[OCR-RANK] pass=rotated_90_cw_region value=27722.4 family=region strength=1.781 rank=2.011 recovered_prefix=False
+[OCR-RANK] pass=rotated_90_cw_region value=27722.4 family=region strength=1.828 rank=2.058 recovered_prefix=False
+[OCR-RANK] pass=rotated_90_cw_region value=277224 family=region strength=1.600 rank=1.600 recovered_prefix=False
+[OCR-RANK] pass=rotated_90_cw_region value=277224 family=region strength=1.597 rank=1.597 recovered_prefix=False
+[OCR-WINNER] value=27722.4 pass=rotated_90_cw_region
+[OCR-CROPPED-CHECK] value=27722.4 level=high confidence=0.937
+[OCR-CROPPED-SKIP] Existing reading retained
+[OCR-VISUAL-SHADOW-SKIP] trial=rotated_90_cw family=full reason=unsupported_trial_family
+ok
+test_rotated_low_light_grayscale_and_overexposed_variations (test_decimal_wheel.DecimalWheelTests.test_rotated_low_light_grayscale_and_overexposed_variations) ... ok
+test_separate_trip_meter_and_odometer_selection (test_decimal_wheel.DecimalWheelTests.test_separate_trip_meter_and_odometer_selection) ... ok
+test_v2_refine_candidates_applies_visual_decimal_check (test_decimal_wheel.DecimalWheelTests.test_v2_refine_candidates_applies_visual_decimal_check) ... ok
+test_decode_letterbox (test_detector.DetectorTests.test_decode_letterbox) ... ok
+test_location_not_acceptance (test_detector.DetectorTests.test_location_not_acceptance) ... ok
+test_no_detection (test_detector.DetectorTests.test_no_detection) ... ok
+[OCR-SEGMENTATION] digits=6 boundaries=[0, 45, 97, 149, 201, 253, 312] valid=6/6 coverage=1.000
+[OCR-SEGMENTATION] digits=3 boundaries=[0, 90, 194, 312] valid=3/3 coverage=1.000
+[OCR-SEGMENTATION] digits=4 boundaries=[0, 74, 145, 229, 312] valid=4/4 coverage=1.000
+[OCR-VISUAL] ocr=314159 visual=314159 family=mechanical agreement=1.000 expectedSimilarity=0.948 visualSimilarity=0.948 status=digit_agreement
+test_hypothesis_comparison_does_not_change_reading (test_digit_count.DigitCountTests.test_hypothesis_comparison_does_not_change_reading) ... ok
+test_independent_estimate_structured_and_bounded (test_digit_count.DigitCountTests.test_independent_estimate_structured_and_bounded) ... ok
+test_invalid_and_ambiguous_windows (test_digit_count.DigitCountTests.test_invalid_and_ambiguous_windows) ... ok
+test_missing_leading_or_trailing_is_diagnostic_only (test_digit_count.DigitCountTests.test_missing_leading_or_trailing_is_diagnostic_only) ... ok
+test_evidence_and_conflict (test_distance_confidence.DistanceConfidenceTests.test_evidence_and_conflict) ... ok
+test_accepting_trip_as_absent_odometer_is_wrong (test_evaluation.EvaluationTests.test_accepting_trip_as_absent_odometer_is_wrong) ... ok
+test_errors_count_against_accuracy (test_evaluation.EvaluationTests.test_errors_count_against_accuracy) ... ok
+test_exact_matches_and_errors (test_evaluation.EvaluationTests.test_exact_matches_and_errors) ... ok
+test_hash_mismatch_fails (test_evaluation.EvaluationTests.test_hash_mismatch_fails) ... ok
+test_unverified_success_is_not_correct (test_evaluation.EvaluationTests.test_unverified_success_is_not_correct) ... ok
+test_compact (test_extraction.Tests.test_compact) ... ok
+test_crop_coordinates (test_extraction.Tests.test_crop_coordinates) ... ok
+test_no_decimal_inference (test_extraction.Tests.test_no_decimal_inference) ... ok
+test_noise (test_extraction.Tests.test_noise) ... ok
+test_phone_never_truncated_in_v1_or_v2 (test_extraction.Tests.test_phone_never_truncated_in_v1_or_v2) ... ok
+test_unlabelled_not_accepted (test_extraction.Tests.test_unlabelled_not_accepted) ... ok
+test_v1_parser_tripA_and_tripB (test_extraction.Tests.test_v1_parser_tripA_and_tripB) ... ok
+test_v1_parser_unmerges_speedo_tick_40313422_and_prefers_above_kmh (test_extraction.Tests.test_v1_parser_unmerges_speedo_tick_40313422_and_prefers_above_kmh) ... ok
+test_backward_compat_return (test_phase6d_recovery.Phase6DTests.test_backward_compat_return) ... ok
+test_crop_region_transform_and_compat (test_phase6d_recovery.Phase6DTests.test_crop_region_transform_and_compat) ... ok
+test_rotate_bound_default_and_exact_matrix (test_phase6d_recovery.Phase6DTests.test_rotate_bound_default_and_exact_matrix) ... ok
+test_shadow_crop_storage_is_gated (test_phase6d_recovery.Phase6DTests.test_shadow_crop_storage_is_gated) ... ok
+test_synthetic_region_boxes_are_crop_local (test_phase6d_recovery.Phase6DTests.test_synthetic_region_boxes_are_crop_local) ... ok
+test_clock_conflict_blocks_satisfaction (test_reliability.Reliability.test_clock_conflict_blocks_satisfaction) ... ok
+test_cluster_noise (test_reliability.Reliability.test_cluster_noise) ... ok
+test_compact_label (test_reliability.Reliability.test_compact_label) ... ok
+test_confidence_requires_context (test_reliability.Reliability.test_confidence_requires_context) ... ok
+test_label_row (test_reliability.Reliability.test_label_row) ... ok
+test_lcd_surrounded_by_ticks (test_reliability.Reliability.test_lcd_surrounded_by_ticks) ... ok
+test_no_wheel_guess_on_uniform_crop (test_reliability.Reliability.test_no_wheel_guess_on_uniform_crop) ... ok
+[OCR-RANK] pass=53971 value=53971 family=full strength=1.340 rank=1.450 recovered_prefix=False
+[OCR-RANK] pass=53971 value=53971 family=full strength=1.340 rank=1.450 recovered_prefix=False
+[OCR-RANK] pass=5371 value=5371 family=full strength=1.100 rank=1.100 recovered_prefix=False
+[OCR-WINNER] value=53971 pass=53971
+test_repeated_total_beats_short_fragment (test_reliability.Reliability.test_repeated_total_beats_short_fragment) ... ok
+test_same_geometry_is_one_vote (test_reliability.Reliability.test_same_geometry_is_one_vote) ... ok
+test_uniform_window_is_not_a_tenths_cue (test_reliability.Reliability.test_uniform_window_is_not_a_tenths_cue) ... ok
+[OCR-RANK] pass=a value=38274 family=full strength=1.340 rank=1.340 recovered_prefix=False
+[OCR-WINNER] value=38274 pass=a
+[OCR-CROP-PRIORITY] pass=a value=38274 strength=1.340
+[OCR-WINDOW] pass=a raw=38274 width=100.00 height=20.00 ratio=5.000 dial=False box=[[10, 10], [110, 10], [110, 30], [10, 30]]
+[OCR-PROPOSALS] count=3
+[OCR-REGION] pass=a original=38274 recognized=97579 confidence=1.000
+[OCR-REGION] pass=a original=38274 recognized=97579 confidence=1.000
+[OCR-REGION] pass=a original=38274 recognized=97579 confidence=1.000
+[OCR-REGION] pass=a original=38274 recognized=97579 confidence=1.000
+[OCR-REGION] pass=a original=38274 recognized=97579 confidence=1.000
+[OCR-REGION] pass=a original=38274 recognized=97579 confidence=1.000
+[OCR-REGION] pass=a original=38274 recognized=97579 confidence=1.000
+[OCR-REGION] pass=a original=38274 recognized=97579 confidence=1.000
+[OCR-REGION] pass=a original=38274 recognized=97579 confidence=1.000
+test_unrelated_crop_rejected (test_reliability.Reliability.test_unrelated_crop_rejected) ... ok
+test_config_routes_and_dependencies (test_service_contract.ServiceContractTests.test_config_routes_and_dependencies) ... ok
+test_empty_corrupt_and_oversized_remote_content (test_service_contract.ServiceContractTests.test_empty_corrupt_and_oversized_remote_content) ... ok
+test_invalid_and_unreachable_urls (test_service_contract.ServiceContractTests.test_invalid_and_unreachable_urls) ... ok
+test_invalid_json_fields_and_analysis_type (test_service_contract.ServiceContractTests.test_invalid_json_fields_and_analysis_type) ... ok
+test_real_pipeline_empty_readings_contract (test_service_contract.ServiceContractTests.test_real_pipeline_empty_readings_contract) ... ok
+test_spring_json_and_compact_response (test_service_contract.ServiceContractTests.test_spring_json_and_compact_response) ... ok
+test_legacy_constructor_remains_compatible (test_trial_provenance.TrialProvenanceTests.test_legacy_constructor_remains_compatible) ... ok
+test_missing_frame_is_safe (test_trial_provenance.TrialProvenanceTests.test_missing_frame_is_safe) ... ok
+test_orientation_and_unknown_transform_are_explicit (test_trial_provenance.TrialProvenanceTests.test_orientation_and_unknown_transform_are_explicit) ... ok
+test_provenance_dimensions_and_parent (test_trial_provenance.TrialProvenanceTests.test_provenance_dimensions_and_parent) ... ok
+test_region_trial_unicode_text_is_safe_on_cp1252_stream (test_unicode_diagnostics.DiagnosticEncodingTests.test_region_trial_unicode_text_is_safe_on_cp1252_stream) ... ok
+test_unrelated_stream_errors_are_not_suppressed (test_unicode_diagnostics.DiagnosticEncodingTests.test_unrelated_stream_errors_are_not_suppressed) ... ok
+test_unsupported_unicode_is_escaped_without_changing_recognition_text (test_unicode_diagnostics.DiagnosticEncodingTests.test_unsupported_unicode_is_escaped_without_changing_recognition_text) ... ok
+[OCR-CROPPED] candidate=123456
+[OCR-CROPPED-MAIN] type=unknown readings=[]
+[OCR-CROPPED-WHEEL-SPACE] available_ratio=1.000
+[OCR-CROPPED-WHEEL-BOX] box=[[120.0, 10.0], [138.3333282470703, 10.0], [138.3333282470703, 60.0], [120.0, 60.0]] wheel_shape=(96, 35, 3)
+[OCR-CROPPED-WHEEL] contrast=0.00
+test_cropped_diagnostic_transform_is_defined (test_unicode_diagnostics.RotatedCandidateRectificationTests.test_cropped_diagnostic_transform_is_defined) ... ok
+test_horizontal_candidate_rectification_remains_supported (test_unicode_diagnostics.RotatedCandidateRectificationTests.test_horizontal_candidate_rectification_remains_supported) ... ok
+test_short_vertical_token_is_not_rectified_as_odometer_window (test_unicode_diagnostics.RotatedCandidateRectificationTests.test_short_vertical_token_is_not_rectified_as_odometer_window) ... ok
+test_vertical_ocr_box_is_rectified_to_horizontal_display_window (test_unicode_diagnostics.RotatedCandidateRectificationTests.test_vertical_ocr_box_is_rectified_to_horizontal_display_window) ... ok
+test_ambiguous_parent_cannot_be_erased_by_clean_crop (test_urgent_ocr_fix.AcceptanceSafeguards.test_ambiguous_parent_cannot_be_erased_by_clean_crop) ... ok
+test_clean_labeled_reading_retains_automatic_eligibility (test_urgent_ocr_fix.AcceptanceSafeguards.test_clean_labeled_reading_retains_automatic_eligibility) ... ok
+test_zero_final_wheel_and_short_integer_are_not_independent_confirmation (test_urgent_ocr_fix.AcceptanceSafeguards.test_zero_final_wheel_and_short_integer_are_not_independent_confirmation) ... ok
+[OCR-PREFIX-VERIFY] text=234567m confidence=0.98
+[OCR-EXPERIMENTAL] selected_complete_prefix=234567
+test_complete_prefix_needs_crop_recognition_and_retains_review (test_urgent_ocr_fix.ExperimentalRecoveryTests.test_complete_prefix_needs_crop_recognition_and_retains_review) ... ok
+[OCR-PREFIX-VERIFY] text=999999 confidence=0.99
+test_disagreement_cannot_promote_longer_candidate (test_urgent_ocr_fix.ExperimentalRecoveryTests.test_disagreement_cannot_promote_longer_candidate) ... ok
+[OCR-PREFIX-VERIFY] text=234567 confidence=0.99
+test_failed_crop_parse_keeps_existing_reading (test_urgent_ocr_fix.ExperimentalRecoveryTests.test_failed_crop_parse_keeps_existing_reading) ... ok
+test_flag_off_preserves_legacy_selection (test_urgent_ocr_fix.ExperimentalRecoveryTests.test_flag_off_preserves_legacy_selection) ... ok
+test_bad_model_is_isolated (test_urgent_ocr_fix.WheelSupportTests.test_bad_model_is_isolated) ... ok
+test_cache_reuses_batch_and_keeps_competing_positions (test_urgent_ocr_fix.WheelSupportTests.test_cache_reuses_batch_and_keeps_competing_positions) ... ok
+test_ineligible_calls_do_not_initialize_model (test_urgent_ocr_fix.WheelSupportTests.test_ineligible_calls_do_not_initialize_model) ... ok
+test_lazy_model_session_is_reused_with_bounded_threads (test_urgent_ocr_fix.WheelSupportTests.test_lazy_model_session_is_reused_with_bounded_threads) ... ok
+test_request_budget_prevents_fourth_evaluation (test_urgent_ocr_fix.WheelSupportTests.test_request_budget_prevents_fourth_evaluation) ... ok
+test_unexpected_weight_hash_prevents_execution (test_urgent_ocr_fix.WheelSupportTests.test_unexpected_weight_hash_prevents_execution) ... ok
+test_deduplicate_same_reading_physical_variant (test_visual_multicandidate.MultiCandidateTests.test_deduplicate_same_reading_physical_variant) ... ok
+test_different_reading_same_window_kept_and_winner_first (test_visual_multicandidate.MultiCandidateTests.test_different_reading_same_window_kept_and_winner_first) ... ok
+test_invalid_provenance_rejected_and_shadow_off (test_visual_multicandidate.MultiCandidateTests.test_invalid_provenance_rejected_and_shadow_off) ... ok
+test_sequential_bounded_calls (test_visual_multicandidate.MultiCandidateTests.test_sequential_bounded_calls) ... ok
+test_all_orientations_pair_exact_pixels (test_visual_orientation.OrientationShadowTests.test_all_orientations_pair_exact_pixels) ... ok
+[OCR-VISUAL-SHADOW-END] results=1 elapsed=0.000s legacyResultUnchanged=True
+test_dimension_mismatch_skip (test_visual_orientation.OrientationShadowTests.test_dimension_mismatch_skip) ... ok
+[OCR-VISUAL-SHADOW] reading=12345 proposals=1 linked=1
+[OCR-VISUAL-SHADOW-ERROR] RuntimeError: diagnostic
+[OCR-VISUAL-SHADOW-END] results=0 elapsed=0.000s legacyResultUnchanged=True
+test_exception_isolated_and_metadata_passed (test_visual_orientation.OrientationShadowTests.test_exception_isolated_and_metadata_passed) ... ok
+test_missing_bad_dim_and_unsupported_skips (test_visual_orientation.OrientationShadowTests.test_missing_bad_dim_and_unsupported_skips) ... ok
+test_shadow_disabled_does_not_localize (test_visual_orientation.OrientationShadowTests.test_shadow_disabled_does_not_localize) ... ok
+
+----------------------------------------------------------------------
+Ran 169 tests in 2.655s
+
+OK

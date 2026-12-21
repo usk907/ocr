@@ -1,0 +1,300 @@
+{
+ "id": 75,
+ "image": "dataset\\faulty_odo\\ODO VIK 037.jpg",
+ "sha256": "7dffa7908ca8cfa4ffa5e3e4ddf309b2934a5a634b9683a6fb97b918b7f46940",
+ "width": 768,
+ "height": 1020,
+ "passes": [
+  {
+   "angle": null,
+   "detections": [
+    {
+     "text": "6080",
+     "confidence": 0.999,
+     "box": [
+      [
+       327.0,
+       272.0
+      ],
+      [
+       467.0,
+       300.0
+      ],
+      [
+       456.0,
+       353.0
+      ],
+      [
+       316.0,
+       325.0
+      ]
+     ]
+    },
+    {
+     "text": "MINDA 387428",
+     "confidence": 0.948,
+     "box": [
+      [
+       303.0,
+       603.0
+      ],
+      [
+       393.0,
+       611.0
+      ],
+      [
+       390.0,
+       635.0
+      ],
+      [
+       300.0,
+       627.0
+      ]
+     ]
+    }
+   ],
+   "wheel": [
+    {
+     "status": "whole",
+     "hasDecimalWheel": false,
+     "decimalConfidence": 0.958,
+     "decimalScore": 0.0,
+     "features": {
+      "refHiFrac": 0.454,
+      "lastHiFrac": 0.375,
+      "hiJump": -0.079,
+      "polarityFlipped": false,
+      "bgJump": -4.7,
+      "p25Jump": -10.2,
+      "p50Jump": -14.0,
+      "p75Jump": -14.0,
+      "chromaDiffAB": 0.9,
+      "stepRatio": 0.28,
+      "dynamicRange": 148.0,
+      "laplacianVar": 3998.8,
+      "isGrayscale": false,
+      "explicitCue": false,
+      "rawSize": [
+       90,
+       24
+      ]
+     },
+     "reason": "uniform_whole_km_wheels"
+    }
+   ],
+   "parsed": {
+    "odometer": {
+     "value": 387428,
+     "confidence": 0.948,
+     "level": "high",
+     "ocrConfidence": 0.948,
+     "decimalPlacementConfidence": 0.958,
+     "decimalStatus": "whole",
+     "requiresReview": false
+    },
+    "trip": null,
+    "unit": {
+     "value": "km",
+     "confidence": null,
+     "level": "default",
+     "requiresReview": true
+    }
+   },
+   "candidates": [
+    {
+     "raw": "6080",
+     "value": 6080.0,
+     "digits": 4,
+     "is_decimal": false,
+     "has_unit": false,
+     "from_speedo_merge": false,
+     "suspected_clipped": false,
+     "suspected_overflow": false,
+     "suspected_noisy": false,
+     "box": [
+      [
+       327.0,
+       272.0
+      ],
+      [
+       467.0,
+       300.0
+      ],
+      [
+       456.0,
+       353.0
+      ],
+      [
+       316.0,
+       325.0
+      ]
+     ],
+     "start_frac": 0.0,
+     "decimal_status": null,
+     "decimal_confidence": null,
+     "decimal_reason": null,
+     "requires_review": false,
+     "center": [
+      391.5,
+      312.5
+     ],
+     "confidence": 0.999,
+     "from_odo_box": false,
+     "from_trip_box": false,
+     "trip_sub": null,
+     "used": false
+    },
+    {
+     "raw": "387428",
+     "value": 387428.0,
+     "digits": 6,
+     "is_decimal": false,
+     "has_unit": false,
+     "from_speedo_merge": false,
+     "suspected_clipped": false,
+     "suspected_overflow": false,
+     "suspected_noisy": false,
+     "box": [
+      [
+       303.0,
+       603.0
+      ],
+      [
+       393.0,
+       611.0
+      ],
+      [
+       390.0,
+       635.0
+      ],
+      [
+       300.0,
+       627.0
+      ]
+     ],
+     "start_frac": 0.0,
+     "decimal_status": "whole",
+     "decimal_confidence": 0.958,
+     "decimal_reason": "uniform_whole_km_wheels",
+     "requires_review": false,
+     "center": [
+      346.5,
+      619.0
+     ],
+     "confidence": 0.948,
+     "from_odo_box": false,
+     "from_trip_box": false,
+     "trip_sub": null,
+     "used": true
+    }
+   ],
+   "pick": {
+    "raw": "387428",
+    "value": 387428.0,
+    "digits": 6,
+    "is_decimal": false,
+    "has_unit": false,
+    "from_speedo_merge": false,
+    "suspected_clipped": false,
+    "suspected_overflow": false,
+    "suspected_noisy": false,
+    "box": [
+     [
+      303.0,
+      603.0
+     ],
+     [
+      393.0,
+      611.0
+     ],
+     [
+      390.0,
+      635.0
+     ],
+     [
+      300.0,
+      627.0
+     ]
+    ],
+    "start_frac": 0.0,
+    "decimal_status": "whole",
+    "decimal_confidence": 0.958,
+    "decimal_reason": "uniform_whole_km_wheels",
+    "requires_review": false,
+    "center": [
+     346.5,
+     619.0
+    ],
+    "confidence": 0.948,
+    "from_odo_box": false,
+    "from_trip_box": false,
+    "trip_sub": null,
+    "used": true
+   },
+   "selected": true,
+   "frame": "0_input",
+   "rank": [
+    1,
+    1,
+    1,
+    1,
+    0.948,
+    0
+   ]
+  }
+ ],
+ "error": null,
+ "result": {
+  "extractedData": {
+   "odometer": {
+    "value": 387428,
+    "confidence": 0.948,
+    "level": "high",
+    "ocrConfidence": 0.948,
+    "decimalPlacementConfidence": 0.958,
+    "decimalStatus": "whole",
+    "requiresReview": false
+   },
+   "trip": null,
+   "unit": {
+    "value": "km",
+    "confidence": null,
+    "level": "default",
+    "requiresReview": true
+   }
+  },
+  "status": "success",
+  "redoRequired": false,
+  "message": "Odometer data extracted successfully.",
+  "image": "ODO VIK 037.jpg",
+  "candidateParameters": [
+   {
+    "value": 387428,
+    "confidence": 0.948,
+    "level": "high",
+    "ocrConfidence": 0.948,
+    "decimalPlacementConfidence": 0.958,
+    "decimalStatus": "whole",
+    "requiresReview": false,
+    "field": "odometer"
+   }
+  ],
+  "docType": "odometer",
+  "lighting": "night",
+  "passUsed": "original",
+  "processingTimeSec": 0.262,
+  "allDetectedData": [
+   {
+    "text": "6080",
+    "confidence": 0.999,
+    "level": "high"
+   },
+   {
+    "text": "MINDA 387428",
+    "confidence": 0.948,
+    "level": "high"
+   }
+  ]
+ },
+ "aligned": true
+}

@@ -1,0 +1,6 @@
+od36.jpg  P1  Ambiguous mechanical crop
+All digits available. Wheel evidence ambiguous and redo cleared the integer.
+Selected 0_input   Candidate 315934   Returned None
+Odometer decimal wheel placement is uncertain. Please retake a clearer, upright photo of the odometer.
+analysis/decimal_wheel.py 338-366 analyze_decimal_wheel
+Weak end-cell evidence leaves the integer unresolved. Rectify and compare the full last cell across independent crops.

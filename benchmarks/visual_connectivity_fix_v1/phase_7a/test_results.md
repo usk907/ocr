@@ -1,0 +1,1 @@
+Phase 7A validation: `PYTHONUTF8=1`, `PYTHONIOENCODING=utf-8`; `python -B -m unittest discover -s tests -v` => 136 tests passed, 0 failed (2.279 s). Syntax: `run_benchmark.py` and `aggregate.py` parsed successfully. One Starlette/httpx deprecation warning was emitted by the test environment.

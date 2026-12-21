@@ -1,0 +1,339 @@
+{
+ "id": 55,
+ "image": "dataset\\faulty_odo\\ODO V 37.jpg",
+ "sha256": "0366a0bf6e89e1b9e3ac2018de58d733284b57ea94df5a4afd3b7c41b8dc5ed4",
+ "width": 612,
+ "height": 816,
+ "passes": [
+  {
+   "angle": null,
+   "detections": [
+    {
+     "text": "966.9",
+     "confidence": 0.913,
+     "box": [
+      [
+       127.0,
+       217.0
+      ],
+      [
+       304.0,
+       134.0
+      ],
+      [
+       331.0,
+       192.0
+      ],
+      [
+       154.0,
+       275.0
+      ]
+     ]
+    },
+    {
+     "text": "FINO",
+     "confidence": 0.719,
+     "box": [
+      [
+       339.0,
+       362.0
+      ],
+      [
+       394.0,
+       341.0
+      ],
+      [
+       402.0,
+       360.0
+      ],
+      [
+       346.0,
+       381.0
+      ]
+     ]
+    },
+    {
+     "text": "14187",
+     "confidence": 0.966,
+     "box": [
+      [
+       190.0,
+       376.0
+      ],
+      [
+       369.0,
+       304.0
+      ],
+      [
+       386.0,
+       346.0
+      ],
+      [
+       207.0,
+       418.0
+      ]
+     ]
+    },
+    {
+     "text": "NITION",
+     "confidence": 0.672,
+     "box": [
+      [
+       70.0,
+       722.0
+      ],
+      [
+       115.0,
+       719.0
+      ],
+      [
+       120.0,
+       815.0
+      ],
+      [
+       75.0,
+       815.0
+      ]
+     ]
+    }
+   ],
+   "parsed": {
+    "odometer": {
+     "value": 14187,
+     "confidence": 0.966,
+     "level": "high",
+     "ocrConfidence": 0.966,
+     "requiresReview": false
+    },
+    "trip": {
+     "value": 966.9,
+     "confidence": 0.913,
+     "level": "high",
+     "ocrConfidence": 0.913,
+     "requiresReview": false
+    },
+    "unit": {
+     "value": "km",
+     "confidence": null,
+     "level": "default",
+     "requiresReview": true
+    }
+   },
+   "candidates": [
+    {
+     "raw": "966.9",
+     "value": 966.9,
+     "digits": 3,
+     "is_decimal": true,
+     "has_unit": false,
+     "from_speedo_merge": false,
+     "suspected_clipped": false,
+     "suspected_overflow": false,
+     "suspected_noisy": false,
+     "box": [
+      [
+       127.0,
+       217.0
+      ],
+      [
+       304.0,
+       134.0
+      ],
+      [
+       331.0,
+       192.0
+      ],
+      [
+       154.0,
+       275.0
+      ]
+     ],
+     "start_frac": 0.0,
+     "decimal_status": null,
+     "decimal_confidence": null,
+     "decimal_reason": null,
+     "requires_review": false,
+     "center": [
+      229.0,
+      204.5
+     ],
+     "confidence": 0.913,
+     "from_odo_box": false,
+     "from_trip_box": false,
+     "trip_sub": null,
+     "used": false
+    },
+    {
+     "raw": "14187",
+     "value": 14187.0,
+     "digits": 5,
+     "is_decimal": false,
+     "has_unit": false,
+     "from_speedo_merge": false,
+     "suspected_clipped": false,
+     "suspected_overflow": false,
+     "suspected_noisy": false,
+     "box": [
+      [
+       190.0,
+       376.0
+      ],
+      [
+       369.0,
+       304.0
+      ],
+      [
+       386.0,
+       346.0
+      ],
+      [
+       207.0,
+       418.0
+      ]
+     ],
+     "start_frac": 0.0,
+     "decimal_status": null,
+     "decimal_confidence": null,
+     "decimal_reason": null,
+     "requires_review": false,
+     "center": [
+      288.0,
+      361.0
+     ],
+     "confidence": 0.966,
+     "from_odo_box": false,
+     "from_trip_box": false,
+     "trip_sub": null,
+     "used": true
+    }
+   ],
+   "pick": {
+    "raw": "14187",
+    "value": 14187.0,
+    "digits": 5,
+    "is_decimal": false,
+    "has_unit": false,
+    "from_speedo_merge": false,
+    "suspected_clipped": false,
+    "suspected_overflow": false,
+    "suspected_noisy": false,
+    "box": [
+     [
+      190.0,
+      376.0
+     ],
+     [
+      369.0,
+      304.0
+     ],
+     [
+      386.0,
+      346.0
+     ],
+     [
+      207.0,
+      418.0
+     ]
+    ],
+    "start_frac": 0.0,
+    "decimal_status": null,
+    "decimal_confidence": null,
+    "decimal_reason": null,
+    "requires_review": false,
+    "center": [
+     288.0,
+     361.0
+    ],
+    "confidence": 0.966,
+    "from_odo_box": false,
+    "from_trip_box": false,
+    "trip_sub": null,
+    "used": true
+   },
+   "selected": true,
+   "frame": "0_input",
+   "rank": [
+    1,
+    1,
+    1,
+    1,
+    0.966,
+    0
+   ]
+  }
+ ],
+ "error": null,
+ "result": {
+  "extractedData": {
+   "odometer": {
+    "value": 14187,
+    "confidence": 0.966,
+    "level": "high",
+    "ocrConfidence": 0.966,
+    "requiresReview": false
+   },
+   "trip": {
+    "value": 966.9,
+    "confidence": 0.913,
+    "level": "high",
+    "ocrConfidence": 0.913,
+    "requiresReview": false
+   },
+   "unit": {
+    "value": "km",
+    "confidence": null,
+    "level": "default",
+    "requiresReview": true
+   }
+  },
+  "status": "success",
+  "redoRequired": false,
+  "message": "Odometer data extracted successfully.",
+  "image": "ODO V 37.jpg",
+  "candidateParameters": [
+   {
+    "value": 14187,
+    "confidence": 0.966,
+    "level": "high",
+    "ocrConfidence": 0.966,
+    "requiresReview": false,
+    "field": "odometer"
+   },
+   {
+    "value": 966.9,
+    "confidence": 0.913,
+    "level": "high",
+    "ocrConfidence": 0.913,
+    "requiresReview": false,
+    "field": "trip"
+   }
+  ],
+  "docType": "odometer",
+  "lighting": "day",
+  "passUsed": "original",
+  "processingTimeSec": 0.271,
+  "allDetectedData": [
+   {
+    "text": "966.9",
+    "confidence": 0.913,
+    "level": "high"
+   },
+   {
+    "text": "FINO",
+    "confidence": 0.719,
+    "level": "medium"
+   },
+   {
+    "text": "14187",
+    "confidence": 0.966,
+    "level": "high"
+   },
+   {
+    "text": "NITION",
+    "confidence": 0.672,
+    "level": "low"
+   }
+  ]
+ },
+ "aligned": true
+}

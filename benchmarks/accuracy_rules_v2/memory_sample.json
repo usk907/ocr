@@ -1,0 +1,23 @@
+[
+  {
+    "file": "od1.jpg",
+    "seconds": 2.581079999989015,
+    "rss_mb": 189.64,
+    "peak_working_set_mb": 349.62,
+    "scope": "3-image supplemental process measurement on local Windows; not server simulation"
+  },
+  {
+    "file": "od51.jpg",
+    "seconds": 1.7274905999947805,
+    "rss_mb": 189.61,
+    "peak_working_set_mb": 349.62,
+    "scope": "3-image supplemental process measurement on local Windows; not server simulation"
+  },
+  {
+    "file": "odo_0139.jpg",
+    "seconds": 1.1508043000067119,
+    "rss_mb": 189.7,
+    "peak_working_set_mb": 349.62,
+    "scope": "3-image supplemental process measurement on local Windows; not server simulation"
+  }
+]
