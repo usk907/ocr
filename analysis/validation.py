@@ -2,12 +2,15 @@
 
 Evidence scores are heuristic and not probabilities of correctness.
 """
+import os
+import os
 import re
 
 from .acceptance import acceptance_fields
 
 from .dashboard import LABEL, dial_context, distance, distance_confidence, score_candidate
 from .decimal_wheel import analyze_decimal_wheel
+from .numeric_recognizer import clean_numeric_token
 
 # Explicit units establish these identities, not bare numbers.
 PATTERNS = {
@@ -22,6 +25,16 @@ PATTERNS = {
 
 TARGET_FIELDS = ('odometer', 'trip', 'tripA', 'tripB')
 _FIELD_ALIASES = {'trip_a': 'tripA', 'trip_b': 'tripB'}
+
+
+def _decimal_marker_observations(raw):
+    """Return OCR punctuation/printed tenths evidence in analyzer coordinates."""
+    markers = {'.', ',', '1/10', '0.1'}
+    return [
+        {'text': str(obs.get('text', '')).strip(), 'box': obs['originalBox']}
+        for obs in (raw or [])
+        if str(obs.get('text', '')).strip().lower() in markers and obs.get('originalBox')
+    ]
 
 
 def normalize_field_name(field):
@@ -111,7 +124,32 @@ def refine_candidates(candidates, raw=None, groups=None, overlap=None, dashboard
     analog_context = dashboard_type in ('analog_dial', 'analog_dial_possible')
     by_id = {g['groupId']: g for g in groups} if groups else {}
 
+    if (os.getenv('OCR_V2_EXCLUDE_DIAL_TICKS') == '1' and analog_context
+            and raw is not None and overlap is not None):
+        # A true mileage may contain the same digits as two speed markings.
+        # Require repeated, spaced OCR of the dial markings at this location.
+        spaced_ticks = []
+        for observation in raw:
+            tokens = observation['text'].strip().split()
+            if (observation['confidence'] < 0.90 or len(tokens) != 2
+                    or not all(re.fullmatch(r'[0-9]{2,3}', token) and int(token) in range(10, 261, 10) for token in tokens)
+                    or not 10 <= abs(int(tokens[0]) - int(tokens[1])) <= 40):
+                continue
+            spaced_ticks.append((''.join(tokens), observation))
+        for c in candidates:
+            if (c.get('field') != 'odometer' or c.get('identity') == 'explicit_label'
+                    or c.get('unit') or not c.get('rawIndices')):
+                continue
+            box = raw[c['rawIndices'][0]]['originalBox']
+            supporting_passes = {obs['sourcePass'] for digits, obs in spaced_ticks
+                                 if digits == c.get('digits') and overlap(box, obs['originalBox']) >= 0.50}
+            if len(supporting_passes) >= 2:
+                c.update(suppressed=True, suppressionReason='observed_merged_dial_ticks',
+                         identitySupported=False, requiresReview=True, dialTickEvidence=sorted(supporting_passes))
+
     # 1 & 2. Prune weak noise (< 0.25) and suppress clipped substring partials per field.
+    # Never prune high-recognition multi-pass alternatives or high-OCR longer superstrings
+    # (e.g. '390094' at 0.98 behind '39009', or '11773' at 0.936 behind '1773').
     fields = {normalize_field_name(c.get('field')) for c in candidates if c.get('field')}
     pruned_fields = set()
     for field in fields:
@@ -128,17 +166,26 @@ def refine_candidates(candidates, raw=None, groups=None, overlap=None, dashboard
         ]
         if not clean_cands:
             continue
+        clean_digits = [
+            str(clean.get('digits') if clean.get('digits') is not None else clean.get('value') or '')
+            for clean in clean_cands
+        ]
         for other in field_cands:
             if other in clean_cands or other.get('suppressed'):
                 continue
             conf = float(other.get('confidence') or 0.0)
+            o_rec = float(other.get('recognitionScore') or other.get('maxRecognitionScore') or 0.0)
+            o_passes = int(other.get('passCount') or 1)
             od = str(other.get('digits') if other.get('digits') is not None else other.get('value') or '')
             is_clipped_sub = bool(od) and any(
-                len(od) < len(cd := str(clean.get('digits') if clean.get('digits') is not None else clean.get('value') or ''))
-                and od in cd
-                for clean in clean_cands
-            ) and (int(other.get('passCount') or 1) <= 1 or conf < 0.65)
-            if conf < 0.25:
+                len(od) < len(cd) and od in cd for cd in clean_digits
+            ) and (o_passes <= 1 or conf < 0.65)
+            is_longer_super = bool(od) and '.' not in od and any(
+                len(od) > len(cd) and '.' not in cd and (od.startswith(cd) or od.endswith(cd))
+                for cd in clean_digits
+            )
+            strong_alt = (o_rec >= 0.85 and o_passes >= 2) or (is_longer_super and o_rec >= 0.90)
+            if conf < 0.25 and not strong_alt:
                 other['suppressed'] = True
                 other['suppressionReason'] = 'pruned_weak_noise'
                 pruned_fields.add(field)
@@ -193,6 +240,46 @@ def refine_candidates(candidates, raw=None, groups=None, overlap=None, dashboard
             eff_g = effective_groups[c['groupId']]
             c['hasConflict'] = bool(eff_g['hasConflict'] or c['unresolvedConflict'])
             distance_confidence(c, raw, eff_g, analog_context)
+
+        # 2b. Incomplete-reading safety guard: flag shorter odometer candidates when
+        # raw OCR in the same spatial region contains a strong (>= 0.85) longer
+        # prefix/suffix digit superstring (e.g. '39009' vs '390094', '1773' vs '11773k').
+        for c in active_cands:
+            if normalize_field_name(c.get('field')) != 'odometer':
+                continue
+            cd = str(c.get('digits') if c.get('digits') is not None else c.get('value') or '')
+            if not cd or '.' in cd or not cd.isdigit() or len(cd) >= 7:
+                continue
+            own_box = raw[c['rawIndices'][0]]['originalBox'] if c.get('rawIndices') else None
+            group_raw_idx = set(by_id.get(c['groupId'], {}).get('rawIndices', []))
+            resolved_digits = {a.get('digits') for a in c.get('resolvedAlternatives', [])}
+            longer_hits = set()
+            for idx, r_obs in enumerate(raw):
+                if float(r_obs.get('confidence') or 0.0) < 0.85:
+                    continue
+                same_loc = idx in group_raw_idx or (
+                    own_box is not None and overlap(own_box, r_obs['originalBox']) >= 0.35
+                )
+                if not same_loc:
+                    continue
+                parsed_raw = clean_numeric_token(str(r_obs.get('text', '')), allow_truncated_unit=True)
+                if not parsed_raw or parsed_raw['hasExplicitDecimal']:
+                    continue
+                od = parsed_raw['intDigits']
+                if od in resolved_digits:
+                    continue
+                if len(cd) < len(od) <= 7 and (od.startswith(cd) or od.endswith(cd)):
+                    longer_hits.add(od)
+            if longer_hits:
+                c['suspectedIncomplete'] = True
+                c['incompleteEvidence'] = sorted(longer_hits)
+                c['unresolvedConflict'] = True
+                c['hasUnclippedConflict'] = True
+                c['hasConflict'] = True
+                c['confidence'] = round(min(float(c.get('confidence') or 0.0), 0.64), 3)
+                c['level'] = 'low'
+                c['requiresReview'] = True
+                c['identitySupported'] = False
     elif pruned_fields:
         for field in pruned_fields:
             active = [
@@ -238,10 +325,14 @@ def refine_candidates(candidates, raw=None, groups=None, overlap=None, dashboard
                     raw[ref_idx]['originalBox'],
                     num_digits=6,
                     start_frac=start_frac,
+                    detections=(_decimal_marker_observations(raw)
+                                if os.getenv('OCR_V2_EXPLICIT_DECIMAL_EVIDENCE') == '1' else None),
                 )
                 c['decimalStatus'] = dw['status']
                 c['decimalPlacementConfidence'] = dw['decimalConfidence']
                 c['ocrConfidence'] = round(rec, 3)
+                if os.getenv('OCR_V2_EXPLICIT_DECIMAL_EVIDENCE') == '1':
+                    c['explicitDecimalMarkerSupported'] = bool(dw.get('features', {}).get('explicitCue'))
 
                 if dw['status'] == 'ambiguous':
                     c['confidence'] = round(min(float(c.get('confidence') or 0.0), dw['decimalConfidence'], 0.64), 3)
@@ -272,6 +363,41 @@ def refine_candidates(candidates, raw=None, groups=None, overlap=None, dashboard
                 c['requiresReview'] = False
                 c['identitySupported'] = True
                 c['mechanicalPrecisionUnverified'] = False
+
+    # A tight mechanical display can omit the dial ticks that establish analog
+    # context. Use a contrasting final wheel only to surface a review hypothesis
+    # when different OCR passes already agree on the preceding wheels.
+    if (os.getenv('OCR_V2_DECIMAL_REVIEW') == '1' and not analog_context
+            and image is not None and raw is not None and overlap is not None):
+        options = [c for c in candidates if c.get('field') == 'odometer'
+                   and not c.get('suppressed') and c.get('displaySupported')
+                   and c.get('identity') != 'explicit_label'
+                   and re.fullmatch(r'\d{6}', c.get('digits', ''))]
+        hypotheses = []
+        for c in options:
+            if c.get('recognitionScore', 0) < 0.85 or c.get('confidence', 0) >= 0.65:
+                continue
+            box = raw[c['rawIndices'][0]]['originalBox']
+            corroborating = [other for other in options if other is not c
+                             and other['digits'][:5] == c['digits'][:5]
+                             and other['digits'][-1] != c['digits'][-1]
+                             and other.get('recognitionScore', 0) >= 0.80
+                             and overlap(box, raw[other['rawIndices'][0]]['originalBox']) >= 0.5
+                             and raw[other['rawIndices'][0]]['sourcePass'] != raw[c['rawIndices'][0]]['sourcePass']]
+            if not corroborating:
+                continue
+            wheel = analyze_decimal_wheel(image, box, num_digits=6)
+            if wheel['status'] == 'decimal' and wheel['decimalConfidence'] >= 0.95:
+                hypotheses.append((c, wheel))
+        for c, wheel in hypotheses:
+            c['visualDecimalReview'] = True
+            c['decimalStatus'] = 'decimal'
+            c['decimalPlacementConfidence'] = wheel['decimalConfidence']
+            c['digits'] = c['digits'][:-1] + '.' + c['digits'][-1]
+            c['value'] = float(c['digits'])
+            c['requiresReview'] = True
+            c['identitySupported'] = False
+            c['mechanicalPrecisionUnverified'] = True
 
     return candidates
 
@@ -423,9 +549,11 @@ def _candidate_rank_key(candidate, confirmed=None):
     return (
         is_confirmed,
         not candidate.get('suppressed'),
+        not candidate.get('suspectedIncomplete', False),
         not candidate.get('requiresReview', True),
         candidate.get('identity') == 'explicit_label',
         bool(candidate.get('displaySupported')),
+        bool(candidate.get('visualDecimalReview')),
         float(candidate.get('confidence') or 0.0),
         int(candidate.get('passCount') or 0),
         float(candidate.get('recognitionScore') or candidate.get('maxRecognitionScore') or 0.0),
@@ -437,6 +565,8 @@ def deduplicate_candidates(candidates, confirmed=None):
     best_by_field = {}
     other_candidates = []
     for c in candidates:
+        if c.get('suppressionReason') == 'observed_merged_dial_ticks':
+            continue
         field = normalize_field_name(c.get('field'))
         if field in TARGET_FIELDS:
             prev = best_by_field.get(field)
@@ -508,9 +638,17 @@ def finalize(result):
         high_cands = [c for c in field_cands if _is_high_confidence(c)]
         if high_cands:
             best = max(high_cands, key=lambda c: (float(c.get('confidence') or 0.0), int(c.get('passCount') or 0)))
-            if _has_unclipped_conflict(best, field_cands):
+            verification_required = (field == 'odometer' and os.getenv('OCR_V2_VERIFY_EARLY_EXIT') == '1')
+            verified = (not verification_required or
+                        (best.get('identitySupported') is True
+                        and (best.get('reliablePassCount') or 0) >= 2
+                        and not best.get('mechanicalPrecisionUnverified')
+                        and not best.get('digitAgreementUnverified')))
+            if _has_unclipped_conflict(best, field_cands) or best.get('suspectedIncomplete') or not verified:
                 has_high_conflict = True
                 confirmed.pop(field, None)
+                if verification_required:
+                    best['requiresReview'] = True
             else:
                 best_key = (best.get('digits'), best.get('value'))
                 for c in high_cands:
@@ -519,7 +657,7 @@ def finalize(result):
                 best['requiresReview'] = False
                 confirmed[field] = dict(best, field=field, requiresReview=False)
         elif field in confirmed and _is_high_confidence(confirmed[field]):
-            if _has_unclipped_conflict(confirmed[field], field_cands):
+            if _has_unclipped_conflict(confirmed[field], field_cands) or confirmed[field].get('suspectedIncomplete'):
                 has_high_conflict = True
                 confirmed.pop(field, None)
             else:
@@ -538,6 +676,69 @@ def finalize(result):
             parameter['level'] = level(parameter['confidence'])
             parameter['confidenceKind'] = 'heuristic_uncalibrated'
     trip_state, trip_reasons = trip_evidence(raw, candidates, confirmed)
+    # Flag-gated conservative digital-only auto-accept (never analog/unknown).
+    if os.getenv('ODO_DIGITAL_AUTO_ACCEPT') == '1' and result.get('dashboardType') not in ('analog_dial', 'analog_dial_possible'):
+        if 'odometer' not in confirmed and not trip_reasons:
+            active_odo = [x for x in candidates if x.get('field') == 'odometer' and not x.get('suppressed')]
+            dig_opts = [
+                c for c in active_odo
+                if c.get('value') is not None
+                and not c.get('suspectedIncomplete')
+                and c.get('decimalStatus') != 'ambiguous'
+                and not _has_unclipped_conflict(c, active_odo)
+                and float(c.get('recognitionScore') or c.get('maxRecognitionScore') or 0.0) >= 0.95
+                and float(c.get('meanRecognitionScore') or c.get('recognitionScore') or 0.0) >= 0.95
+                and int(c.get('passCount') or 0) >= 2
+                and c.get('dominantOrientation') == 'original'
+                and (c.get('identity') == 'explicit_label' or bool(c.get('unit')) or int(c.get('passCount') or 0) >= 3)
+            ]
+            if dig_opts:
+                best_dig = max(
+                    dig_opts,
+                    key=lambda c: (
+                        c.get('identity') == 'explicit_label',
+                        bool(c.get('unit')),
+                        int(c.get('passCount') or 0),
+                        float(c.get('confidence') or 0.0),
+                    ),
+                )
+                # Extra safety: block auto-accept if rawOcr contains any conflicting
+                # high-confidence (>= 0.90) distance reading in the same spatial region.
+                bd = str(best_dig.get('digits') or '').replace(',', '')
+                own_box = raw[best_dig['rawIndices'][0]]['originalBox'] if best_dig.get('rawIndices') else None
+                raw_conflict = False
+                for r_obs in raw:
+                    if float(r_obs.get('confidence') or 0.0) < 0.90:
+                        continue
+                    parsed_r = clean_numeric_token(str(r_obs.get('text', '')), allow_truncated_unit=True)
+                    if not parsed_r or len(parsed_r['intDigits']) < 4:
+                        continue
+                    rd = parsed_r['digits']
+                    if rd == bd:
+                        continue
+                    if own_box is not None and r_obs.get('originalBox'):
+                        # Check coarse bounding-box overlap to catch pruned same-region conflicts.
+                        ax = [p[0] for p in own_box]
+                        ay = [p[1] for p in own_box]
+                        bx = [p[0] for p in r_obs['originalBox']]
+                        by = [p[1] for p in r_obs['originalBox']]
+                        ix = max(0.0, min(max(ax), max(bx)) - max(min(ax), min(bx)))
+                        iy = max(0.0, min(max(ay), max(by)) - max(min(ay), min(by)))
+                        inter = ix * iy
+                        a_area = max(1.0, (max(ax) - min(ax)) * (max(ay) - min(ay)))
+                        b_area = max(1.0, (max(bx) - min(bx)) * (max(by) - min(by)))
+                        if inter / min(a_area, b_area) >= 0.40:
+                            raw_conflict = True
+                            break
+                if not raw_conflict:
+                    best_dig['originalConfidence'] = best_dig.get('confidence')
+                    best_dig['confidence'] = round(max(float(best_dig.get('confidence') or 0.0), 0.90), 3)
+                    best_dig['level'] = 'high'
+                    best_dig['requiresReview'] = False
+                    best_dig['identitySupported'] = True
+                    best_dig['digitalAutoAccepted'] = True
+                    confirmed['odometer'] = dict(best_dig, field='odometer', requiresReview=False)
+                    trip_state, trip_reasons = trip_evidence(raw, candidates, confirmed)
     result.update(tripPresence=trip_state, tripReasons=trip_reasons)
     has_high_target = any(
         field in confirmed and _is_high_confidence(confirmed[field])

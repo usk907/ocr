@@ -5,6 +5,7 @@ proposals are kept separate for validation; no magnitude ordering, inferred
 decimal positions, or default units.
 """
 import math
+import os
 import re
 
 LABEL = re.compile(r'\b(ODO(?:METER)?|TOTAL|TR[I1L]P\s*([AB]))(?=\b|\d)|\b(TR[I1L]P)(?=\b|\d)', re.I)
@@ -29,10 +30,44 @@ def _has_invalid_digit_token(text):
     return False
 
 
+_SPEEDO_TICKS = {10, 20, 30, 40, 50, 60, 70, 80, 90, 100, 110, 120, 130, 140, 160, 180, 200, 220, 240, 260}
+_ICON_PREFIX_KM_RE = re.compile(r'^\s*(?:[cC]0|0{1,2})\s+(\d{4,7})\s*(km|mi|miles)\s*$', re.I)
+_TRIP_LABEL_RE = re.compile(r'\bTR[I1L]?P(?:\s*[AB])?\b', re.I)
+
+
+def _digital_field_guard_enabled():
+    return os.getenv('ODO_DIGITAL_FIELD_GUARD') == '1'
+
+
+def _is_merged_speedo_pair(digits_only):
+    """Return True for concatenated speedometer tick sequences like '80100' or '100120'."""
+    if not digits_only.isdigit() or len(digits_only) < 4:
+        return False
+    for first in _SPEEDO_TICKS:
+        for step in (-20, -10, 10, 20):
+            text = str(first)
+            tick = first + step
+            while tick in _SPEEDO_TICKS and len(text) < len(digits_only):
+                text += str(tick)
+                if text == digits_only:
+                    return True
+                tick += step
+    return False
+
+
 def parse_reading(text):
     """Parse a single OCR string into a distance reading dict, or None."""
     if _has_invalid_digit_token(text):
         return None
+    if _digital_field_guard_enabled():
+        raw_s = text.strip()
+        # Handle trailing lonely punctuation dot from OCR (e.g. '35860.', '180699.')
+        if re.fullmatch(r'(?:\d{1,3}(?:,\d{3})+|\d{4,7})\.', raw_s):
+            text = raw_s[:-1]
+        else:
+            m_icon = _ICON_PREFIX_KM_RE.fullmatch(raw_s)
+            if m_icon:
+                text = f"{m_icon.group(1)} {m_icon.group(2)}"
     m = DISTANCE.fullmatch(text)
     if not m:
         return None
@@ -246,6 +281,17 @@ def semantic_candidates(groups, raw, pass_meta, image_height=None):
                 if o['box'] == p['evidence']['box']:
                     associated[i] = (field, p['unit'])
     results = []
+    field_guard = _digital_field_guard_enabled()
+    # Collect same-pass ODO/TOTAL and TRP/TRIP labels when field guard is enabled.
+    pass_odo_labels = {}
+    pass_trip_labels = {}
+    if field_guard:
+        for o in raw:
+            t_s = o['text'].strip()
+            if re.search(r'\b(?:ODO(?:METER)?|TOTAL)\b', t_s, re.I):
+                pass_odo_labels.setdefault(o['sourcePass'], []).append(o)
+            if _TRIP_LABEL_RE.search(t_s):
+                pass_trip_labels.setdefault(o['sourcePass'], []).append(o)
     for g in groups:
         if image_height and image_height > 0:
             ys = [pt[1] for pt in g['originalBox']]
@@ -258,6 +304,8 @@ def semantic_candidates(groups, raw, pass_meta, image_height=None):
                 continue
             digits = p['digits']
             field = p['field']
+            if field_guard and not field and '.' not in digits and _is_merged_speedo_pair(digits):
+                continue
             associations = {associated[i] for i in c['rawIndices'] if i in associated}
             if len(associations) == 1:
                 field, associated_unit = next(iter(associations))
@@ -267,8 +315,28 @@ def semantic_candidates(groups, raw, pass_meta, image_height=None):
                     field = 'trip'
                 elif '.' not in digits and 4 <= len(digits) <= 7:
                     field = 'odometer'
+                elif field_guard and '.' not in digits and len(digits) == 3:
+                    # Allow 3-digit integer odometer only with nearby ODO/TOTAL label.
+                    has_odo_ctx = any(
+                        distance(raw[i], lbl) is not None and (distance(raw[i], lbl) or 99) <= 2.5
+                        for i in c['rawIndices']
+                        for lbl in pass_odo_labels.get(raw[i]['sourcePass'], [])
+                    )
+                    if has_odo_ctx:
+                        field = 'odometer'
+                    else:
+                        continue
                 else:
                     continue
+            # When field guard is active, demote unlabelled readings sitting directly adjacent to TRP/TRIP.
+            if field_guard and field == 'odometer' and not p['field'] and len(associations) == 0:
+                near_trip = any(
+                    (d := distance(raw[i], lbl)) is not None and d <= 1.2
+                    for i in c['rawIndices']
+                    for lbl in pass_trip_labels.get(raw[i]['sourcePass'], [])
+                )
+                if near_trip:
+                    field = 'trip'
             # Identity proposals are checked by the multi-evidence validator.
             labelled = bool(p['field']) or len(associations) == 1
             upright = sum(pass_meta[raw[i]['sourcePass']]['orientation'] == 'original' for i in c['rawIndices'])

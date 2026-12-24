@@ -20,7 +20,7 @@ from server_config import verify_api_key
 
 logger = logging.getLogger(__name__)
 
-router = APIRouter(prefix="/api", tags=["Bill OCR"])
+router = APIRouter(prefix="/api", tags=["Bill OCR"], dependencies=[Depends(verify_api_key)])
 
 MAX_FILE_SIZE = 10 * 1024 * 1024
 MAX_PDF_PAGES = 20
@@ -264,10 +264,70 @@ def _run_document_ocr(image):
     return best
 
 
-def process_image(content):
+def _htr_bill_mode():
+    """Read HTR bill mode dynamically so env overrides in tests/runtime apply cleanly."""
+    import os
+    enabled = os.getenv("HTR_ENABLED", "false").strip().lower() in ("1", "true", "yes", "on")
+    if not enabled:
+        return "off"
+    mode = os.getenv("HTR_BILL_MODE", "off").strip().lower()
+    return mode if mode in ("off", "shadow", "experimental") else "off"
+
+
+def _maybe_run_bill_htr_shadow(image, lines, bill_type, page_number=1):
+    if _htr_bill_mode() != "shadow":
+        return
+    try:
+        import os
+        from htr_inference import run_bill_htr_shadow
+        run_bill_htr_shadow(
+            image,
+            lines,
+            bill_type=bill_type,
+            page_number=page_number,
+            log_path=os.getenv("HTR_SHADOW_LOG_PATH", "").strip() or None,
+        )
+    except Exception as exc:
+        logger.warning("Bill HTR shadow skipped: %s", type(exc).__name__)
+
+
+def _run_document_ocr_with_frame(image):
+    """Same guarded orientation search as _run_document_ocr, also returning selected frame."""
+    first = run_ocr(image)
+    best, best_frame = first, image
+    best_score = _ocr_score(first)
+    if best_score < 80:
+        for rotated in (
+            cv2.rotate(image, cv2.ROTATE_90_CLOCKWISE),
+            cv2.rotate(image, cv2.ROTATE_180),
+            cv2.rotate(image, cv2.ROTATE_90_COUNTERCLOCKWISE),
+        ):
+            candidate = run_ocr(rotated)
+            candidate_score = _ocr_score(candidate)
+            if candidate_score > best_score * 1.15:
+                best, best_frame, best_score = candidate, rotated, candidate_score
+    return best, best_frame
+
+
+def run_bill_htr_experimental(image, lines, *, bill_type="auto", recognizer=None):
+    """Test-only experimental comparison helper (never invoked on default API routes)."""
+    from htr_inference import run_bill_htr_shadow
+    return run_bill_htr_shadow(
+        image,
+        lines,
+        bill_type=bill_type,
+        recognizer=recognizer,
+    )
+
+
+def process_image(content, bill_type="auto"):
     image = decode_image(content)
     quality_warnings = check_bill_image_quality(image)
-    result = _run_document_ocr(image)
+    if _htr_bill_mode() == "shadow":
+        result, chosen_frame = _run_document_ocr_with_frame(image)
+        _maybe_run_bill_htr_shadow(chosen_frame, result["lines"], bill_type, page_number=1)
+    else:
+        result = _run_document_ocr(image)
 
     return [{
         "page_number": 1,
@@ -362,8 +422,16 @@ def process_pdf(content, bill_type):
                 continue
 
             # Render scanned PDF at approximately 180 DPI.
+            render_matrix = fitz.Matrix(2.0, 2.0)
+            render_bounds = (page.rect * render_matrix).irect
+            if render_bounds.width * render_bounds.height > MAX_IMAGE_PIXELS:
+                raise HTTPException(
+                    status_code=413,
+                    detail="PDF page dimensions exceed limit"
+                )
+
             pix = page.get_pixmap(
-                matrix=fitz.Matrix(2.0, 2.0),
+                matrix=render_matrix,
                 colorspace=fitz.csRGB,
                 alpha=False
             )
@@ -388,7 +456,11 @@ def process_pdf(content, bill_type):
                 cv2.COLOR_RGB2BGR
             )
 
-            result = _run_document_ocr(image)
+            if _htr_bill_mode() == "shadow":
+                result, chosen_frame = _run_document_ocr_with_frame(image)
+                _maybe_run_bill_htr_shadow(chosen_frame, result["lines"], bill_type, page_number=page_index + 1)
+            else:
+                result = _run_document_ocr(image)
 
             pages.append({
                 "page_number": page_index + 1,
@@ -483,7 +555,7 @@ def process_bill(content, file_type, bill_type):
     if file_type == "pdf":
         pages = process_pdf(content, bill_type)
     else:
-        pages = process_image(content)
+        pages = process_image(content, bill_type=bill_type)
 
     raw_text = "\n".join(
         page["raw_text"]

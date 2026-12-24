@@ -8,7 +8,7 @@ def odometer_decision(item, *, redo=False, clipped=False):
         return {'state': 'retake', 'reasons': ['odometer_missing']}
 
     reasons = []
-    if clipped or item.get('clipped') or item.get('suspected_clipped'):
+    if clipped or item.get('clipped') or item.get('suspected_clipped') or item.get('suspectedIncomplete') or item.get('suspected_incomplete'):
         reasons.append('incomplete_display')
     if item.get('decimalStatus') == 'ambiguous' or item.get('mechanicalPrecisionUnverified'):
         reasons.append('ambiguous_decimal')

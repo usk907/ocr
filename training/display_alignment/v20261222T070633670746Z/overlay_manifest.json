@@ -1,0 +1,47 @@
+[
+  {
+    "image": "C:\\Users\\kusha\\ocr\\dataset\\train\\train\\odo_0796.jpg",
+    "sha256": "25e9d0423a897bf090b41e68f35a593010502ff136fecada6886b2e88b0f78ea",
+    "geometry": "approved_axis_aligned_box_only"
+  },
+  {
+    "image": "C:\\Users\\kusha\\ocr\\dataset\\faulty_odo\\od1.jpg",
+    "sha256": "2be5ff403fafa3c7e4f2e2342624fcf1a8d074c414c0c490ec123dce692bee8a",
+    "geometry": "approved_axis_aligned_box_only"
+  },
+  {
+    "image": "C:\\Users\\kusha\\ocr\\dataset\\faulty_odo\\od32.jpg",
+    "sha256": "04c87c573cad52de3f7d988ff06814dd0fc1ac638f5402aeaf05f9cf3eed1c8f",
+    "geometry": "approved_axis_aligned_box_only"
+  },
+  {
+    "image": "C:\\Users\\kusha\\ocr\\dataset\\faulty_odo\\ODO V 1.jpg",
+    "sha256": "09ca23d92843928e1449f446c8b4819da7e3b7805da59c547eee9ad3fcf00c47",
+    "geometry": "approved_axis_aligned_box_only"
+  },
+  {
+    "image": "C:\\Users\\kusha\\ocr\\dataset\\faulty_odo\\ODO V 14.jpg",
+    "sha256": "a5340fc824d22613c320b36b400a53b74972375033a3b6e5e25708483189f20c",
+    "geometry": "approved_axis_aligned_box_only"
+  },
+  {
+    "image": "C:\\Users\\kusha\\ocr\\dataset\\raw_images\\odo_0056.jpg",
+    "sha256": "843da0756489e8005b862cf4526874c5e36a201f6cb0edbbd2118f36819a0426",
+    "geometry": "approved_axis_aligned_box_only"
+  },
+  {
+    "image": "C:\\Users\\kusha\\ocr\\dataset\\raw_images\\odo_0706.jpg",
+    "sha256": "198b1864a657eb5c6f9e4dee5392c9a4773c336ad627505f4238e0679a87cec7",
+    "geometry": "approved_axis_aligned_box_only"
+  },
+  {
+    "image": "C:\\Users\\kusha\\ocr\\dataset\\raw_images\\odo_0309.jpg",
+    "sha256": "9ca4bdd4258f2920a52f581c0d89a936d76840b013158aa582c1bcb6424707da",
+    "geometry": "approved_axis_aligned_box_only"
+  },
+  {
+    "image": "C:\\Users\\kusha\\ocr\\dataset\\raw_images\\odo_0453.jpg",
+    "sha256": "a58230700db5a8742f208f0d16cd129514cbed9f1b8ac8df6af4df7aaf24f214",
+    "geometry": "approved_axis_aligned_box_only"
+  }
+]

@@ -39,3 +39,30 @@ venv/
 *.key
 id_rsa*
 id_ed25519*
+
+# Backups, archives, logs and temporary artifacts
+*.bak
+*.zip
+*.log
+*.tmp
+models/
+training/display_alignment/*/corner_review/backups/
+
+# Local benchmark outputs, private test images and working datasets
+benchmarks/test_images/
+benchmarks/bill_test_source/
+benchmarks/results/
+benchmarks/train_results*/
+benchmarks/train_folder_run*/
+benchmarks/v3_*/
+benchmarks/v4_*/
+benchmarks/v5_*/
+benchmarks/failed_odometer_batch_22/
+benchmarks/improvement_v2/
+benchmarks/odometer_incremental/
+training/ground_truth/
+training/detector_dataset_v2/
+training/detector_test_review/
+training/colab_rapidocr_finetune/
+training/controlled_tracks/
+review/

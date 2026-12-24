@@ -38,3 +38,32 @@ def verify_api_key(x_api_key: Optional[str] = Header(None)) -> None:
     if OCR_API_KEY and (not x_api_key or not hmac.compare_digest(
             x_api_key.encode('utf-8'), OCR_API_KEY.encode('utf-8'))):
         raise HTTPException(status_code=401, detail='Invalid or missing X-API-Key')
+
+
+def _env_bool(name: str, default: bool = False) -> bool:
+    raw = os.getenv(name)
+    if raw is None:
+        return default
+    return raw.strip().lower() in ('1', 'true', 'yes', 'on')
+
+
+def _env_choice(name: str, default: str, allowed: tuple) -> str:
+    value = os.getenv(name, default).strip().lower()
+    if value not in allowed:
+        raise ValueError(f'{name} must be one of {allowed}, got {value!r}')
+    return value
+
+
+# Optional HTRNet secondary recognizer (disabled by default for 1 GB EC2 safety).
+HTR_ENABLED = _env_bool('HTR_ENABLED', False)
+HTR_MODEL_PATH = os.getenv('HTR_MODEL_PATH', '/opt/ocr/models/htrnet/best_model.pt').strip()
+HTR_CLASSES_PATH = os.getenv('HTR_CLASSES_PATH', '/opt/ocr/models/htrnet/classes.npy').strip()
+HTR_BILL_MODE = _env_choice('HTR_BILL_MODE', 'off', ('off', 'shadow', 'experimental'))
+HTR_ODOMETER_MODE = _env_choice('HTR_ODOMETER_MODE', 'off', ('off', 'shadow', 'experimental'))
+HTR_DEVICE = os.getenv('HTR_DEVICE', 'cpu').strip()
+HTR_DECODER = _env_choice('HTR_DECODER', 'greedy', ('greedy', 'beam'))
+HTR_MAX_BATCH_SIZE = positive_int('HTR_MAX_BATCH_SIZE', 2)
+HTR_INFERENCE_TIMEOUT_SECONDS = float(positive_int('HTR_INFERENCE_TIMEOUT_SECONDS', 10))
+HTR_CPU_THREADS = positive_int('HTR_CPU_THREADS', 1)
+HTR_MIN_AVAILABLE_RAM_MB = int(os.getenv('HTR_MIN_AVAILABLE_RAM_MB', '200'))
+HTR_SHADOW_LOG_PATH = os.getenv('HTR_SHADOW_LOG_PATH', '').strip() or None

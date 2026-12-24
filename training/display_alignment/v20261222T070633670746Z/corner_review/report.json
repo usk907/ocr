@@ -1,0 +1,10 @@
+{
+  "pilot_review_approved": false,
+  "counts": {
+    "approved": 9,
+    "pending": 1,
+    "unlabeled": 33
+  },
+  "invalid": [],
+  "invalid_count": 0
+}

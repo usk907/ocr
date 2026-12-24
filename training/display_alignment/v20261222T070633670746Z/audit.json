@@ -1,0 +1,34 @@
+{
+  "sources": [
+    {
+      "path": "training/odometer_annotations.json",
+      "sha256": "ad94a6fe9cb9050496790ba401ed5ce713233a71df002cb52649dbf3f55fafca",
+      "rows": 877
+    },
+    {
+      "path": "training/annotations/annotations.json",
+      "sha256": "0fc749182f1be43c040b2fb95dec3e233155259bd653b0a85201e1129872ccc8",
+      "rows": 878
+    },
+    {
+      "path": "training/annotations/detector_annotations.json",
+      "sha256": "eee5c3e8b5e9da50627c5b0649ac96b8ab84fa82d6dfcae824f3e4eafafa1a05",
+      "rows": 192
+    },
+    {
+      "path": "Odometer_Annotation_Studio\\data\\annotations.sqlite3",
+      "rows": 0,
+      "logical_snapshot_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    }
+  ],
+  "approved_records": 43,
+  "unique_approved_hashes": 43,
+  "counts": {
+    "axis_aligned_box_without_exact_saved_corner_transform": 43
+  },
+  "training_started": false,
+  "test_evaluated": false,
+  "metrics": null,
+  "status": "blocked_pending_corner_labels_and_pilot_review",
+  "note": "Boxes cannot identify physical corners; cyclic polygons alone do not establish corrected reading orientation."
+}

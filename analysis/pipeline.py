@@ -1,4 +1,6 @@
 """V2 dashboard OCR/preprocessing pipeline and quality/region helpers."""
+import os
+import re
 import time
 
 import cv2
@@ -9,7 +11,23 @@ from parsers.odometer import parse_odometer
 
 from .dashboard import LABEL, dial_context, distance_confidence, extract, parse_reading, semantic_candidates
 from .detector import annotate
+from .acceptance import odometer_decision
 from .validation import confirm, finalize, level, refine_candidates, trip_evidence, validate
+
+
+_DIGITAL_CLUSTER_RE = re.compile(
+    r'\b(?:ODO(?:METER)?|TOTAL|TR[I1L]?P(?:\s*[AB])?|GEAR|RANGE|BATTERY|SOC)\b|\b[0-2]?\d:[0-5]\d\b',
+    re.I,
+)
+
+
+def _has_digital_cluster_context(raw_ocr):
+    """Return True when OCR contains explicit digital-LCD labels."""
+    return any(_DIGITAL_CLUSTER_RE.search(str(o.get('text', ''))) for o in raw_ocr)
+
+
+def _skip_analog_deskew_for_digital():
+    return os.getenv('ODO_SKIP_ANALOG_DESKEW_FOR_DIGITAL') == '1'
 
 
 _ROTATIONS = {
@@ -69,9 +87,14 @@ def assess(image):
 def candidate_regions(groups, image, limit=2):
     """Crop high-value candidate display regions from the original image."""
     h, w = image.shape[:2]
+    padded = os.getenv('OCR_V2_PADDED_REGIONS') == '1'
     ranked = []
     for g in groups:
-        if not any((p := parse_reading(c['text'])) and (len(p['digits'].split('.')[0]) >= 4 or p['field']) for c in g['candidates']):
+        readings = [p for c in g['candidates'] if (p := parse_reading(c['text']))
+                    and (len(p['digits'].split('.')[0]) >= 4 or p['field'])]
+        if not readings:
+            continue
+        if padded and all(p['field'] not in (None, 'odometer') for p in readings):
             continue
         xs, ys = zip(*g['originalBox'])
         bw = max(xs) - min(xs)
@@ -79,14 +102,16 @@ def candidate_regions(groups, image, limit=2):
         y_center = (min(ys) + max(ys)) / 2.0
         if min(bw, bh) < 2 or (h > 0 and y_center / h > 0.78):
             continue
-        x1 = max(0, int(min(xs) - bw * 0.25))
-        x2 = min(w, int(max(xs) + bw * 0.25 + 1))
+        pad_x = max(bw * 0.25, bh * 1.25) if padded else bw * 0.25
+        x1 = max(0, int(min(xs) - pad_x))
+        x2 = min(w, int(max(xs) + pad_x + 1))
         y1 = max(0, int(min(ys) - bh * 0.65))
         y2 = min(h, int(max(ys) + bh * 0.65 + 1))
         if x2 <= x1 or y2 <= y1:
             continue
-        ranked.append((max(c['maxRecognitionScore'] for c in g['candidates']), x1, y1, x2, y2))
-    for _, x1, y1, x2, y2 in sorted(ranked, reverse=True)[:limit]:
+        identity = max((2 if p['field'] == 'odometer' else int(bool(p['unit'])) for p in readings)) if padded else 0
+        ranked.append((identity, max(c['maxRecognitionScore'] for c in g['candidates']), x1, y1, x2, y2))
+    for _, _, x1, y1, x2, y2 in sorted(ranked, reverse=True)[:limit]:
         crop = image[y1:y2, x1:x2]
         ch, cw = crop.shape[:2]
         scale = min(3.0, 960 / max(ch, cw))
@@ -233,7 +258,9 @@ class DashboardAnalyzer:
             }
 
         displays, detector_error = [], None
+        detector_completed = False
         sufficient_cache = {}
+        verify_early_exit = os.getenv('OCR_V2_VERIFY_EARLY_EXIT') == '1'
 
         def sufficient():
             key = (len(passes), tuple((tuple(d['box']), d['score']) for d in displays))
@@ -247,9 +274,17 @@ class DashboardAnalyzer:
             by_id = {g['groupId']: g for g in groups}
             for c in candidates:
                 distance_confidence(c, raw, by_id[c['groupId']], kind == 'analog_dial_possible')
-            refine_candidates(candidates, raw, groups, self.spatial_overlap, kind)
+            refine_candidates(candidates, raw, groups, self.spatial_overlap, kind,
+                              image=image if verify_early_exit else None)
             confirmed = confirm(candidates)
             result = 'odometer' in confirmed and not trip_evidence(raw, candidates, confirmed)[1]
+            if result and verify_early_exit:
+                odometer = confirmed['odometer']
+                result = (odometer_decision(odometer)['state'] == 'accepted'
+                          and odometer.get('identitySupported') is True
+                          and (kind != 'analog_dial_possible'
+                               or odometer.get('identity') == 'explicit_label'
+                               or odometer.get('independentDigitsVerified') is True))
             sufficient_cache[key] = result
             return result
 
@@ -257,12 +292,11 @@ class DashboardAnalyzer:
         chosen_name = 'original'
         best_label_score = -1
         # Orientation search uses semantic evidence, never the largest number.
-        for name, variant in [
-            ('original', base),
-            ('cw', cv2.rotate(base, cv2.ROTATE_90_CLOCKWISE)),
-            ('ccw', cv2.rotate(base, cv2.ROTATE_90_COUNTERCLOCKWISE)),
-            ('180', cv2.rotate(base, cv2.ROTATE_180)),
-        ]:
+        orientations = ('original', 'cw', 'ccw', '180')
+        rotation_frames = ((name, _rotate_if_needed(base, name)) for name in orientations)
+        if os.getenv('OCR_V2_LAZY_ROTATIONS') != '1':
+            rotation_frames = list(rotation_frames)
+        for name, variant in rotation_frames:
             record_meta(name, name, base, variant)
             detections = self.engine.recognize(variant)
             params = extract(detections)
@@ -302,6 +336,7 @@ class DashboardAnalyzer:
         if self.detector is not None and not sufficient():
             try:
                 displays = self.detector.detect(image)
+                detector_completed = True
             except Exception as exc:
                 detector_error = str(exc)
             for i, display in enumerate(displays[:2]):
@@ -344,10 +379,12 @@ class DashboardAnalyzer:
                 det = self.engine.recognize(variant)
                 passes.append(('center_recovery', extract(det), det))
         raw_ocr = self.collect_raw_ocr(passes, pass_meta, w, h)
-        dashboard_type = 'analog_dial_possible' if dial_context(raw_ocr) else 'unknown'
+        is_digital_cluster = _skip_analog_deskew_for_digital() and _has_digital_cluster_context(raw_ocr)
+        dashboard_type = 'unknown' if is_digital_cluster else ('analog_dial_possible' if dial_context(raw_ocr) else 'unknown')
 
         if dashboard_type in ('analog_dial', 'analog_dial_possible'):
-            if not displays and self.detector is not None:
+            reuse_empty_detection = os.getenv('OCR_V2_REUSE_EMPTY_DETECTIONS') == '1' and detector_completed
+            if not displays and self.detector is not None and not reuse_empty_detection:
                 try:
                     displays = self.detector.detect(image)
                 except Exception as exc:
@@ -377,6 +414,8 @@ class DashboardAnalyzer:
         consolidated = self.consolidate_ocr(raw_ocr)
 
         candidates, dashboard_type = semantic_candidates(consolidated, raw_ocr, pass_meta, image_height=h)
+        if _skip_analog_deskew_for_digital() and _has_digital_cluster_context(raw_ocr):
+            dashboard_type = 'unknown'
         annotate(candidates, raw_ocr, displays)
         validate(candidates, raw_ocr, consolidated, self.spatial_overlap)
         groups_by_id = {g['groupId']: g for g in consolidated}

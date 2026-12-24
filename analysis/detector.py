@@ -1,4 +1,5 @@
 """Optional ONNX display localization with explicitly selected output layouts."""
+import os
 import threading
 
 import cv2
@@ -51,6 +52,10 @@ class DisplayDetector:
             if max(class_ids) >= a.shape[1] - 4:
                 raise ValueError('Configured class ID is absent from detector output')
             rows = a[0].T
+            if os.getenv('OCR_DETECTOR_PREFILTER') == '1':
+                # Keep row order and the original scalar decode/NMS for survivors.
+                # A row below threshold for every class cannot survive decoding.
+                rows = rows[np.isfinite(rows).all(axis=1) & (rows[:, 4:].max(axis=1) >= threshold)]
             predictions = []
             for row in rows:
                 if not np.isfinite(row).all():

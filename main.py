@@ -29,6 +29,11 @@ from server_config import (OCR_ALLOWED_IMAGE_HOSTS, OCR_FETCH_MAX_PENDING, OCR_H
 app = FastAPI(title="TrackerPal OCR Service")
 app.add_middleware(RequestSizeLimit)
 
+# Saved-results browser reviewer is opt-in and serves no inference endpoints.
+if os.getenv("ENABLE_V5_REVIEW") == "1":
+    from review.v5_reviewer import router as v5_review_router
+    app.include_router(v5_review_router)
+
 from bill_ocr import router as bill_ocr_router
 
 app.include_router(bill_ocr_router)
@@ -492,7 +497,65 @@ def _process_legacy(image_bytes, source_info, doc_type, start, deadline):
     response.update(odometer_status)
     if parser is parse_odometer and os.getenv('OCR_HYBRID_SHADOW') == '1':
         response['hybridShadow'] = _collect_hybrid_shadow(next(iter(originals), img), deadline)
+    if parser is parse_odometer and _htr_odometer_mode() == 'shadow':
+        _maybe_run_odometer_htr_shadow(next(iter(originals), img), img, detections, extracted)
     return response
+
+
+def _htr_odometer_mode() -> str:
+    enabled = os.getenv('HTR_ENABLED', 'false').strip().lower() in ('1', 'true', 'yes', 'on')
+    if not enabled:
+        return 'off'
+    mode = os.getenv('HTR_ODOMETER_MODE', 'off').strip().lower()
+    return mode if mode in ('off', 'shadow', 'experimental') else 'off'
+
+
+def _maybe_run_odometer_htr_shadow(source_image, work_image, detections, extracted) -> None:
+    """Log-only HTRNet shadow comparison on suitable non-analog display crops."""
+    try:
+        from analysis.dashboard import dial_context
+        from htr_inference import crop_quad_line, run_odometer_htr_shadow
+
+        dash_type = 'analog_dial_possible' if dial_context(detections) else 'unknown'
+        crop = None
+        if dash_type == 'unknown' and _detector is not None:
+            regions = _detector.detect(source_image)
+            if regions:
+                bx, by, bw, bh = regions[0]['box']
+                h, w = source_image.shape[:2]
+                pad_x, pad_y = round(bw * 0.12), round(bh * 0.18)
+                x1, y1 = max(0, bx - pad_x), max(0, by - pad_y)
+                x2, y2 = min(w, bx + bw + pad_x), min(h, by + bh + pad_y)
+                if x2 > x1 and y2 > y1:
+                    crop = source_image[y1:y2, x1:x2]
+        if dash_type == 'unknown' and crop is None:
+            evidence = {}
+            parse_odometer(detections, image=work_image, evidence=evidence)
+            pick_box = (evidence.get('pick') or {}).get('box')
+            if pick_box:
+                crop = crop_quad_line(work_image, pick_box)
+        odo = extracted.get('odometer') if isinstance(extracted, dict) else None
+        run_odometer_htr_shadow(
+            crop,
+            existing_reading=odo.get('value') if isinstance(odo, dict) else None,
+            existing_text=str(odo.get('rawText') or '') if isinstance(odo, dict) else '',
+            existing_confidence=odo.get('confidence') if isinstance(odo, dict) else None,
+            dashboard_type=dash_type,
+            log_path=os.getenv('HTR_SHADOW_LOG_PATH', '').strip() or None,
+        )
+    except Exception as exc:
+        print(f'HTR odometer shadow skipped: {type(exc).__name__}')
+
+
+def run_odometer_htr_experimental(crop, *, existing_reading=None, dashboard_type='unknown', recognizer=None):
+    """Test-only experimental comparison helper (never invoked on default API routes)."""
+    from htr_inference import run_odometer_htr_shadow
+    return run_odometer_htr_shadow(
+        crop,
+        existing_reading=existing_reading,
+        dashboard_type=dashboard_type,
+        recognizer=recognizer,
+    )
 
 
 registry = AnalyzerRegistry()
@@ -538,6 +601,68 @@ def _collect_hybrid_shadow(image, deadline):
     if recognizer_error:
         result['errors'].append(recognizer_error)
     return result
+
+
+@lru_cache(maxsize=1)
+def _v5_ensemble():
+    """Load the experimental saved V5 ensemble lazily for its opt-in API."""
+    from analysis.v3_pipeline import V3Config, V3Pipeline
+    from analysis.v5_ensemble import V5Ensemble
+
+    root = Path(__file__).resolve().parent
+    config = V3Config(
+        detector_path=Path(os.getenv('V5_DISPLAY_MODEL', str(root / 'models/odometer_round3_best.pt'))),
+        digit_model_path=Path(os.getenv('V5_DIGIT_MODEL', str(root / 'models/weights.pt'))),
+        detector_confidence=float(os.getenv('V5_DETECTOR_CONFIDENCE', '0.15')),
+        digit_confidence=float(os.getenv('V5_DIGIT_CONFIDENCE', '0.25')),
+        image_size=int(os.getenv('V5_IMAGE_SIZE', '640')),
+        device=os.getenv('V5_DEVICE', 'cpu'),
+    )
+    v3 = V3Pipeline.load(config, recognizer=ocr_engine.recognize_txt)
+
+    def run_v2(image):
+        analyzer = registry.get('dashboard')
+        return format_response(analyzer.analyze(image))
+
+    return V5Ensemble(v3, run_v2,
+                      detector_weak_threshold=float(os.getenv('V5_WEAK_DETECTOR_THRESHOLD', '0.35')))
+
+
+if os.getenv('ENABLE_V5_API') == '1':
+    @app.post("/v5/analyze", dependencies=[Depends(verify_api_key)])
+    async def analyze_v5(
+        request: Request = None,
+        file: Optional[UploadFile] = File(None),
+        url: Optional[str] = Form(None),
+        image_url: Optional[str] = Form(None),
+        analysis_type: str = Form("dashboard"),
+    ):
+        deadline = request_deadline(request)
+        data, source_info, json_payload = await resolve_image_or_url(
+            request, file, url, image_url, max_bytes=20 * 1024 * 1024, deadline=deadline
+        )
+        if "analysis_type" in json_payload:
+            analysis_type = json_payload["analysis_type"]
+        if not isinstance(analysis_type, str) or analysis_type.strip().lower() not in ("dashboard", "odometer"):
+            raise HTTPException(status_code=422, detail="V5 supports dashboard/odometer analysis only")
+
+        def process_v5():
+            try:
+                image = decode_and_resize(data, max_width=4096)
+            except ValueError as exc:
+                raise HTTPException(status_code=400, detail=str(exc)) from exc
+            if image.shape[0] * image.shape[1] > 24_000_000:
+                raise HTTPException(status_code=413, detail='Decoded image exceeds pixel limit')
+            try:
+                return _v5_ensemble().analyze(image)
+            except FileNotFoundError as exc:
+                raise HTTPException(status_code=503, detail=f'V5 model file unavailable: {exc}') from exc
+            except RuntimeError as exc:
+                raise HTTPException(status_code=503, detail=f'V5 runtime unavailable: {exc}') from exc
+
+        result = await dashboard_worker.run(process_v5, deadline)
+        result.update(source_info)
+        return result
 
 
 @app.post("/v2/analyze", dependencies=[Depends(verify_api_key)])
